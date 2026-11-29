@@ -27,6 +27,13 @@ format:
     css: styles.css
     toc: true
     embed-resources: true
+    include-before-body: # To fix plotly not rendering, from ChatGPT
+      text: |
+        <script>
+        if (typeof window.define === "function") {
+          window.define.amd = undefined;
+        }
+        </script>
 
 execute:
   echo: false
