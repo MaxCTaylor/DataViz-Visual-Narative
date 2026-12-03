@@ -1,3 +1,4 @@
+# nolint start: object_usage_linter.
 select_sankey_hierarchy <- function(year, root_activity) {
   if (root_activity %in% tier1_labels$activity) {
     selected_tier1 <- annual_tier1_long |>
@@ -181,7 +182,8 @@ style_sankey_data <- function(
 plot_sankey_hierarchy <- function(
   sankey_data,
   year,
-  height = 1200
+  height = 1200,
+  compact = FALSE
 ) {
   if (!sankey_data$has_flow) {
     stop("The selected activity has no recorded duration.")
@@ -190,6 +192,16 @@ plot_sankey_hierarchy <- function(
   nodes <- sankey_data$nodes
   links <- sankey_data$links
   root_label <- sankey_data$root$activity_label
+
+  # Determine the most crowded activity tier
+  max_tier_nodes <- nodes |>
+    filter(mean_minutes > 0) |>
+    count(tier) |>
+    pull(n) |>
+    max()
+
+  # Adapt spacing to hierarchy complexity
+  node_pad <- max(2, min(16, floor(160 / max_tier_nodes)))
 
   # Adapted from cell 106:
   plot_ly(
@@ -205,8 +217,8 @@ plot_sankey_hierarchy <- function(
       # So can still reference activity label in hover even when not displayed:
       customdata = nodes$activity_label,
       color = nodes$color,
-      pad = 16, # Vertical spacing between nodes
-      thickness = 35, # Horizontal thickness of nodes
+      pad = node_pad, # Vertical spacing between nodes
+      thickness = if (compact) 22 else 35, # Horizontal thickness of nodes
       line = list(
         color = "rgba(0,0,0,0.25)",
         width = 0.5
@@ -233,18 +245,31 @@ plot_sankey_hierarchy <- function(
     )
   ) |>
     layout(
-      title = list(
-        text = paste0(
-          "Hierarchical Time Allocation: ",
-          root_label,
-          " (",
-          year,
-          ")"
-        ),
-        x = 0.5,
-        xanchor = "center"
+      title = if (!compact) {
+        list(
+          text = paste0(
+            "Hierarchical Time Allocation: ",
+            root_label,
+            " (",
+            year,
+            ")"
+          ),
+          x = 0.5
+        )
+      } else {
+        NULL
+      },
+
+      font = list(
+        size = if (compact && max_tier_nodes > 35) 10 else 11
       ),
-      font = list(size = 11),
-      margin = list(t = 100, b = 50, l = 30, r = 30)
+
+      margin = if (compact) {
+        list(t = 15, b = 15, l = 30, r = 30)
+      } else {
+        list(t = 100, b = 50, l = 30, r = 30)
+      }
     )
 }
+
+# nolint end
