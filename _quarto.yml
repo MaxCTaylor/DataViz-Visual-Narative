@@ -1,5 +1,7 @@
 project:
   type: website
+  resources:
+    - shiny-live/
   output-dir: docs
 
 website:
