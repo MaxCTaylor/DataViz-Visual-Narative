@@ -20,6 +20,8 @@ website:
         menu:
           - Analysis\explore_atus.ipynb
           - Analysis\analysis_atus.ipynb
+          - Analysis\analysis_detailed.ipynb
+          - Analysis\analysis_sankey.ipynb
 
 format:
   html:
@@ -41,5 +43,4 @@ execute:
   echo: false
   warning: false
   error: true
-  cache: true
   freeze: auto
