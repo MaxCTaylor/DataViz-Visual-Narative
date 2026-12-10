@@ -6,3 +6,46 @@
   top: 7.5% !important;
   border: none !important;
 }
+
+/* Large numerical highlights */
+.reveal .slide .stat-number {
+    font-size: 2em;
+    font-weight: 700;
+    color: #4E79A7;
+    line-height: 1.1;
+}
+
+/* Descriptions beneath statistics */
+.reveal .slide .stat-label {
+    font-size: 0.85em;
+    color: #555555;
+}
+
+/* Group individual statistics */
+.reveal .slide .stat-block {
+    margin-bottom: 0.7em;
+}
+
+/* Small section headings */
+.reveal .slide .section-label {
+    font-size: 0.75em;
+    font-weight: 600;
+    color: #777777;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+/* Methodological footnotes */
+.reveal .slide .method-note {
+    font-size: 0.65em;
+    color: #666666;
+    border-top: 1px solid #dddddd;
+    padding-top: 0.6em;
+}
+
+.reveal .slide .takeaway {
+    border-left: 5px solid #4E79A7;
+    padding: 0.4em 0.8em;
+    margin-top: 0.4em;
+    font-size: 0.85em;
+}

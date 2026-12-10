@@ -4,7 +4,7 @@ subtitle: "Exploring Changes in American Time Use, 2003-2025"
 author: "Maxwell Taylor"
 format:
     revealjs:
-        theme: moon
+        theme: [default, theme.scss]
         slide-number: c/t
         transition: none
         width: 1600
@@ -22,32 +22,299 @@ execute:
     message: false
 ---
 
-## Research Question
+## Research Questions
+
+Everyone has the same 24 hours in a day. How we allocate
+those hours, however, can change considerably.
+
+:::: {.columns}
+
+::: {.column width="33%"}
+
+[01]{.stat-number}
+
+### What?
+
+How has Americans' allocation of time changed between
+2003 and 2025?
+
+:::
+
+::: {.column width="33%"}
+
+[02]{.stat-number}
+
+### How?
+
+Do these changes reflect differences in participation
+or activity duration?
+
+:::
+
+::: {.column width="33%"}
+
+[03]{.stat-number}
+
+### For whom?
+
+How do these historical patterns differ across
+demographic groups?
+
+:::
+
+::::
+
+::: {.notes}
+
+Time is a particularly interesting resource to study because,
+unlike money or other resources, everyone has the same
+24 hours available each day.
+
+I wanted to investigate how Americans allocate that time
+and how those allocations have changed over the past
+two decades.
+
+I approached this through three questions. First, what
+activities have changed? Second, are those changes driven
+by differences in participation or by how long people
+engage in an activity? Finally, do these population-level
+patterns extend across different demographic groups?
+
+:::
 
 ## The American Time Use Survey
 
-- 259, 172 respondents
-- 22 survey years (2003-2025, excluding 2020)
-- 24-hour activity diaries
-    - 18 broad activity categories
-    - 107 intermediate activity categories
-    - 431 detailed activity categories
+::::: {.columns}
 
-## How do Americans Spend Their Time?
+:::: {.column width="50%"}
 
-![](graphics/1A.png){height=650 fig-align="center"}
+[Dataset]{.section-label}
 
-## How has Time Use Changed?
+::: {.stat-block}
+[250,172]{.stat-number}
 
-![](graphics/3A.png){height=650 fig-align="center"}
+[Respondents]{.stat-label}
+:::
 
+::: {.stat-block}
+[2003–2025]{.stat-number}
+
+[22 survey years]{.stat-label}
+:::
+
+::: {.stat-block}
+[24 hours]{.stat-number}
+
+[One activity diary per respondent]{.stat-label}
+:::
+
+::::
+
+:::: {.column width="50%"}
+
+[Activity Classification]{.section-label}
+
+::: {.stat-block}
+[18]{.stat-number}
+
+[Tier 1 — e.g., Personal care]{.stat-label}
+:::
+
+::: {.stat-block}
+[107]{.stat-number}
+
+[Tier 2 — e.g., Sleeping]{.stat-label}
+:::
+
+::: {.stat-block}
+[431]{.stat-number}
+
+[Tier 3 — e.g., Sleeplessness]{.stat-label}
+:::
+
+::::
+
+:::::
+
+::: {.method-note}
+Source: U.S. Bureau of Labor Statistics ·
+Survey-weighted estimates · Population aged 15+ ·
+2020 excluded
+:::
+
+::: {.notes}
+
+My data comes from the American Time Use Survey,
+conducted by the Bureau of Labor Statistics.
+
+After excluding 2020 due to interruptions in data collection,
+I have approximately 250,000 respondents across 22 survey years.
+
+Each respondent provides a diary documenting their activities
+over a 24-hour period. I use survey weights to estimate
+population-level patterns rather than simply averaging
+the raw responses.
+
+An especially useful feature of this dataset is its hierarchical
+classification system. Activities can be examined at three
+different levels of specificity, from broad categories such
+as personal care to individual activities such as sleeplessness.
+
+:::
+
+## How Do Americans Spend Their Time?
+
+:::: {.columns}
+
+::: {.column width="70%"}
+
+![](graphics/1A.png){width="100%" fig-align="center"}
+
+:::
+
+::: {.column width="30%"}
+
+[9.79 hrs]{.stat-number}
+
+[Personal care]{.stat-label}
+
+[4.60 hrs]{.stat-number}
+
+[Socializing, relaxing, and leisure]{.stat-label}
+
+[3.09 hrs]{.stat-number}
+
+[Work and work-related activities]{.stat-label}
+
+:::
+
+::::
+
+::: {.notes}
+
+I started by examining the broad distribution of time
+in the most recent survey year, 2025.
+
+Personal care is by far the largest category, which is
+unsurprising given that it includes sleeping.
+
+What initially surprised me was that work and work-related
+activities accounted for only about three hours per day,
+less than socializing, relaxing, and leisure.
+
+This illustrates an important distinction that I will return
+to later: these are population-level averages. They include
+people who are not employed, as well as people who did
+not work on their particular diary day.
+
+With this baseline established, I wanted to examine
+how these allocations have changed historically.
+
+:::
+
+## How Has Time Use Changed?
+
+![](graphics/3A.png){height=570 fig-align="center"}
+
+::: {.takeaway}
+Personal care increased by nearly 28 minutes per day,
+while work and travel declined. Socializing, relaxing,
+and leisure changed by less than three minutes.
+:::
+
+::: {.notes}
+
+This graph compares weighted mean activity durations
+in 2003 and 2025 across all 18 broad activity categories.
+
+Personal care experienced the largest absolute increase,
+at approximately 28 minutes per day. Work and work-related
+activities declined by approximately 18 minutes, and
+travel declined by approximately 15 minutes.
+
+What I want to draw particular attention to, however,
+is socializing, relaxing, and leisure. Across more than
+two decades, its average duration changed by less
+than three minutes.
+
+Does that necessarily mean that the way Americans spend
+their leisure time has remained relatively unchanged?
+
+As I noted in my initial exploration, broad categories
+may conceal substantial changes in their constituent
+activities.
+
+:::
 
 ## {#composition-demo background-iframe="graphics/5C.html" background-interactive="true"}
 
+::: {.notes}
+
+To investigate this question, I developed an interactive
+composition graph that allows the user to explore the
+constituent activities of all 18 broad categories.
+
+The dropdown selects the broad activity category, while
+the buttons allow the user to switch between relative
+composition and absolute duration.
+
+Starting with socializing, relaxing, and leisure, we can
+see that its composition has changed despite its
+relatively stable total duration.
+
+[Switch to Absolute.]
+
+Between 2003 and 2025, relaxing and leisure increased
+by approximately 17 minutes per day, while socializing
+and communicating declined by approximately nine minutes.
+
+[Hover over the 2003 and 2025 bars.]
+
+The hover information provides both the absolute duration
+and proportional contribution.
+
+This demonstrates why examining only broad activity
+categories can conceal important historical changes.
+
+:::
 
 ## Detailed Historical Changes
 
-![](graphics/6A.png){height=650 fig-align="center"}
+![](graphics/6A.png){height=570 fig-align="center"}
+
+::: {.takeaway}
+Playing games increased by 14.2 minutes per day,
+while socializing and communicating declined by 9.1 minutes
+and reading for personal interest declined by 5.7 minutes.
+:::
+
+::: {.notes}
+
+I then extended the analysis to the most detailed level
+of activity classification.
+
+Rather than selecting activities based on my expectations,
+I calculated the absolute historical changes across all
+431 detailed activities and plotted the eight activities
+with the largest changes.
+
+We can now see much more specific patterns.
+
+Sleeping increased by approximately 26 minutes per day,
+playing games increased by 14 minutes, and computer use
+for leisure increased by about six minutes.
+
+Meanwhile, socializing and communicating, reading for
+personal interest, and non-grocery shopping declined.
+
+Each panel uses its own vertical scale, so the shapes
+of the trends are easier to see, but their visual slopes
+should not be directly compared.
+
+These findings led me to my second research question:
+how do these changes in population averages arise?
+
+:::
 
 ## Understanding Population-Level Changes
 
@@ -55,22 +322,315 @@ $$
 M = P \times D
 $$
 
-- **M:** Population mean duration
-- **P:** Proportion participating
-- **D:** Mean duration among participants
+:::: {.columns}
+
+::: {.column width="33%"}
+
+[$M$]{.stat-number}
+
+**Population mean duration**
+
+Average time across everyone,
+including non-participants.
+
+:::
+
+::: {.column width="33%"}
+
+[$P$]{.stat-number}
+
+**Participation rate**
+
+Proportion engaging in the activity
+on their diary day.
+
+:::
+
+::: {.column width="33%"}
+
+[$D$]{.stat-number}
+
+**Conditional duration**
+
+Average time among those
+who participated.
+
+:::
+
+::::
+
+::: {.takeaway}
+
+For example, if 20% of respondents participate
+for an average of 60 minutes:
+
+$$
+M = 0.20 \times 60 = 12 \text{ minutes}
+$$
+
+:::
+
+::: {.notes}
+
+A population-level average does not tell us how long
+a typical participant spends on an activity.
+
+Instead, it is the product of two quantities: the proportion
+of people who participate and the average duration among
+those participants.
+
+For example, if 20 percent of respondents engage in
+an activity for an average of one hour, the population
+mean is only 12 minutes.
+
+Consequently, an increase in the population mean could
+arise because more people participate, because participants
+spend longer on the activity, or through a combination
+of both.
+
+I wanted to distinguish these two components of
+historical change.
+
+:::
 
 ## Decomposing Historical Changes
 
-![](graphics/7A.png){height=650 fig-align="center"}
+![](graphics/7A.png){height=570 fig-align="center"}
+
+::: {.takeaway}
+Similar changes in population-level duration can arise
+from fundamentally different combinations of
+participation and conditional duration.
+:::
+
+::: {.notes}
+
+Using the relationship from the previous slide, I
+mathematically decomposed historical changes into
+participation and conditional-duration components.
+
+The colored bars represent these contributions,
+while the white points represent the net changes.
+
+Consider three contrasting examples.
+
+Sleeping increased almost entirely because of increased
+duration, rather than increased participation.
+
+Main-job work declined primarily because fewer respondents
+worked on their diary day. In fact, conditional working
+duration increased slightly.
+
+Finally, playing games increased through both components.
+Participation rose from approximately eight to fifteen
+percent, while duration among participants increased
+by approximately 31 minutes.
+
+These are descriptive mathematical contributions,
+not evidence of causal mechanisms.
+
+The next question is whether these aggregate patterns
+are shared across demographic groups.
+
+:::
 
 ## Differences Across Age Groups
 
-![](graphics/8A.png){height=650 fig-align="center"}
+![](graphics/8A.png){height=570 fig-align="center"}
+
+::: {.takeaway}
+Television and movie viewing declined by 30.5 minutes
+among respondents aged 15–24, but increased by
+33.3 minutes among those aged 65–74.
+:::
+
+::: {.notes}
+
+For the demographic analysis, I calculated the same
+activity measures separately across seven age groups.
+
+This heatmap displays the eight activities with the
+largest absolute historical change in any age group.
+
+One particularly striking example is television and
+movie viewing.
+
+For respondents aged 15 to 24, viewing declined by
+approximately 30 minutes per day. For those aged
+65 to 74, it increased by approximately 33 minutes.
+
+Other notable patterns include increased time playing
+games among younger respondents and declining time
+spent reading for personal interest among older respondents.
+
+These comparisons demonstrate the limitations of
+describing historical change through a single
+population-level average.
+
+Importantly, these are comparisons of age groups across
+survey years, rather than tracking the same individuals
+as they age.
+
+:::
 
 ## Contextualizing Working Time
 
-![](graphics/9A.png){height=650 fig-align="center"}
+![](graphics/9A.png){height=570 fig-align="center"}
+
+::: {.takeaway}
+In 2025, employed respondents averaged approximately
+6.2 hours of main-job work on weekdays, compared with
+1.5 hours on weekends.
+:::
+
+::: {.notes}
+
+Finally, I returned to the question that emerged from
+my initial exploration: why was average working time
+only approximately three hours per day?
+
+Here, I distinguish the overall population from
+employed respondents on weekdays and weekends.
+
+In 2025, employed respondents averaged approximately
+six hours of main-job work on weekdays, compared with
+one and a half hours on weekends.
+
+However, among employed weekday respondents who
+actually worked, the average duration was approximately
+eight hours.
+
+The three panels demonstrate how employment status,
+diary day, participation, and conditional duration
+provide different perspectives on working time.
+
+This returns us to the importance of understanding
+exactly what a population-level average represents.
+
+:::
 
 ## Key Takeaways
 
+:::: {.columns}
+
+::: {.column width="33%"}
+
+[01]{.stat-number}
+
+### What?
+
+Broad activity categories can conceal substantial
+changes in their constituent activities.
+
+:::
+
+::: {.column width="33%"}
+
+[02]{.stat-number}
+
+### How?
+
+Changes in population means reflect different
+combinations of participation and conditional duration.
+
+:::
+
+::: {.column width="33%"}
+
+[03]{.stat-number}
+
+### For whom?
+
+Historical patterns can differ considerably,
+and even reverse direction, across demographic groups.
+
+:::
+
+::::
+
+::: {.notes}
+
+Returning to my original three questions, there are
+three main findings I want to emphasize.
+
+First, relatively stable broad categories can conceal
+substantial changes in more specific activities.
+
+Second, population-level changes can arise through
+different combinations of participation and duration.
+
+Finally, historical trends are not necessarily uniform
+across demographic groups.
+
+Together, these findings demonstrate the value of
+examining time use at multiple levels of specificity,
+rather than relying exclusively on aggregate averages.
+
+:::
+
 ## Limitations and Next Steps
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+### Analytical Limitations
+
+- Descriptive estimates rather than statistical
+  significance tests
+
+- One diary day per respondent
+
+- Potentially small samples for specific activities
+  and demographic subgroups
+
+- Interrupted survey collection in 2020 and 2025
+
+:::
+
+::: {.column width="50%"}
+
+### Remaining Development
+
+- Integrate findings into the final written
+  visual narrative
+
+- Refine and consolidate static and interactive
+  graphics
+
+- Explore episode-level temporal patterns
+
+- Complete website design, documentation,
+  and interactive features
+
+:::
+
+::::
+
+::: {.notes}
+
+There are several important limitations to this analysis.
+
+The results are descriptive, and I have not yet
+calculated design-based uncertainty estimates or
+statistical significance tests.
+
+Each respondent contributes only one diary day,
+and some detailed activities have relatively
+small participant samples.
+
+There are also limitations associated with interruptions
+in survey collection.
+
+At this stage, the core data preparation and historical
+and demographic analyses are complete.
+
+My remaining work is primarily integrating these
+findings into a coherent visual narrative, refining the
+website and interactive graphics, and potentially
+extending the analysis to examine when activities
+occur throughout the day.
+
+Thank you.
+
+:::
