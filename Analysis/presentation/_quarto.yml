@@ -2,3 +2,5 @@ project:
   type: default
   render:
     - presentation.qmd
+resources:
+  - graphics/

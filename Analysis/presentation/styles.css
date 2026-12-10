@@ -1,0 +1,8 @@
+.reveal .slide-background-content iframe[src$="5C.html"] {
+  width: 90% !important;
+  height: 85% !important;
+  position: absolute !important;
+  left: 5% !important;
+  top: 7.5% !important;
+  border: none !important;
+}

@@ -12,8 +12,65 @@ format:
         margin: 0.05
         center: false
         embed-resources: true
+        css: styles.css
+        preload-iframes: true
+        view-distance: 3
+        background-transition: none
 execute:
     echo: false
     warning: false
     message: false
 ---
+
+## Research Question
+
+## The American Time Use Survey
+
+- 259, 172 respondents
+- 22 survey years (2003-2025, excluding 2020)
+- 24-hour activity diaries
+    - 18 broad activity categories
+    - 107 intermediate activity categories
+    - 431 detailed activity categories
+
+## How do Americans Spend Their Time?
+
+![](graphics/1A.png){height=650 fig-align="center"}
+
+## How has Time Use Changed?
+
+![](graphics/3A.png){height=650 fig-align="center"}
+
+
+## {#composition-demo background-iframe="graphics/5C.html" background-interactive="true"}
+
+
+## Detailed Historical Changes
+
+![](graphics/6A.png){height=650 fig-align="center"}
+
+## Understanding Population-Level Changes
+
+$$
+M = P \times D
+$$
+
+- **M:** Population mean duration
+- **P:** Proportion participating
+- **D:** Mean duration among participants
+
+## Decomposing Historical Changes
+
+![](graphics/7A.png){height=650 fig-align="center"}
+
+## Differences Across Age Groups
+
+![](graphics/8A.png){height=650 fig-align="center"}
+
+## Contextualizing Working Time
+
+![](graphics/9A.png){height=650 fig-align="center"}
+
+## Key Takeaways
+
+## Limitations and Next Steps

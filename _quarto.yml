@@ -21,6 +21,7 @@ website:
           - Analysis\explore_atus.ipynb
           - Analysis\analysis_atus.ipynb
           - Analysis\analysis_detailed.ipynb
+          - Analysis\analysis_demographics.ipynb
           - Analysis\analysis_sankey.ipynb
 
 format:
