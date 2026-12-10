@@ -139,7 +139,9 @@ patterns extend across different demographic groups?
 ::: {.method-note}
 Source: U.S. Bureau of Labor Statistics ·
 Survey-weighted estimates · Population aged 15+ ·
-2020 excluded
+2020 excluded due to interrupted data collection.
+2025 retained using BLS-adjusted survey weights.
+:::
 :::
 
 ::: {.notes}
@@ -159,6 +161,81 @@ An especially useful feature of this dataset is its hierarchical
 classification system. Activities can be examined at three
 different levels of specificity, from broad categories such
 as personal care to individual activities such as sleeplessness.
+
+:::
+
+## Data Preparation and Analytical Pipeline
+
+::::: {.columns}
+
+:::: {.column width="33%"}
+
+[01]{.stat-number}
+
+### Integrate
+
+- Merge activity summary and respondent files
+- Validate respondent identifiers
+- Exclude incomplete 2020 survey coverage
+
+::::
+
+:::: {.column width="33%"}
+
+[02]{.stat-number}
+
+### Organize
+
+- Construct three-tier activity hierarchy
+- Map codes to the BLS activity lexicon
+- Retain demographic and survey variables
+
+::::
+
+:::: {.column width="33%"}
+
+[03]{.stat-number}
+
+### Validate & Summarize
+
+- Verify 1,440 minutes per diary
+- Verify consistency across activity tiers
+- Develop reusable weighted summaries
+
+::::
+
+:::::
+
+::: {.method-note}
+Raw data → Validated respondent-level data →
+Reusable analytical functions → Visualizations
+:::
+
+::: {.notes}
+
+Before creating the visualizations, a substantial portion
+of this project involved preparing the data.
+
+I merged the activity summary and respondent files,
+resulting in a dataset with 571 variables before subsequent
+aggregation.
+
+I then reconstructed the hierarchical activity classification
+and mapped the activity codes to descriptive labels using
+the BLS coding lexicon. I used an AI-assisted conversion
+of the lexicon to CSV, which I hand-checked and validated
+against the dataset.
+
+I also verified that every diary accounted for exactly
+1,440 minutes and that activity durations were consistent
+across the levels of aggregation.
+
+Finally, I developed reusable functions for calculating
+survey-weighted activity statistics, both across the entire
+population and within demographic groups.
+
+This infrastructure is what makes the subsequent
+visualizations possible.
 
 :::
 
@@ -250,31 +327,35 @@ activities.
 
 ::: {.notes}
 
-To investigate this question, I developed an interactive
-composition graph that allows the user to explore the
-constituent activities of all 18 broad categories.
+To investigate what these broad averages might conceal,
+I developed an interactive visualization that allows
+users to explore the composition of all 18 broad
+activity categories.
 
-The dropdown selects the broad activity category, while
-the buttons allow the user to switch between relative
-composition and absolute duration.
+[Start with Socializing, relaxing, and leisure.]
 
-Starting with socializing, relaxing, and leisure, we can
-see that its composition has changed despite its
-relatively stable total duration.
-
-[Switch to Absolute.]
-
-Between 2003 and 2025, relaxing and leisure increased
-by approximately 17 minutes per day, while socializing
+Although the overall duration of this category has
+changed very little, relaxing and leisure increased by
+approximately 17 minutes per day, while socializing
 and communicating declined by approximately nine minutes.
 
-[Hover over the 2003 and 2025 bars.]
+[Hover over the relevant segments.]
 
-The hover information provides both the absolute duration
-and proportional contribution.
+The hover information allows us to examine both
+the absolute duration and proportional contribution
+of each constituent activity.
 
-This demonstrates why examining only broad activity
-categories can conceal important historical changes.
+[Switch the dropdown to Household activities.]
+
+We can apply exactly the same analysis to an entirely
+different activity category. Here, for example, food
+preparation, presentation, and cleanup increased by
+approximately 11 minutes per day.
+
+The value of this visualization is that it allows the
+audience to conduct their own exploration, rather than
+being restricted to the particular activities that
+I have chosen to highlight.
 
 :::
 
@@ -568,40 +649,153 @@ rather than relying exclusively on aggregate averages.
 
 :::
 
-## Limitations and Next Steps
+## Interpreting the Findings
 
 :::: {.columns}
 
 ::: {.column width="50%"}
 
-### Analytical Limitations
+### Measurement
 
-- Descriptive estimates rather than statistical
-  significance tests
-
-- One diary day per respondent
-
-- Potentially small samples for specific activities
-  and demographic subgroups
-
-- Interrupted survey collection in 2020 and 2025
+- One 24-hour diary per respondent
+- Primary activities rather than all simultaneous behaviors
+- Participation measured on a particular diary day
 
 :::
 
 ::: {.column width="50%"}
 
-### Remaining Development
+### Comparability
 
-- Integrate findings into the final written
-  visual narrative
+- Changing population composition
+- Historical activity classification changes
+- Variation in sample sizes across activities and years
 
-- Refine and consolidate static and interactive
-  graphics
+:::
 
+::::
+
+::: {.takeaway}
+Historical differences are descriptive estimates,
+not evidence of individual or causal change.
+:::
+
+::: {.notes}
+
+There are a few important considerations when interpreting
+these findings.
+
+The survey captures a single day in each respondent's
+life, rather than tracking individuals longitudinally.
+
+Additionally, activities are classified according to
+a standardized coding system, which does not necessarily
+capture all dimensions of a behavior. For example,
+computer use for leisure is not equivalent to total
+screen time.
+
+Historical comparisons also need to account for changing
+population composition, changes in activity definitions,
+and differences in sample sizes.
+
+My analysis is currently descriptive, so I am identifying
+patterns worth investigating rather than establishing
+statistically significant or causal relationships.
+
+:::
+
+## Beyond These Snapshots
+
+The visualizations presented today represent only a
+small subset of what this dataset has to offer.
+
+:::: {.columns}
+
+::: {.column width="33%"}
+
+### Historical Patterns
+
+- Changes in travel following the pandemic
+- Changes in government and civic activities
+- Longer-term shifts in exercise and recreation
+
+:::
+
+::: {.column width="33%"}
+
+### Behavioral Patterns
+
+- Increasing participation in food preparation
+- Changing patterns of sleep and sleeplessness
+- Changes in reading and communication habits
+
+:::
+
+::: {.column width="33%"}
+
+### Demographic Differences
+
+- Differences across stages of life
+- Educational and employment status
+- Weekday versus weekend behavior
+
+:::
+
+::::
+
+::: {.takeaway}
+The analytical pipeline is already established.
+The next step is expanding the breadth and depth
+of the visual narrative.
+:::
+
+::: {.notes}
+
+What I have presented today represents only a few
+snapshots of what this dataset has to offer.
+
+There are numerous other interesting patterns that
+I have encountered throughout my exploration.
+
+For example, there were noticeable changes in travel
+and government-related activities around the pandemic,
+as well as interesting longer-term changes in exercise,
+food preparation, and sleeplessness.
+
+For the sake of time, I have not included many of
+these findings today.
+
+At this point, however, I have built the underlying
+pipeline to readily reproduce and adapt these
+visualizations for different activities and demographic
+groupings.
+
+I plan to incorporate many more of these findings
+into the final website, while also allowing users
+to explore questions of their own.
+
+:::
+
+## Future Development
+
+:::: {.columns}
+
+::: {.column width="65%"}
+
+![](graphics/sankey-preview.png){width="100%"}
+
+:::
+
+::: {.column width="35%"}
+
+[Interactive Exploration]{.section-label}
+
+- Expand demographic comparisons
 - Explore episode-level temporal patterns
+- Develop a navigable activity hierarchy
+- Extend the existing Shiny prototype
 
-- Complete website design, documentation,
-  and interactive features
+[Work in progress]{.method-note}
 
 :::
 
@@ -609,28 +803,61 @@ rather than relying exclusively on aggregate averages.
 
 ::: {.notes}
 
-There are several important limitations to this analysis.
+One additional direction I wanted to briefly preview
+is this Sankey visualization.
 
-The results are descriptive, and I have not yet
-calculated design-based uncertainty estimates or
-statistical significance tests.
+I initially developed it as another way of representing
+the composition of activity categories, but became
+more ambitious about what I wanted the visualization
+to accomplish.
 
-Each respondent contributes only one diary day,
-and some detailed activities have relatively
-small participant samples.
+The widths of the connections represent the distribution
+of time across the different levels of the activity
+classification system.
 
-There are also limitations associated with interruptions
-in survey collection.
+I have already developed a Shiny prototype that allows
+users to select a year and explore different branches
+of the hierarchy.
 
-At this stage, the core data preparation and historical
-and demographic analyses are complete.
+Ultimately, I would like to develop a more dynamic
+experience, where users can navigate through the
+activity hierarchy itself, progressively revealing
+more detailed activities.
 
-My remaining work is primarily integrating these
-findings into a coherent visual narrative, refining the
-website and interactive graphics, and potentially
-extending the analysis to examine when activities
-occur throughout the day.
+I also want to explore the episode-level data to
+visualize when activities occur throughout the day,
+rather than only how much time is spent on them.
+
+These are directions I hope to pursue as I complete
+the final website and the optional bonus components.
 
 Thank you.
+
+:::
+
+## {.center}
+
+::: {style="text-align: center;"}
+
+[Thank You]{style="font-size: 2.5em; font-weight: 600;"}
+
+[Questions?]{style="font-size: 1.2em; color: #4E79A7;"}
+
+&nbsp;
+
+**Maxwell Taylor**
+
+American Time Use Survey: 2003–2025
+
+[Project Website (unfinished)](https://maxctaylor.github.io/DataViz-Visual-Narative/) |
+[GitHub Repository](https://github.com/MaxCTaylor/DataViz-Visual-Narative)
+
+:::
+
+::: {.notes}
+
+Thank you for listening. I would be happy to answer
+any questions or hear suggestions for additional
+directions to explore in the final project.
 
 :::
