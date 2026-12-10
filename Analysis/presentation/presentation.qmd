@@ -1,0 +1,19 @@
+---
+title: "How Americans Spend Their Time"
+subtitle: "Exploring Changes in American Time Use, 2003-2025"
+author: "Maxwell Taylor"
+format:
+    revealjs:
+        theme: moon
+        slide-number: c/t
+        transition: none
+        width: 1600
+        height: 900
+        margin: 0.05
+        center: false
+        embed-resources: true
+execute:
+    echo: false
+    warning: false
+    message: false
+---
