@@ -5,30 +5,48 @@ project:
   output-dir: docs
 
 website:
-  title: "DataViz.Narrative"
+  title: "American Time Use"
   navbar:
+    pinned: true
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
-      # - text: Demos
-      #   menu:
-      #     - Demo\plotly-python.ipynb #needs path, about.qmd is in the same folder
-      #     - Demo\lecture-notes.out.ipynb
-      #     - Demo\app.py
-      - text: Analyses
-        menu:
-          - Analysis\explore_atus.ipynb
-          - Analysis\analysis_atus.ipynb
-          - Analysis\analysis_detailed.ipynb
-          - Analysis\analysis_demographics.ipynb
-          - Analysis\analysis_sankey.ipynb
+      - href: about.qmd
+        text: About
+      - href: appendix.qmd
+        text: Appendix
+    tools:
+      - icon: github
+        href: https://github.com/MaxCTaylor/DataViz-Visual-Narative
+
+  sidebar:
+    - title: "Appendix"
+      style: docked
+      contents:
+        - href: appendix.qmd
+          text: Overview
+        - section: "Analysis Notebooks"
+          contents:
+            - href: Analysis/explore_atus.ipynb
+              text: Data Exploration
+            - href: Analysis/analysis_atus.ipynb
+              text: Broad Activity Analysis
+            - href: Analysis/analysis_detailed.ipynb
+              text: Detailed Activity Analysis
+            - href: Analysis/analysis_demographics.ipynb
+              text: Demographic Analysis
+            - href: Analysis/analysis_sankey.ipynb
+              text: Sankey Analysis
+
+  back-to-top-navigation: true
+
+  page-footer:
+    left: "Maxwell Taylor | Georgetown University<br>MATH-1505 Data VIsualization | Fall 2026"
 
 format:
   html:
     theme:
       - cosmo
-      - brand
     css: styles.css
     toc: true
     embed-resources: true

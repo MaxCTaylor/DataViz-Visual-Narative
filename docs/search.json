@@ -109,63 +109,63 @@
     "href": "Analysis/presentation/presentation.html#the-american-time-use-survey",
     "title": "How Americans Spend Their Time",
     "section": "The American Time Use Survey",
-    "text": "The American Time Use Survey\n\n259, 172 respondents\n22 survey years (2003-2025, excluding 2020)\n24-hour activity diaries\n\n18 broad activity categories\n107 intermediate activity categories\n431 detailed activity categories"
+    "text": "The American Time Use Survey\n\n\nDataset\n\n250,172\nRespondents\n\n\n2003–2025\n22 survey years\n\n\n24 hours\nOne activity diary per respondent\n\n\nActivity Classification\n\n18\nTier 1 — e.g., Personal care\n\n\n107\nTier 2 — e.g., Sleeping\n\n\n431\nTier 3 — e.g., Sleeplessness\n\n\n\nSource: U.S. Bureau of Labor Statistics · Survey-weighted estimates · Population aged 15+ · 2020 excluded due to interrupted data collection. 2025 retained using BLS-adjusted survey weights.\n\n\nMy data comes from the American Time Use Survey, conducted by the Bureau of Labor Statistics.\nAfter excluding 2020 due to interruptions in data collection, I have approximately 250,000 respondents across 22 survey years.\nEach respondent provides a diary documenting their activities over a 24-hour period. I use survey weights to estimate population-level patterns rather than simply averaging the raw responses.\nAn especially useful feature of this dataset is its hierarchical classification system. Activities can be examined at three different levels of specificity, from broad categories such as personal care to individual activities such as sleeplessness."
   },
   {
     "objectID": "Analysis/presentation/presentation.html#how-do-americans-spend-their-time",
     "href": "Analysis/presentation/presentation.html#how-do-americans-spend-their-time",
     "title": "How Americans Spend Their Time",
-    "section": "How do Americans Spend Their Time?",
-    "text": "How do Americans Spend Their Time?"
+    "section": "How Do Americans Spend Their Time?",
+    "text": "How Do Americans Spend Their Time?\n\n\n\n\n\n\n\n\n9.79 hrs\nPersonal care\n4.60 hrs\nSocializing, relaxing, and leisure\n3.09 hrs\nWork and work-related activities\n\n\nI started by examining the broad distribution of time in the most recent survey year, 2025.\nPersonal care is by far the largest category, which is unsurprising given that it includes sleeping.\nWhat initially surprised me was that work and work-related activities accounted for only about three hours per day, less than socializing, relaxing, and leisure.\nThis illustrates an important distinction that I will return to later: these are population-level averages. They include people who are not employed, as well as people who did not work on their particular diary day.\nWith this baseline established, I wanted to examine how these allocations have changed historically."
   },
   {
     "objectID": "Analysis/presentation/presentation.html#how-has-time-use-changed",
     "href": "Analysis/presentation/presentation.html#how-has-time-use-changed",
     "title": "How Americans Spend Their Time",
-    "section": "How has Time Use Changed?",
-    "text": "How has Time Use Changed?"
+    "section": "How Has Time Use Changed?",
+    "text": "How Has Time Use Changed?\n\n\n\n\n\n\nPersonal care increased by nearly 28 minutes per day, while work and travel declined. Socializing, relaxing, and leisure changed by less than three minutes.\n\n\nThis graph compares weighted mean activity durations in 2003 and 2025 across all 18 broad activity categories.\nPersonal care experienced the largest absolute increase, at approximately 28 minutes per day. Work and work-related activities declined by approximately 18 minutes, and travel declined by approximately 15 minutes.\nWhat I want to draw particular attention to, however, is socializing, relaxing, and leisure. Across more than two decades, its average duration changed by less than three minutes.\nDoes that necessarily mean that the way Americans spend their leisure time has remained relatively unchanged?\nAs I noted in my initial exploration, broad categories may conceal substantial changes in their constituent activities."
   },
   {
     "objectID": "Analysis/presentation/presentation.html#detailed-historical-changes",
     "href": "Analysis/presentation/presentation.html#detailed-historical-changes",
     "title": "How Americans Spend Their Time",
     "section": "Detailed Historical Changes",
-    "text": "Detailed Historical Changes"
+    "text": "Detailed Historical Changes\n\n\n\n\n\n\nPlaying games increased by 14.2 minutes per day, while socializing and communicating declined by 9.1 minutes and reading for personal interest declined by 5.7 minutes.\n\n\nI then extended the analysis to the most detailed level of activity classification.\nRather than selecting activities based on my expectations, I calculated the absolute historical changes across all 431 detailed activities and plotted the eight activities with the largest changes.\nWe can now see much more specific patterns.\nSleeping increased by approximately 26 minutes per day, playing games increased by 14 minutes, and computer use for leisure increased by about six minutes.\nMeanwhile, socializing and communicating, reading for personal interest, and non-grocery shopping declined.\nEach panel uses its own vertical scale, so the shapes of the trends are easier to see, but their visual slopes should not be directly compared.\nThese findings led me to my second research question: how do these changes in population averages arise?"
   },
   {
     "objectID": "Analysis/presentation/presentation.html#understanding-population-level-changes",
     "href": "Analysis/presentation/presentation.html#understanding-population-level-changes",
     "title": "How Americans Spend Their Time",
     "section": "Understanding Population-Level Changes",
-    "text": "Understanding Population-Level Changes\n\\[\nM = P \\times D\n\\]\n\nM: Population mean duration\nP: Proportion participating\nD: Mean duration among participants"
+    "text": "Understanding Population-Level Changes\n\\[\nM = P \\times D\n\\]\n\n\n\\(M\\)\nPopulation mean duration\nAverage time across everyone, including non-participants.\n\n\\(P\\)\nParticipation rate\nProportion engaging in the activity on their diary day.\n\n\\(D\\)\nConditional duration\nAverage time among those who participated.\n\n\nFor example, if 20% of respondents participate for an average of 60 minutes:\n\\[\nM = 0.20 \\times 60 = 12 \\text{ minutes}\n\\]\n\n\nA population-level average does not tell us how long a typical participant spends on an activity.\nInstead, it is the product of two quantities: the proportion of people who participate and the average duration among those participants.\nFor example, if 20 percent of respondents engage in an activity for an average of one hour, the population mean is only 12 minutes.\nConsequently, an increase in the population mean could arise because more people participate, because participants spend longer on the activity, or through a combination of both.\nI wanted to distinguish these two components of historical change."
   },
   {
     "objectID": "Analysis/presentation/presentation.html#decomposing-historical-changes",
     "href": "Analysis/presentation/presentation.html#decomposing-historical-changes",
     "title": "How Americans Spend Their Time",
     "section": "Decomposing Historical Changes",
-    "text": "Decomposing Historical Changes"
+    "text": "Decomposing Historical Changes\n\n\n\n\n\n\nSimilar changes in population-level duration can arise from fundamentally different combinations of participation and conditional duration.\n\n\nUsing the relationship from the previous slide, I mathematically decomposed historical changes into participation and conditional-duration components.\nThe colored bars represent these contributions, while the white points represent the net changes.\nConsider three contrasting examples.\nSleeping increased almost entirely because of increased duration, rather than increased participation.\nMain-job work declined primarily because fewer respondents worked on their diary day. In fact, conditional working duration increased slightly.\nFinally, playing games increased through both components. Participation rose from approximately eight to fifteen percent, while duration among participants increased by approximately 31 minutes.\nThese are descriptive mathematical contributions, not evidence of causal mechanisms.\nThe next question is whether these aggregate patterns are shared across demographic groups."
   },
   {
     "objectID": "Analysis/presentation/presentation.html#differences-across-age-groups",
     "href": "Analysis/presentation/presentation.html#differences-across-age-groups",
     "title": "How Americans Spend Their Time",
     "section": "Differences Across Age Groups",
-    "text": "Differences Across Age Groups"
+    "text": "Differences Across Age Groups\n\n\n\n\n\n\nTelevision and movie viewing declined by 30.5 minutes among respondents aged 15–24, but increased by 33.3 minutes among those aged 65–74.\n\n\nFor the demographic analysis, I calculated the same activity measures separately across seven age groups.\nThis heatmap displays the eight activities with the largest absolute historical change in any age group.\nOne particularly striking example is television and movie viewing.\nFor respondents aged 15 to 24, viewing declined by approximately 30 minutes per day. For those aged 65 to 74, it increased by approximately 33 minutes.\nOther notable patterns include increased time playing games among younger respondents and declining time spent reading for personal interest among older respondents.\nThese comparisons demonstrate the limitations of describing historical change through a single population-level average.\nImportantly, these are comparisons of age groups across survey years, rather than tracking the same individuals as they age."
   },
   {
     "objectID": "Analysis/presentation/presentation.html#contextualizing-working-time",
     "href": "Analysis/presentation/presentation.html#contextualizing-working-time",
     "title": "How Americans Spend Their Time",
     "section": "Contextualizing Working Time",
-    "text": "Contextualizing Working Time"
+    "text": "Contextualizing Working Time\n\n\n\n\n\n\nIn 2025, employed respondents averaged approximately 6.2 hours of main-job work on weekdays, compared with 1.5 hours on weekends.\n\n\nFinally, I returned to the question that emerged from my initial exploration: why was average working time only approximately three hours per day?\nHere, I distinguish the overall population from employed respondents on weekdays and weekends.\nIn 2025, employed respondents averaged approximately six hours of main-job work on weekdays, compared with one and a half hours on weekends.\nHowever, among employed weekday respondents who actually worked, the average duration was approximately eight hours.\nThe three panels demonstrate how employment status, diary day, participation, and conditional duration provide different perspectives on working time.\nThis returns us to the importance of understanding exactly what a population-level average represents."
   },
   {
     "objectID": "Analysis/presentation/presentation.html#key-takeaways",
     "href": "Analysis/presentation/presentation.html#key-takeaways",
     "title": "How Americans Spend Their Time",
     "section": "Key Takeaways",
-    "text": "Key Takeaways"
+    "text": "Key Takeaways\n\n\n01\nWhat?\nBroad activity categories can conceal substantial changes in their constituent activities.\n\n02\nHow?\nChanges in population means reflect different combinations of participation and conditional duration.\n\n03\nFor whom?\nHistorical patterns can differ considerably, and even reverse direction, across demographic groups.\n\n\nReturning to my original three questions, there are three main findings I want to emphasize.\nFirst, relatively stable broad categories can conceal substantial changes in more specific activities.\nSecond, population-level changes can arise through different combinations of participation and duration.\nFinally, historical trends are not necessarily uniform across demographic groups.\nTogether, these findings demonstrate the value of examining time use at multiple levels of specificity, rather than relying exclusively on aggregate averages."
   },
   {
     "objectID": "Analysis/presentation/presentation.html#limitations-and-next-steps",
@@ -228,7 +228,7 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site\nTesting Testing いいですか\nえええ驚いた\nなぜ"
+    "text": "About this site\nTesting Testing いいですか\nえええ驚いた\nなぜ\n\n\n\n Back to top"
   },
   {
     "objectID": "Analysis/analysis_atus.html",
@@ -1013,5 +1013,82 @@
     "title": "Interactive Apps and Dashboards with Shiny",
     "section": "Practice and resources",
     "text": "Practice and resources\nPractice with the lecture apps\n\nApp 1: add a selectInput() that changes the histogram color\nApp 3: add a third value box showing the busiest day\nApp 4: add a selectInput() for manufacturer, or a card with a boxplot of hwy by class\nDeploy App 3 or App 4 to shinyapps.io and share the link\n\nResources\n\nShiny docs and gallery: shiny.posit.co\nbslib docs: rstudio.github.io/bslib\nMastering Shiny by Hadley Wickham (free online): mastering-shiny.org\nFont Awesome icons: fontawesome.com/icons"
+  },
+  {
+    "objectID": "appendix.html#data-preperation-and-methodology",
+    "href": "appendix.html#data-preperation-and-methodology",
+    "title": "Technical Appendix",
+    "section": "Data Preperation and Methodology",
+    "text": "Data Preperation and Methodology"
+  },
+  {
+    "objectID": "appendix.html#analysis-notebooks",
+    "href": "appendix.html#analysis-notebooks",
+    "title": "Technical Appendix",
+    "section": "Analysis Notebooks",
+    "text": "Analysis Notebooks\n\nData Exploration\nBroad Activity Analysis\nDetailed Activity Analysis\nDemographic Analysis\nSankey Analysis"
+  },
+  {
+    "objectID": "appendix.html#reproducability",
+    "href": "appendix.html#reproducability",
+    "title": "Technical Appendix",
+    "section": "Reproducability",
+    "text": "Reproducability"
+  },
+  {
+    "objectID": "appendix.html#ai-use-and-acknowledgments",
+    "href": "appendix.html#ai-use-and-acknowledgments",
+    "title": "Technical Appendix",
+    "section": "AI Use and Acknowledgments",
+    "text": "AI Use and Acknowledgments"
+  },
+  {
+    "objectID": "Analysis/presentation/presentation.html#research-questions",
+    "href": "Analysis/presentation/presentation.html#research-questions",
+    "title": "How Americans Spend Their Time",
+    "section": "Research Questions",
+    "text": "Research Questions\nEveryone has the same 24 hours in a day. How we allocate those hours, however, can change considerably.\n\n\n01\nWhat?\nHow has Americans’ allocation of time changed between 2003 and 2025?\n\n02\nHow?\nDo these changes reflect differences in participation or activity duration?\n\n03\nFor whom?\nHow do these historical patterns differ across demographic groups?\n\n\nTime is a particularly interesting resource to study because, unlike money or other resources, everyone has the same 24 hours available each day.\nI wanted to investigate how Americans allocate that time and how those allocations have changed over the past two decades.\nI approached this through three questions. First, what activities have changed? Second, are those changes driven by differences in participation or by how long people engage in an activity? Finally, do these population-level patterns extend across different demographic groups?"
+  },
+  {
+    "objectID": "Analysis/presentation/presentation.html#data-preparation-and-analytical-pipeline",
+    "href": "Analysis/presentation/presentation.html#data-preparation-and-analytical-pipeline",
+    "title": "How Americans Spend Their Time",
+    "section": "Data Preparation and Analytical Pipeline",
+    "text": "Data Preparation and Analytical Pipeline\n\n\n01\nIntegrate\n\nMerge activity summary and respondent files\nValidate respondent identifiers\nExclude incomplete 2020 survey coverage\n\n\n02\nOrganize\n\nConstruct three-tier activity hierarchy\nMap codes to the BLS activity lexicon\nRetain demographic and survey variables\n\n\n03\nValidate & Summarize\n\nVerify 1,440 minutes per diary\nVerify consistency across activity tiers\nDevelop reusable weighted summaries\n\n\n\nRaw data → Validated respondent-level data → Reusable analytical functions → Visualizations\n\n\nBefore creating the visualizations, a substantial portion of this project involved preparing the data.\nI merged the activity summary and respondent files, resulting in a dataset with 571 variables before subsequent aggregation.\nI then reconstructed the hierarchical activity classification and mapped the activity codes to descriptive labels using the BLS coding lexicon. I used an AI-assisted conversion of the lexicon to CSV, which I hand-checked and validated against the dataset.\nI also verified that every diary accounted for exactly 1,440 minutes and that activity durations were consistent across the levels of aggregation.\nFinally, I developed reusable functions for calculating survey-weighted activity statistics, both across the entire population and within demographic groups.\nThis infrastructure is what makes the subsequent visualizations possible."
+  },
+  {
+    "objectID": "Analysis/presentation/presentation.html#composition-demo",
+    "href": "Analysis/presentation/presentation.html#composition-demo",
+    "title": "How Americans Spend Their Time",
+    "section": "",
+    "text": "To investigate what these broad averages might conceal, I developed an interactive visualization that allows users to explore the composition of all 18 broad activity categories.\n[Start with Socializing, relaxing, and leisure.]\nAlthough the overall duration of this category has changed very little, relaxing and leisure increased by approximately 17 minutes per day, while socializing and communicating declined by approximately nine minutes.\n[Hover over the relevant segments.]\nThe hover information allows us to examine both the absolute duration and proportional contribution of each constituent activity.\n[Switch the dropdown to Household activities.]\nWe can apply exactly the same analysis to an entirely different activity category. Here, for example, food preparation, presentation, and cleanup increased by approximately 11 minutes per day.\nThe value of this visualization is that it allows the audience to conduct their own exploration, rather than being restricted to the particular activities that I have chosen to highlight."
+  },
+  {
+    "objectID": "Analysis/presentation/presentation.html#interpreting-the-findings",
+    "href": "Analysis/presentation/presentation.html#interpreting-the-findings",
+    "title": "How Americans Spend Their Time",
+    "section": "Interpreting the Findings",
+    "text": "Interpreting the Findings\n\n\nMeasurement\n\nOne 24-hour diary per respondent\nPrimary activities rather than all simultaneous behaviors\nParticipation measured on a particular diary day\n\n\nComparability\n\nChanging population composition\nHistorical activity classification changes\nVariation in sample sizes across activities and years\n\n\n\nHistorical differences are descriptive estimates, not evidence of individual or causal change.\n\n\nThere are a few important considerations when interpreting these findings.\nThe survey captures a single day in each respondent’s life, rather than tracking individuals longitudinally.\nAdditionally, activities are classified according to a standardized coding system, which does not necessarily capture all dimensions of a behavior. For example, computer use for leisure is not equivalent to total screen time.\nHistorical comparisons also need to account for changing population composition, changes in activity definitions, and differences in sample sizes.\nMy analysis is currently descriptive, so I am identifying patterns worth investigating rather than establishing statistically significant or causal relationships."
+  },
+  {
+    "objectID": "Analysis/presentation/presentation.html#beyond-these-snapshots",
+    "href": "Analysis/presentation/presentation.html#beyond-these-snapshots",
+    "title": "How Americans Spend Their Time",
+    "section": "Beyond These Snapshots",
+    "text": "Beyond These Snapshots\nThe visualizations presented today represent only a small subset of what this dataset has to offer.\n\n\nHistorical Patterns\n\nChanges in travel following the pandemic\nChanges in government and civic activities\nLonger-term shifts in exercise and recreation\n\n\nBehavioral Patterns\n\nIncreasing participation in food preparation\nChanging patterns of sleep and sleeplessness\nChanges in reading and communication habits\n\n\nDemographic Differences\n\nDifferences across stages of life\nEducational and employment status\nWeekday versus weekend behavior\n\n\n\nThe analytical pipeline is already established. The next step is expanding the breadth and depth of the visual narrative.\n\n\nWhat I have presented today represents only a few snapshots of what this dataset has to offer.\nThere are numerous other interesting patterns that I have encountered throughout my exploration.\nFor example, there were noticeable changes in travel and government-related activities around the pandemic, as well as interesting longer-term changes in exercise, food preparation, and sleeplessness.\nFor the sake of time, I have not included many of these findings today.\nAt this point, however, I have built the underlying pipeline to readily reproduce and adapt these visualizations for different activities and demographic groupings.\nI plan to incorporate many more of these findings into the final website, while also allowing users to explore questions of their own."
+  },
+  {
+    "objectID": "Analysis/presentation/presentation.html#future-development",
+    "href": "Analysis/presentation/presentation.html#future-development",
+    "title": "How Americans Spend Their Time",
+    "section": "Future Development",
+    "text": "Future Development\n\n\n\n\nInteractive Exploration\n\nExpand demographic comparisons\nExplore episode-level temporal patterns\nDevelop a navigable activity hierarchy\nExtend the existing Shiny prototype\n\nWork in progress\n\n\nOne additional direction I wanted to briefly preview is this Sankey visualization.\nI initially developed it as another way of representing the composition of activity categories, but became more ambitious about what I wanted the visualization to accomplish.\nThe widths of the connections represent the distribution of time across the different levels of the activity classification system.\nI have already developed a Shiny prototype that allows users to select a year and explore different branches of the hierarchy.\nUltimately, I would like to develop a more dynamic experience, where users can navigate through the activity hierarchy itself, progressively revealing more detailed activities.\nI also want to explore the episode-level data to visualize when activities occur throughout the day, rather than only how much time is spent on them.\nThese are directions I hope to pursue as I complete the final website and the optional bonus components.\nThank you."
+  },
+  {
+    "objectID": "Analysis/presentation/presentation.html#section",
+    "href": "Analysis/presentation/presentation.html#section",
+    "title": "How Americans Spend Their Time",
+    "section": "",
+    "text": "Thank You\nQuestions?\n \nMaxwell Taylor\nAmerican Time Use Survey: 2003–2025\nProject Website (unfinished) | GitHub Repository\n\n\nThank you for listening. I would be happy to answer any questions or hear suggestions for additional directions to explore in the final project."
   }
 ]

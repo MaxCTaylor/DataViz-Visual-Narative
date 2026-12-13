@@ -1,0 +1,20 @@
+---
+title: "Technical Appendix"
+toc: true
+---
+
+## Data and Sources
+
+## Data Preperation and Methodology
+
+## Analysis Notebooks
+
+- [Data Exploration](Analysis/explore_atus.ipynb)
+- [Broad Activity Analysis](Analysis/analysis_atus.ipynb)
+- [Detailed Activity Analysis](Analysis/analysis_detailed.ipynb)
+- [Demographic Analysis](Analysis/analysis_demographics.ipynb)
+- [Sankey Analysis](Analysis/analysis_sankey.ipynb)
+
+## Reproducability
+
+## AI Use and Acknowledgments

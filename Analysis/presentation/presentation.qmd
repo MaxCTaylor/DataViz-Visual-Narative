@@ -142,7 +142,6 @@ Survey-weighted estimates · Population aged 15+ ·
 2020 excluded due to interrupted data collection.
 2025 retained using BLS-adjusted survey weights.
 :::
-:::
 
 ::: {.notes}
 
