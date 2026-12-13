@@ -1,11 +1,19 @@
 ---
-title: "DataViz.Narrative"
+title: "How America Spends Its Time"
+subtitle: "An Analysis of the American Time Use Survey, 2003-2025"
 author: Maxwell Taylor
 date: today
+toc: true
+toc-title: "In this story"
+number-sections: false
+page-layout: article
 ---
 
-Good morning
+<!-- Introduction -->
 
-This is a Quarto website.
+<!-- Main Narrative Sections -->
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+<!-- Conclusion -->
+
+[About the project](about.qmd) |
+[Technical appendix](appendix.qmd)
