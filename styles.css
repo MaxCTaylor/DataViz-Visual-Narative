@@ -1,1 +1,18 @@
 /* Site-wide custom styles */
+
+/* Project Summary Statistics */
+
+.project-stats {
+    text-align: center;
+    padding: 1.5rem 0;
+    margin: 1.5rem 0;
+    border-top: 1px solid var(--bs-border-color);
+    border-bottom: 1px solid var(--bs-border-color);
+}
+
+.stat-value {
+    font-size: 2rems;
+    font-weight: 700;
+    color: var(--bs-primary);
+    line-height: 1.2;
+}

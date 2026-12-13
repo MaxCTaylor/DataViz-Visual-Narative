@@ -1,12 +1,49 @@
 ---
-title: "About"
+title: "About the project"
+toc: false
+page-layout: article
 ---
 
-About this site
+::: {.grid .project-stats}
 
-Testing Testing
-いいですか
+::: {.g-col-12 .g-col-md-4}
+[250, 172]{.stat-value}
 
-えええ驚いた
+Survey respondents
+:::
 
-なぜ
+::: {.g-col-12 .g-col-md-4}
+[2003-2025]{.stat-value}
+
+Study period (2020 excluded)
+:::
+
+::: {.g-col-12 .g-col-md-4}
+[431]{.stat-value}
+
+Detailed activity categories
+:::
+
+:::
+
+## The Project
+
+<!-- Class description, project motivation, objectives, scope -->
+
+## The Data
+
+<!-- ATUS overview -->
+
+## Analytical Approach
+
+<!-- Overview of analytical framework -->
+
+For detailed methodology and reproducibility, see the [Technical Appendix](appendix.qmd)
+
+## About the Author
+
+**Maxwell Taylor**
+
+Georgetown University | Data Visualization | Fall 2026
+
+[Project Repository](https://github.com/MaxCTaylor/DataViz-Visual-Narative)

@@ -61,5 +61,5 @@ format:
 execute:
   echo: false
   warning: false
-  error: true
+  error: false
   freeze: auto
