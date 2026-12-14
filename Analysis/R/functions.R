@@ -84,4 +84,56 @@ aggregate_activity_tier <- function(data, activity_groups) {
   result
 }
 
+# Historical Changes, adapted from analysis_detailed + demographics
+
+calculate_endpoint_changes <- function(
+  data,
+  id_columns = c(
+    "activity",
+    "activity_label",
+    "parent_activity",
+    "parent_label",
+    "classification_notes"
+  ),
+  metrics = c("mean_minutes", "n_participants"),
+  start_year = 2003,
+  end_year = 2025
+) {
+  results <- data |>
+    filter(TUYEAR %in% c(start_year, end_year)) |>
+    select(all_of(c(id_columns, "TUYEAR", metrics))) |>
+    pivot_wider(
+      names_from = TUYEAR,
+      values_from = all_of(metrics),
+      names_glue = "{.value}_{TUYEAR}"
+    ) |>
+    mutate(
+      absolute_change = .data[[paste0("mean_minutes_", end_year)]] -
+        .data[[paste0("mean_minutes_", start_year)]],
+      change_magnitude = abs(absolute_change)
+    )
+
+  if ("participation_percent" %in% metrics) {
+    results <- results |>
+      mutate(
+        participation_change = .data[[paste0(
+          "participation_percent_",
+          end_year
+        )]] -
+          .data[[paste0("participation_percent_", start_year)]]
+      )
+  }
+
+  if ("conditional_minutes" %in% metrics) {
+    results <- results |>
+      mutate(
+        conditional_change = .data[[paste0("conditional_minutes_", end_year)]] -
+          .data[[paste0("conditional_minutes_", start_year)]]
+      )
+  }
+
+  results |>
+    arrange(desc(change_magnitude))
+}
+
 # nolint end
