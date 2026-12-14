@@ -1,5 +1,6 @@
 # nolint start: object_usage_linter.
-# function originally in analysis_atus
+
+# Summary function originally in analysis_atus, expanded for analysis_demographics as well
 summarise_annual_activities <- function(
   data,
   activity_columns,
@@ -52,6 +53,35 @@ summarise_annual_activities <- function(
   }
 
   results
+}
+
+# Activity Aggregation adapted from analysis_atus
+aggregate_activity_tier <- function(data, activity_groups) {
+  result <- data |>
+    select(
+      # Using Analysis\Data\Raw\atuscpscodebk0325.pdf,
+      # Analysis\Data\Raw\atusintcodebk0325.pdf,
+      # Analysis\Data\Raw\atusintcodebk0325.interview.pdf
+      TUCASEID, # Respondent ID
+      TUYEAR, # Year
+      TUFNWGTP, # ATUS Final Weight
+      TEAGE, # Age
+      TESEX, # Sex
+      PEEDUCA, # Highest Education
+      TELFS, # Labor Force Status
+      TESCHENR, # School Enrolment
+      TUDIARYDAY # Day of the week, 1 = sunday
+    )
+
+  for (code in names(activity_groups)) {
+    column_name <- paste0("code_", code)
+    result[[column_name]] <- rowSums(
+      data |>
+        select(all_of(activity_groups[[code]]))
+    )
+  }
+
+  result
 }
 
 # nolint end
