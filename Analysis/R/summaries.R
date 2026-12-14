@@ -1,9 +1,15 @@
 # nolint start: object_usage_linter.
 # function originally in analysis_atus
-summarise_annual_activities <- function(data, activity_columns) {
-  data |>
-    group_by(TUYEAR) |>
+summarise_annual_activities <- function(
+  data,
+  activity_columns,
+  group_variables = character()
+) {
+  results <- data |>
+    group_by(TUYEAR, across(all_of(group_variables))) |>
     summarise(
+      n_respondents = n(),
+      total_weight = sum(TUFNWGTP),
       across(
         all_of(activity_columns),
         list(
@@ -21,7 +27,12 @@ summarise_annual_activities <- function(data, activity_columns) {
       .groups = "drop"
     ) |>
     pivot_longer(
-      cols = -TUYEAR,
+      cols = -all_of(c(
+        "TUYEAR",
+        group_variables,
+        "n_respondents",
+        "total_weight"
+      )),
       names_to = c("activity", ".value"),
       names_sep = "__"
     ) |>
@@ -35,6 +46,12 @@ summarise_annual_activities <- function(data, activity_columns) {
         "Post-2020"
       )
     )
+  if (length(group_variables) == 0) {
+    results <- results |>
+      select(-n_respondents, -total_weight)
+  }
+
+  results
 }
 
 # nolint end
