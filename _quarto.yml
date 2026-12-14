@@ -8,6 +8,8 @@ website:
   title: "American Time Use"
   navbar:
     pinned: true
+    background: primary
+    foreground: "#FFFFFF"
     left:
       - href: index.qmd
         text: Home
@@ -47,6 +49,7 @@ format:
   html:
     theme:
       - cosmo
+      - brand
     css: styles.css
     toc: true
     embed-resources: true

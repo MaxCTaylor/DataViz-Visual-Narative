@@ -1,0 +1,41 @@
+# many colors inspired by the fisualize R package (I saw something about it on Instagram, and liked it)
+# https://nschiett.github.io/fishualize/
+
+color:
+  palette:
+    # Arcanthrus olivaceus
+    ocean: "#1D373A"
+    teal: "#3E938B"
+
+    # Balistapus undulatus
+    amber: "#E27B0C"
+
+    # Bodianus rufus
+    violet: "#48439B"
+
+    # Custom neutral colors
+    paper: "#FAFAF8"
+    charcoal: "#253438"
+    muted: "#59636C"
+    grid: "#DCE1E0"
+
+  background: paper
+  foreground: charcoal
+  primary: ocean
+  secondary: violet
+  link: violet
+
+typography:
+  fonts:
+    - family: Arial
+      source: system
+  base:
+    family: Arial
+    size: 1rem
+    line-height: 1.65
+
+  headings:
+    family: Arial
+    weight: 700
+    color: ocean
+    line-height: 1.2

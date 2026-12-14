@@ -16,3 +16,37 @@
     color: var(--bs-primary);
     line-height: 1.2;
 }
+
+/* Site-wide Visual Identity */
+
+.navbar {
+    border-bottom: 3px solid #E27B0C;
+}
+
+.navbar-title {
+    font-weight: 700;
+}
+
+#title-block-header .title {
+    font-weight: 700;
+    letter-spacing: -0.025em;
+}
+
+#title-block-header .subtitle {
+    color: #59636C;
+}
+
+h2 {
+    border-bottom: 1px solid #DCE1E0;
+    padding-bottom: 0.4rem;
+    margin-top: 2rem;
+}
+
+/* Figure Captions */
+
+figcaption,
+.figure-caption {
+    color: #59636C;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
