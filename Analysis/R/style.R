@@ -190,4 +190,18 @@ style_plotly <- function(p, base_size = 13) {
     plotly::config(displaylogo = FALSE)
 }
 
+# Adaptive text color based on WCAG relative luminance (ChatGPT advized)
+contrast_text_color <- function(colors) {
+  rgb <- t(col2rgb(colors)) / 255
+
+  rgb_linear <- ifelse(
+    rgb <= 0.04045,
+    rgb / 12.92,
+    ((rgb + 0.055) / 1.055)^2.4
+  )
+  luminance <- rgb_linear %*% c(0.2126, 0.7152, 0.0722)
+
+  ifelse(luminance > 0.179, "black", "white")
+}
+
 # nolint end
