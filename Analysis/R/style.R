@@ -56,6 +56,24 @@ employment_palette <- c(
   "Employed: Weekend" = atus_colors[["violet"]]
 )
 
+year_palette <- fishualize::fish(
+  n = 5,
+  option = "Acanthurus_olivaceus"
+)
+
+# From ChatGPT, col2RGB converts hex to RGB,
+# convertColor() converts RGB to CIELAB,
+# which first dimension = perceptual lightness
+lightness <- grDevices::convertColor(
+  t(col2rgb(year_palette)) / 255,
+  from = "sRGB",
+  to = "Lab"
+)[, 1]
+
+year_palette <- year_palette[
+  order(lightness, decreasing = TRUE)
+]
+
 # Shared ggplot Theme
 theme_atus <- function(
   base_size = 12,
@@ -149,6 +167,27 @@ theme_atus <- function(
       legend.key = element_blank(),
       plot.margin = margin(12, 16, 12, 12)
     )
+}
+
+# Shared Plotly Theme
+style_plotly <- function(p, base_size = 13) {
+  p |>
+    plotly::layout(
+      font = list(
+        family = "Arial, sans-serif",
+        size = base_size,
+        color = atus_colors[["charcoal"]]
+      ),
+      paper_bgcolor = atus_colors[["paper"]],
+      plot_bgcolor = atus_colors[["paper"]],
+      title = list(
+        font = list(
+          size = base_size * 1.4,
+          color = atus_colors[["ocean"]]
+        )
+      )
+    ) |>
+    plotly::config(displaylogo = FALSE)
 }
 
 # nolint end
