@@ -11,7 +11,7 @@
 }
 
 .stat-value {
-    font-size: 2rems;
+    font-size: 2rem;
     font-weight: 700;
     color: var(--bs-primary);
     line-height: 1.2;
@@ -69,7 +69,7 @@ main.content,
 }
 
 /* Interactive Graphics */
-.cell-output-display .htlm-widget,
+.cell-output-display .html-widget,
 .cell-output-display .plotly,
 .cell-output-display iframe {
     width: 100% !important;

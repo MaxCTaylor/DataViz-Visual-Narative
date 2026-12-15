@@ -45,7 +45,7 @@ website:
   back-to-top-navigation: true
 
   page-footer:
-    left: "Maxwell Taylor | Georgetown University<br>MATH-1505 Data VIsualization | Fall 2026"
+    left: "Maxwell Taylor | Georgetown University<br>MATH-1505 Data Visualization | Fall 2026"
 
 format:
   html:

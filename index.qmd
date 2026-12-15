@@ -11,10 +11,44 @@ notebook-links: false
 ---
 
 <!-- Introduction -->
+## 00 - Everyone has 24 hours
+
+Unique among resources used in daily life, time is fixed. In other words, we all have the exact same 24 hours in a day, every day, every year. Despite this universal constraint, everyone spends their 1,440 minutes in a unique way. Examining how people allocate their limited time across work, leisure, family, education, and other activities can not only offer insight into their lifestyles, priorities, and circumstances, but also reveal broader changes in society.
+
+The American Time Use Survey, conducted annually by the U.S. Bureau of Labor Statistics since 2003, collects detailed 24-hour activity diaries from Americans 15 and older across the country. From 2003 to 2025 (excluding 2020 due to pandemic-related interruptions to data collection), the dataset encompasses 250,172 respondents. That's a quarter of a million diaries, each containing no more and no less than 1,440 minutes, classified using 431 detailed activities, accompanied by age, sex, race, education and employment status, and more demographic data. The ATUS is publicly available complete with survey weights to account for sampling design and response rate, and provides credible, highly granular, demographically rich, historically comparable data. 
+
+::: {.project-stats}
+
+::: {.stats-item}
+[250,172]{.stat-value}
+
+[Respondents]{.stat-label}
+:::
+
+::: {.stat-item}
+[22]{.stat-value}
+
+[Survey years]{.stat-label}
+:::
+
+::: {.stat-item}
+[431]{.stat-value}
+
+[Detailed activities]{.stat-label}
+:::
+
+:::
+
+::: {.research-question}
+
+My analysis of the ATUS sought to explore a central question: How has Americans’ allocation of time changed over the past two decades? The answer to this question necessitated two more: Do these changes reflect differences in participation, duration, or both? And how do these patterns differ across demographic groups?
+
+:::
 
 {{< embed Analysis/analysis_atus.ipynb#fig-daily-allocation >}}
 
-{{< embed Analysis/analysis_demographics.ipynb#fig-state-time-use >}}
+The very first thing I investigated, a basic distribution of mean time spent, immediately revealed counterintuitive results that begged further analysis. Personal Care accounting for the most time spent is unsurprising, as sleep is included in the broader category. What was surprising was the low working-time average, at only an average of 3.09 hours of work and work-related activities a day, especially as it fell below 4.60 hours of socializing, relaxing, and leisure. This was the first hint that, when working with data that both averages across the population and has three levels of activity categorization, delving into more specificity can help explain initially unintuitive, surface-level patterns.
+
 
 <!-- Main Narrative Sections -->
 
