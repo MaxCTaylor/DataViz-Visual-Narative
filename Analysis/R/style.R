@@ -95,6 +95,20 @@ education_palette <- setNames(
   )
 )
 
+# Sequential Plotly color scales: create a gradient for each activity color
+sequential_colorscale <- function(color, n = 7) {
+  colors <- grDevices::colorRampPalette(
+    c(atus_colors[["paper"]], color)
+  )(n)
+  base::Map(
+    function(position, color) {
+      list(position, color)
+    },
+    seq(0, 1, length.out = n),
+    colors
+  )
+}
+
 # From ChatGPT, col2RGB converts hex to RGB,
 # convertColor() converts RGB to CIELAB,
 # which first dimension = perceptual lightness
