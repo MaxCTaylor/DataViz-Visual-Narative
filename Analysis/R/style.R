@@ -64,6 +64,37 @@ year_palette <- fishualize::fish(
   option = "Acanthurus_olivaceus"
 )
 
+# Sex comparison
+sex_palette <- c(
+  "Male" = atus_colors[["teal"]],
+  "Female" = atus_colors[["violet"]]
+)
+
+# Education attainment
+education_palette <- fishualize::fish(
+  n = 5,
+  option = "Callanthias_australis"
+)
+
+education_lightness <- grDevices::convertColor(
+  t(col2rgb(education_palette)) / 255,
+  from = "sRGB",
+  to = "Lab"
+)[, 1]
+
+education_palette <- setNames(
+  education_palette[
+    order(education_lightness, decreasing = TRUE)
+  ],
+  c(
+    "Less than high school",
+    "High school",
+    "Some college/associate",
+    "Bachelor's",
+    "Graduate degree"
+  )
+)
+
 # From ChatGPT, col2RGB converts hex to RGB,
 # convertColor() converts RGB to CIELAB,
 # which first dimension = perceptual lightness
