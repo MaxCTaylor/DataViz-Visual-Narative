@@ -2,6 +2,8 @@ project:
   type: website
   resources:
     - shiny-live/
+  preview:
+    watch-inputs: false
   output-dir: docs
 
 website:
@@ -51,8 +53,9 @@ format:
       - cosmo
       - brand
     css: styles.css
+    fig-align: center
     toc: true
-    embed-resources: true
+    embed-resources: false
     include-before-body: # To fix plotly not rendering, from ChatGPT
       text: |
         <script>

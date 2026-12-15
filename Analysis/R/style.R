@@ -1,6 +1,9 @@
 # nolint start: object_usage_linter.
 # Shared Visualization Theming
 
+# Static Graphic Resolution
+options(repr.plot.res = 240)
+
 # Brand Colors
 atus_colors <- c(
   ocean = "#1D373A",
@@ -185,9 +188,13 @@ style_plotly <- function(p, base_size = 13) {
           size = base_size * 1.4,
           color = atus_colors[["ocean"]]
         )
-      )
+      ),
+      autosize = TRUE
     ) |>
-    plotly::config(displaylogo = FALSE)
+    plotly::config(
+      displaylogo = FALSE,
+      responsive = TRUE
+    )
 }
 
 # Adaptive text color based on WCAG relative luminance (ChatGPT advized)
