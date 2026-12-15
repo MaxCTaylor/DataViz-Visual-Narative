@@ -7,6 +7,7 @@ toc: true
 toc-title: "In this story"
 number-sections: false
 page-layout: article
+notebook-links: false
 ---
 
 <!-- Introduction -->
