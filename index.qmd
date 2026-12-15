@@ -11,6 +11,10 @@ page-layout: article
 
 <!-- Introduction -->
 
+{{< embed Analysis/analysis_atus.ipynb#fig-daily-allocation >}}
+
+{{< embed Analysis/analysis_demographics.ipynb#fig-state-time-use >}}
+
 <!-- Main Narrative Sections -->
 
 <!-- Conclusion -->
