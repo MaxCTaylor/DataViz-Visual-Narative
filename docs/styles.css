@@ -51,12 +51,28 @@ figcaption,
     line-height: 1.5;
 }
 
-/* Analysis figure alignment */
+/* Shared Graphic Containers */
+main.content,
+.cell,
+.cell-output-display {
+    min-width: 0;
+    max-width: 100%;
+}
+
+/* Static Graphs */
 .cell-output-display img{
     display: block;
     width: 100%;
     max-width: 100%;
     height: auto;
-    margin-left: auto;
-    margin-right: auto;
+    margin: 0 auto;
+}
+
+/* Interactive Graphics */
+.cell-output-display .htlm-widget,
+.cell-output-display .plotly,
+.cell-output-display iframe {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto;
 }
