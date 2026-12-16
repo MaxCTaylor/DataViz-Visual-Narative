@@ -4,22 +4,22 @@ subtitle: "An Analysis of the American Time Use Survey, 2003-2025"
 author: Maxwell Taylor
 date: today
 toc: true
+number-sections: true
 toc-title: "In this story"
-number-sections: false
 page-layout: article
 notebook-links: false
 ---
 
 <!-- Introduction -->
-## 00 - Everyone has 24 hours
+## Everyone has 24 hours {.unnumbered}
 
-Unique among resources used in daily life, time is fixed. In other words, we all have the exact same 24 hours in a day, every day, every year. Despite this universal constraint, everyone spends their 1,440 minutes in a unique way. Examining how people allocate their limited time across work, leisure, family, education, and other activities can not only offer insight into their lifestyles, priorities, and circumstances, but also reveal broader changes in society.
+Unique among resources used in daily life, time is fixed. In other words, we all have the exact same 24 hours in a day, every day, every year. Despite this universal constraint, everyone spends their **1,440 minutes** in a unique way. Examining how people allocate their limited time across work, leisure, family, education, and other activities can not only offer insight into their lifestyles, priorities, and circumstances, but also reveal broader changes in society.
 
-The American Time Use Survey, conducted annually by the U.S. Bureau of Labor Statistics since 2003, collects detailed 24-hour activity diaries from Americans 15 and older across the country. From 2003 to 2025 (excluding 2020 due to pandemic-related interruptions to data collection), the dataset encompasses 250,172 respondents. That's a quarter of a million diaries, each containing no more and no less than 1,440 minutes, classified using 431 detailed activities, accompanied by age, sex, race, education and employment status, and more demographic data. The ATUS is publicly available complete with survey weights to account for sampling design and response rate, and provides credible, highly granular, demographically rich, historically comparable data. 
+The *American Time Use Survey*, conducted annually by the U.S. Bureau of Labor Statistics since 2003, collects detailed 24-hour activity diaries from Americans 15 and older across the country. From 2003 to 2025 (excluding 2020 due to pandemic-related interruptions to data collection), the dataset encompasses 250,172 respondents. That's a quarter of a million diaries, each containing no more and no less than 1,440 minutes, classified using 431 detailed activities, accompanied by age, sex, race, education and employment status, and more demographic data. The *ATUS* is publicly available complete with survey weights to account for sampling design and response rate, and provides credible, highly granular, demographically rich, historically comparable data. 
 
 ::: {.project-stats}
 
-::: {.stats-item}
+::: {.stat-item}
 [250,172]{.stat-value}
 
 [Respondents]{.stat-label}
@@ -41,7 +41,7 @@ The American Time Use Survey, conducted annually by the U.S. Bureau of Labor Sta
 
 ::: {.research-question}
 
-My analysis of the ATUS sought to explore a central question: How has Americans’ allocation of time changed over the past two decades? The answer to this question necessitated two more: Do these changes reflect differences in participation, duration, or both? And how do these patterns differ across demographic groups?
+My analysis of the *ATUS* sought to explore a central question: How has Americans’ allocation of time changed over the past two decades? The answer to this question necessitated two more: Do these changes reflect differences in participation, duration, or both? And how do these patterns differ across demographic groups?
 
 :::
 
@@ -51,6 +51,29 @@ The very first thing I investigated, a basic distribution of mean time spent, im
 
 
 <!-- Main Narrative Sections -->
+
+## How has American Time use Changed?
+
+As daily time allocation always sums to 1,440 minutes, an increase in time devoted to one activity necessitates a decrease elsewhere. To quantify these changes, we can compare the 18 Tier 1 activity categories (that is, the broadest level of classification) by the change in mean daily minutes between 2003 and 2025.
+
+{{< embed Analysis/analysis_atus.ipynb#fig-absolute-changes >}}
+
+We can see that between 2003 and 2025, time spent on [Personal care]{.activity-label} has increased by 28 minutes, while [Travel]{.activity-label} and [Work and work-related activities]{.activity-label} are allocated 15 and 18 minutes less per day, respectively. In contrast to these larger changes, [Socializing, relaxing, and leisure]{.activity-label} changed by less than 3 minutes per day. Two findings stand out: Firstly, not only is the working-time average surprisingly low, as discussed above, but the time dedicated to it has decreased the most since 2003 of all measured categories. Additionally, despite substantial technological and societal changes over the past two decades, the amount of time devoted to socializing, relaxing, and leisure has remained essentially unchanged. But does this mean that how Americans spend their leisure time has stayed the same?
+
+The *ATUS* breaks activities into a hierarchical structure. 18 Tier 1 categories, such as [Personal care]{.activity-label}, are broken down further into 107 Tier 2 subcategories, such as [Sleeping]{.activity-label}. This second tier is divided once more into 431 Tier 3 specific activities, such as [Sleeplessness]{.activity-label}. Utilizing this hierarchy, we can reveal that relative stability in a broad category does not necessarily imply stability in its constituent activities. Using the interactive graph below, you can select different Tier 1 categories to explore their composition and how it has changed over time, as well as hover over each activity to reveal more information. 
+
+{{< embed Analysis/analysis_atus.ipynb#fig-composition-interactive >}}
+
+Looking at the [Socializing, relaxing, and leisure]{.activity-label} breakdown, we can see that the [Relaxing and leisure]{.activity-label} component increased by 17 minutes, and the [Socializing and communicating]{.activity-label} subcomponent decreased by 9 minutes. While these observations are purely exploratory and we can not conclude causation, there is an avenue here for further investigation into whether technologies emerging in the past two decades, along with the COVID-19 pandemic, have contributed to a trend towards isolated, solo use of free time. Looking at another category, specifically [Household activities]{.activity-label}, we can see that the [Food preparation, presentation, and cleanup]{.activity-label} component has increased by 11 minutes. While seemingly small, 11 minutes per day is 77 minutes per week, and nearly 67 hours per year. It would be interesting to explore further whether this increase reflects more Americans preparing meals at home, or an increase in time devoted to preparation and cleanup amongst those who already do so. 
+
+After exploring the composition of broader activity categories, investigating the most specific level of classification allows us to examine **when and how gradually** these changes occurred, rather than merely comparing their endpoints. The following graph displays the eight activities with the largest magnitude of change from 2003 to 2025 out of the 431 Tier 3 activities.
+
+{{< embed Analysis/analysis_detailed.ipynb#fig-detailed-trends >}}
+
+From this graph, a couple of particularly interesting comparisons stand out. [Computer use for leisure]{.activity-label} increased by 5.51 minutes per day, peaking in 2021, coinciding with the pandemic. [Work, main job]{.activity-label} has decreased by 17.42 minutes per day, peaking in 2007, before declining around the 2008 financial crisis. In contrast, shopping, reading, and sleeping exhibit more gradual historical changes. Although these observations are descriptive, the distinction between **gradual historical change** and **change surrounding major societal events** allows us to better answer what about Americans’ time allocation has changed. 
+
+All of these comparisons are based on population-level mean durations, which limits what an increase in mean daily duration actually tells us. For example, does the increase in [Playing games]{.activity-label} mean more Americans play games, or that those who play spend longer doing so? Or both?
+
 
 <!-- Conclusion -->
 

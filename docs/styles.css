@@ -3,6 +3,9 @@
 /* Project Summary Statistics */
 
 .project-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1rem;
     text-align: center;
     padding: 1.5rem 0;
     margin: 1.5rem 0;
@@ -11,10 +14,29 @@
 }
 
 .stat-value {
-    font-size: 2rems;
+    font-size: 2rem;
     font-weight: 700;
     color: var(--bs-primary);
     line-height: 1.2;
+}
+
+.stat-item p {
+    margin: 0;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #59636C;
+}
+
+.research-question {
+    border-left: 3px solid #3E938B;
+    padding: 0.5rem 0 0.5rem 1.25rem;
+    margin: 1.5rem 0;
+}
+
+.research-question p:last-child {
+    margin-bottom: 0;
 }
 
 /* Site-wide Visual Identity */
@@ -69,7 +91,7 @@ main.content,
 }
 
 /* Interactive Graphics */
-.cell-output-display .htlm-widget,
+.cell-output-display .html-widget,
 .cell-output-display .plotly,
 .cell-output-display iframe {
     width: 100% !important;
