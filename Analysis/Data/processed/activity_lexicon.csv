@@ -1,0 +1,432 @@
+code,tier_1,tier_2,tier_3,tier1_label,tier2_label,tier3_label,tier2_notes,tier3_notes,source_pdf_page
+t010101,01,0101,010101,Personal Care Activities,Sleeping,Sleeping,,,2
+t010102,01,0101,010102,Personal Care Activities,Sleeping,Sleeplessness,,,2
+t010199,01,0101,010199,Personal Care Activities,Sleeping,"Sleeping, n.e.c.*",,,2
+t010201,01,0102,010201,Personal Care Activities,Grooming,"Washing, dressing and grooming oneself",,,2
+t010299,01,0102,010299,Personal Care Activities,Grooming,"Grooming, n.e.c.*",,,2
+t010301,01,0103,010301,Personal Care Activities,Health-related self care,Health-related self care,,,2
+t010399,01,0103,010399,Personal Care Activities,Health-related self care,"Self care, n.e.c.*",,,2
+t010401,01,0104,010401,Personal Care Activities,Personal Activities,Personal/Private activities,,,2
+t010499,01,0104,010499,Personal Care Activities,Personal Activities,"Personal activities, n.e.c.*",,,2
+t010501,01,0105,010501,Personal Care Activities,Personal Care Emergencies,Personal emergencies,,,2
+t010599,01,0105,010599,Personal Care Activities,Personal Care Emergencies,"Personal care emergencies, n.e.c.*",,,2
+t019999,01,0199,019999,Personal Care Activities,"Personal care, n.e.c.*","Personal care, n.e.c.*",,,2
+t020101,02,0201,020101,Household Activities,Housework,Interior cleaning,,,2
+t020102,02,0201,020102,Household Activities,Housework,Laundry,,,2
+t020103,02,0201,020103,Household Activities,Housework,"Sewing, repairing, & maintaining textiles",,,2
+t020104,02,0201,020104,Household Activities,Housework,"Storing interior hh items, inc. food",,,2
+t020199,02,0201,020199,Household Activities,Housework,"Housework, n.e.c.*",,,2
+t020201,02,0202,020201,Household Activities,"Food & Drink Preparation, Presentation, & Clean-up",Food and drink preparation,,,2
+t020202,02,0202,020202,Household Activities,"Food & Drink Preparation, Presentation, & Clean-up",Food presentation,,,2
+t020203,02,0202,020203,Household Activities,"Food & Drink Preparation, Presentation, & Clean-up",Kitchen and food clean-up,,,2
+t020299,02,0202,020299,Household Activities,"Food & Drink Preparation, Presentation, & Clean-up","Food & drink prep, presentation, & clean-up, n.e.c.*",,,2
+t020301,02,0203,020301,Household Activities,"Interior Maintenance, Repair & Decoration","Interior arrangement, decoration, & repairs",,,2
+t020302,02,0203,020302,Household Activities,"Interior Maintenance, Repair & Decoration",Building and repairing furniture,,,2
+t020303,02,0203,020303,Household Activities,"Interior Maintenance, Repair & Decoration",Heating and cooling,,,2
+t020399,02,0203,020399,Household Activities,"Interior Maintenance, Repair & Decoration","Interior maintenance, repair, & decoration, n.e.c.*",,,2
+t020401,02,0204,020401,Household Activities,"Exterior Maintenance, Repair & Decoration",Exterior cleaning,,,2
+t020402,02,0204,020402,Household Activities,"Exterior Maintenance, Repair & Decoration","Exterior repair, improvements, & decoration",,,2
+t020499,02,0204,020499,Household Activities,"Exterior Maintenance, Repair & Decoration","Exterior maintenance, repair & decoration, n.e.c.*",,,2
+t020501,02,0205,020501,Household Activities,"Lawn, Garden, and Houseplants","Lawn, garden, and houseplant care",,,2
+t020502,02,0205,020502,Household Activities,"Lawn, Garden, and Houseplants","Ponds, pools, and hot tubs",,,2
+t020599,02,0205,020599,Household Activities,"Lawn, Garden, and Houseplants","Lawn and garden, n.e.c.*",,,2
+t020681,02,0206,020681,Household Activities,Animals and Pets,Care for animals and pets (not veterinary care),,"includes 020601 (all years), 020602 (2008 and later years)",2
+t020699,02,0206,020699,Household Activities,Animals and Pets,"Pet and animal care, n.e.c.*",,,2
+t020701,02,0207,020701,Household Activities,Vehicles,Vehicle repair and maintenance (by self),,,2
+t020799,02,0207,020799,Household Activities,Vehicles,"Vehicles, n.e.c.*",,,2
+t020801,02,0208,020801,Household Activities,"Appliances, Tools, and Toys","Appliance, tool, and toy set-up, repair, & maintenance (by self)",,,2
+t020899,02,0208,020899,Household Activities,"Appliances, Tools, and Toys","Appliances and tools, n.e.c.*",,,2
+t020901,02,0209,020901,Household Activities,Household Management,Financial management,,,3
+t020902,02,0209,020902,Household Activities,Household Management,Household & personal organization and planning,,,3
+t020903,02,0209,020903,Household Activities,Household Management,HH & personal mail & messages (except e-mail),,,3
+t020904,02,0209,020904,Household Activities,Household Management,HH & personal e-mail and messages,,,3
+t020905,02,0209,020905,Household Activities,Household Management,Home security,,,3
+t020999,02,0209,020999,Household Activities,Household Management,"Household management, n.e.c.*",,,3
+t029999,02,0299,029999,Household Activities,"Household activities, n.e.c.*","Household activities, n.e.c.*",,,3
+t030101,03,0301,030101,Caring For & Helping Household (HH) Members,Caring For & Helping HH Children,Physical care for hh children,,,3
+t030102,03,0301,030102,Caring For & Helping Household (HH) Members,Caring For & Helping HH Children,Reading to/with hh children,,,3
+t030103,03,0301,030103,Caring For & Helping Household (HH) Members,Caring For & Helping HH Children,"Playing with hh children, not sports",,,3
+t030104,03,0301,030104,Caring For & Helping Household (HH) Members,Caring For & Helping HH Children,Arts and crafts with hh children,,,3
+t030105,03,0301,030105,Caring For & Helping Household (HH) Members,Caring For & Helping HH Children,Playing sports with hh children,,,3
+t030108,03,0301,030108,Caring For & Helping Household (HH) Members,Caring For & Helping HH Children,Organization & planning for hh children,,,3
+t030109,03,0301,030109,Caring For & Helping Household (HH) Members,Caring For & Helping HH Children,Looking after hh children (as a primary activity),,,3
+t030110,03,0301,030110,Caring For & Helping Household (HH) Members,Caring For & Helping HH Children,Attending hh children's events,,,3
+t030111,03,0301,030111,Caring For & Helping Household (HH) Members,Caring For & Helping HH Children,Waiting for/with hh children,,,3
+t030112,03,0301,030112,Caring For & Helping Household (HH) Members,Caring For & Helping HH Children,Picking up/dropping off hh children,,,3
+t030186,03,0301,030186,Caring For & Helping Household (HH) Members,Caring For & Helping HH Children,Talking with/listening to hh children,,"includes 030106 (all years), 030107 (2003)",3
+t030199,03,0301,030199,Caring For & Helping Household (HH) Members,Caring For & Helping HH Children,"Caring for & helping hh children, n.e.c.*",,,3
+t030201,03,0302,030201,Caring For & Helping Household (HH) Members,Activities Related to HH Children's Education,Homework (hh children),,,3
+t030202,03,0302,030202,Caring For & Helping Household (HH) Members,Activities Related to HH Children's Education,Meetings and school conferences (hh children),,,3
+t030203,03,0302,030203,Caring For & Helping Household (HH) Members,Activities Related to HH Children's Education,Home schooling of hh children,,,3
+t030204,03,0302,030204,Caring For & Helping Household (HH) Members,Activities Related to HH Children's Education,Waiting associated with hh children's education,,,3
+t030299,03,0302,030299,Caring For & Helping Household (HH) Members,Activities Related to HH Children's Education,"Activities related to hh child's education, n.e.c.*",,,3
+t030301,03,0303,030301,Caring For & Helping Household (HH) Members,Activities Related to HH Children's Health,Providing medical care to hh children,,,3
+t030302,03,0303,030302,Caring For & Helping Household (HH) Members,Activities Related to HH Children's Health,Obtaining medical care for hh children,,,3
+t030303,03,0303,030303,Caring For & Helping Household (HH) Members,Activities Related to HH Children's Health,Waiting associated with hh children's health,,,3
+t030399,03,0303,030399,Caring For & Helping Household (HH) Members,Activities Related to HH Children's Health,"Activities related to hh child's health, n.e.c.*",,,3
+t030401,03,0304,030401,Caring For & Helping Household (HH) Members,Caring for Household Adults,Physical care for hh adults,,,3
+t030402,03,0304,030402,Caring For & Helping Household (HH) Members,Caring for Household Adults,Looking after hh adult (as a primary activity),,,3
+t030403,03,0304,030403,Caring For & Helping Household (HH) Members,Caring for Household Adults,Providing medical care to hh adult,,,3
+t030404,03,0304,030404,Caring For & Helping Household (HH) Members,Caring for Household Adults,Obtaining medical and care services for hh adult,,,3
+t030405,03,0304,030405,Caring For & Helping Household (HH) Members,Caring for Household Adults,Waiting associated with caring for household adults,,,3
+t030499,03,0304,030499,Caring For & Helping Household (HH) Members,Caring for Household Adults,"Caring for household adults, n.e.c.*",,,3
+t030501,03,0305,030501,Caring For & Helping Household (HH) Members,Helping Household Adults,Helping hh adults,,,3
+t030502,03,0305,030502,Caring For & Helping Household (HH) Members,Helping Household Adults,Organization & planning for hh adults,,,3
+t030503,03,0305,030503,Caring For & Helping Household (HH) Members,Helping Household Adults,Picking up/dropping off hh adult,,,3
+t030504,03,0305,030504,Caring For & Helping Household (HH) Members,Helping Household Adults,Waiting associated with helping hh adults,,,3
+t030599,03,0305,030599,Caring For & Helping Household (HH) Members,Helping Household Adults,"Helping household adults, n.e.c.*",,,3
+t039999,03,0399,039999,Caring For & Helping Household (HH) Members,Caring For & Helping NonHH Members,"Caring for & helping hh members, n.e.c.*",,,3
+t040101,04,0401,040101,Caring For & Helping Nonhousehold (NonHH) Members,Caring for & Helping Nonhousehold Children,Physical care for nonhh children,,,4
+t040102,04,0401,040102,Caring For & Helping Nonhousehold (NonHH) Members,Caring for & Helping Nonhousehold Children,Reading to/with nonhh children,,,4
+t040103,04,0401,040103,Caring For & Helping Nonhousehold (NonHH) Members,Caring for & Helping Nonhousehold Children,"Playing with nonhh children, not sports",,,4
+t040104,04,0401,040104,Caring For & Helping Nonhousehold (NonHH) Members,Caring for & Helping Nonhousehold Children,Arts and crafts with nonhh children,,,4
+t040105,04,0401,040105,Caring For & Helping Nonhousehold (NonHH) Members,Caring for & Helping Nonhousehold Children,Playing sports with nonhh children,,,4
+t040108,04,0401,040108,Caring For & Helping Nonhousehold (NonHH) Members,Caring for & Helping Nonhousehold Children,Organization & planning for nonhh children,,,4
+t040109,04,0401,040109,Caring For & Helping Nonhousehold (NonHH) Members,Caring for & Helping Nonhousehold Children,Looking after nonhh children (as primary activity),,,4
+t040110,04,0401,040110,Caring For & Helping Nonhousehold (NonHH) Members,Caring for & Helping Nonhousehold Children,Attending nonhh children's events,,,4
+t040111,04,0401,040111,Caring For & Helping Nonhousehold (NonHH) Members,Caring for & Helping Nonhousehold Children,Waiting for/with nonhh children,,,4
+t040112,04,0401,040112,Caring For & Helping Nonhousehold (NonHH) Members,Caring for & Helping Nonhousehold Children,Dropping off/picking up nonhh children,,,4
+t040186,04,0401,040186,Caring For & Helping Nonhousehold (NonHH) Members,Caring for & Helping Nonhousehold Children,Talking with/listening to nonhh children,,"Includes 040106 (all years), 040107 (2003)",4
+t040199,04,0401,040199,Caring For & Helping Nonhousehold (NonHH) Members,Caring for & Helping Nonhousehold Children,"Caring for and helping nonhh children, n.e.c.*",,,4
+t040201,04,0402,040201,Caring For & Helping Nonhousehold (NonHH) Members,Activities Related to Nonhh Children's Education,Homework (nonhh children),,,4
+t040202,04,0402,040202,Caring For & Helping Nonhousehold (NonHH) Members,Activities Related to Nonhh Children's Education,Meetings and school conferences (nonhh children),,,4
+t040203,04,0402,040203,Caring For & Helping Nonhousehold (NonHH) Members,Activities Related to Nonhh Children's Education,Home schooling of nonhh children,,,4
+t040204,04,0402,040204,Caring For & Helping Nonhousehold (NonHH) Members,Activities Related to Nonhh Children's Education,Waiting associated with nonhh children's education,,,4
+t040299,04,0402,040299,Caring For & Helping Nonhousehold (NonHH) Members,Activities Related to Nonhh Children's Education,"Activities related to nonhh child's educ., n.e.c.*",,,4
+t040301,04,0403,040301,Caring For & Helping Nonhousehold (NonHH) Members,Activities Related to Nonhh Children's Health,Providing medical care to nonhh children,,,4
+t040302,04,0403,040302,Caring For & Helping Nonhousehold (NonHH) Members,Activities Related to Nonhh Children's Health,Obtaining medical care for nonhh children,,,4
+t040303,04,0403,040303,Caring For & Helping Nonhousehold (NonHH) Members,Activities Related to Nonhh Children's Health,Waiting associated with nonhh children's health,,,4
+t040399,04,0403,040399,Caring For & Helping Nonhousehold (NonHH) Members,Activities Related to Nonhh Children's Health,"Activities related to nonhh child's health, n.e.c.*",,,4
+t040401,04,0404,040401,Caring For & Helping Nonhousehold (NonHH) Members,Caring For Nonhousehold Adults,Physical care for nonhh adults,,,4
+t040402,04,0404,040402,Caring For & Helping Nonhousehold (NonHH) Members,Caring For Nonhousehold Adults,Looking after nonhh adult (as a primary activity),,,4
+t040403,04,0404,040403,Caring For & Helping Nonhousehold (NonHH) Members,Caring For Nonhousehold Adults,Providing medical care to nonhh adult,,,4
+t040404,04,0404,040404,Caring For & Helping Nonhousehold (NonHH) Members,Caring For Nonhousehold Adults,Obtaining medical and care services for nonhh adult,,,4
+t040405,04,0404,040405,Caring For & Helping Nonhousehold (NonHH) Members,Caring For Nonhousehold Adults,Waiting associated with caring for nonhh adults,,,4
+t040499,04,0404,040499,Caring For & Helping Nonhousehold (NonHH) Members,Caring For Nonhousehold Adults,"Caring for nonhh adults, n.e.c.*",,,4
+t040501,04,0405,040501,Caring For & Helping Nonhousehold (NonHH) Members,Helping Nonhousehold Adults,"Housework, cooking, & shopping assistance for nonhh adults",,,4
+t040502,04,0405,040502,Caring For & Helping Nonhousehold (NonHH) Members,Helping Nonhousehold Adults,House & lawn maintenance & repair assistance for nonhh adults,,,4
+t040503,04,0405,040503,Caring For & Helping Nonhousehold (NonHH) Members,Helping Nonhousehold Adults,Animal & pet care assistance for nonhh adults,,,4
+t040504,04,0405,040504,Caring For & Helping Nonhousehold (NonHH) Members,Helping Nonhousehold Adults,Vehicle & appliance maintenance/repair assistance for nonhh adults,,,4
+t040505,04,0405,040505,Caring For & Helping Nonhousehold (NonHH) Members,Helping Nonhousehold Adults,Financial management assistance for nonhh adults,,,4
+t040506,04,0405,040506,Caring For & Helping Nonhousehold (NonHH) Members,Helping Nonhousehold Adults,Household management & paperwork assistance for nonhh adults,,,4
+t040507,04,0405,040507,Caring For & Helping Nonhousehold (NonHH) Members,Helping Nonhousehold Adults,Picking up/dropping off nonhh adult,,,4
+t040508,04,0405,040508,Caring For & Helping Nonhousehold (NonHH) Members,Helping Nonhousehold Adults,Waiting associated with helping nonhh adults,,,4
+t040599,04,0405,040599,Caring For & Helping Nonhousehold (NonHH) Members,Helping Nonhousehold Adults,"Helping nonhh adults, n.e.c.*",,,4
+t049999,04,0499,049999,Caring For & Helping Nonhousehold (NonHH) Members,"Caring For & Helping Nonhousehold Adults, n.e.c.*","Caring for & helping nonhh members, n.e.c.*",,,4
+t050101,05,0501,050101,Work & Work-Related Activities,Working,"Work, main job",,,4
+t050102,05,0501,050102,Work & Work-Related Activities,Working,"Work, other job(s)",,,4
+t050103,05,0501,050103,Work & Work-Related Activities,Working,Security procedures related to work,,,4
+t050189,05,0501,050189,Work & Work-Related Activities,Working,"Working, n.e.c.*",,Includes 050104 (2004 and later years); 050199 (all years),4
+t050201,05,0502,050201,Work & Work-Related Activities,Work-Related Activities,"Socializing, relaxing, and leisure as part of job",,,4
+t050202,05,0502,050202,Work & Work-Related Activities,Work-Related Activities,Eating and drinking as part of job,,,4
+t050203,05,0502,050203,Work & Work-Related Activities,Work-Related Activities,Sports and exercise as part of job,,,4
+t050204,05,0502,050204,Work & Work-Related Activities,Work-Related Activities,Security procedures as part of job,,,4
+t050289,05,0502,050289,Work & Work-Related Activities,Work-Related Activities,"Work-related activities, n.e.c.*",,Includes 050205 (2004 and later years); 050299 (all years),4
+t050301,05,0503,050301,Work & Work-Related Activities,Other Income-Generating Activities,"Income-generating hobbies, crafts, and food",,,5
+t050302,05,0503,050302,Work & Work-Related Activities,Other Income-Generating Activities,Income-generating performances,,,5
+t050303,05,0503,050303,Work & Work-Related Activities,Other Income-Generating Activities,Income-generating services,,,5
+t050304,05,0503,050304,Work & Work-Related Activities,Other Income-Generating Activities,Income-generating rental property activities,,,5
+t050389,05,0503,050389,Work & Work-Related Activities,Other Income-Generating Activities,"Other income-generating activities, n.e.c.*",,Includes 050305 (2004 and later years); 050399 (All years),5
+t050403,05,0504,050403,Work & Work-Related Activities,Job Search and Interviewing,Job interviewing,,,5
+t050404,05,0504,050404,Work & Work-Related Activities,Job Search and Interviewing,Waiting associated with job search or interview,,,5
+t050405,05,0504,050405,Work & Work-Related Activities,Job Search and Interviewing,Security procedures rel. to job search/interviewing,,,5
+t050481,05,0504,050481,Work & Work-Related Activities,Job Search and Interviewing,Job search activities,,Includes 050401 (All years); 050402 (2003-2004),5
+t050499,05,0504,050499,Work & Work-Related Activities,Job Search and Interviewing,"Job search and Interviewing, n.e.c.*",,,5
+t059999,05,0599,059999,Work & Work-Related Activities,"Work and Work-Related Activities, n.e.c.*","Work and work-related activities, n.e.c.*",,,5
+t060101,06,0601,060101,Education,Taking Class,"Taking class for degree, certification, or licensure",,,5
+t060102,06,0601,060102,Education,Taking Class,Taking class for personal interest,,,5
+t060103,06,0601,060103,Education,Taking Class,Waiting associated with taking classes,,,5
+t060104,06,0601,060104,Education,Taking Class,Security procedures rel. to taking classes,,,5
+t060199,06,0601,060199,Education,Taking Class,"Taking class, n.e.c.*",,,5
+t060201,06,0602,060201,Education,Extracurricular School Activities (Except Sports),Extracurricular club activities,,,5
+t060202,06,0602,060202,Education,Extracurricular School Activities (Except Sports),Extracurricular music & performance activities,,,5
+t060203,06,0602,060203,Education,Extracurricular School Activities (Except Sports),Extracurricular student government activities,,,5
+t060289,06,0602,060289,Education,Extracurricular School Activities (Except Sports),"Education-related extracurricular activities, n.e.c.*",,Includes 060204 (2004 and later years); 060299 (all years),5
+t060301,06,0603,060301,Education,Research/Homework,"Research/homework for class for degree, certification, or licensure",,,5
+t060302,06,0603,060302,Education,Research/Homework,Research/homework for class for pers. interest,,,5
+t060303,06,0603,060303,Education,Research/Homework,Waiting associated with research/homework,,,5
+t060399,06,0603,060399,Education,Research/Homework,Research/homework n.e.c.*,,,5
+t060401,06,0604,060401,Education,Registration/Administrative activities,"Administrative activities: class for degree, certification, or licensure",,,5
+t060402,06,0604,060402,Education,Registration/Administrative activities,Administrative activities: class for personal interest,,,5
+t060403,06,0604,060403,Education,Registration/Administrative activities,Waiting associated w/admin. activities (education),,,5
+t060499,06,0604,060499,Education,Registration/Administrative activities,"Administrative for education, n.e.c.*",,,5
+t069999,06,0699,069999,Education,"Education, n.e.c.*","Education, n.e.c.*",,,5
+t070101,07,0701,070101,Consumer Purchases,"Shopping (Store, Telephone, Internet)",Grocery shopping,,,5
+t070102,07,0701,070102,Consumer Purchases,"Shopping (Store, Telephone, Internet)",Purchasing gas,,,5
+t070103,07,0701,070103,Consumer Purchases,"Shopping (Store, Telephone, Internet)",Purchasing food (not groceries),,,5
+t070104,07,0701,070104,Consumer Purchases,"Shopping (Store, Telephone, Internet)","Shopping, except groceries, food and gas",,,5
+t070105,07,0701,070105,Consumer Purchases,"Shopping (Store, Telephone, Internet)",Waiting associated with shopping,,,5
+t070199,07,0701,070199,Consumer Purchases,"Shopping (Store, Telephone, Internet)","Shopping, n.e.c.*",,,5
+t070201,07,0702,070201,Consumer Purchases,Researching Purchases,Comparison shopping,,,5
+t070299,07,0702,070299,Consumer Purchases,Researching Purchases,"Researching purchases, n.e.c.*",,,5
+t070301,07,0703,070301,Consumer Purchases,Security Procedures Related to Consumer Purchases,Security procedures rel. to consumer purchases,,,5
+t070399,07,0703,070399,Consumer Purchases,Security Procedures Related to Consumer Purchases,"Security procedures rel. to consumer purchases, n.e.c.*",,,5
+t079999,07,0799,079999,Consumer Purchases,"Consumer Purchases, n.e.c.*","Consumer purchases, n.e.c.*",,,5
+t080101,08,0801,080101,Professional & Personal Care Services,Professional & Personal Care Services,Using paid childcare services,,,6
+t080102,08,0801,080102,Professional & Personal Care Services,Professional & Personal Care Services,Waiting associated w/purchasing childcare svcs,,,6
+t080199,08,0801,080199,Professional & Personal Care Services,Professional & Personal Care Services,"Using paid childcare services, n.e.c.*",,,6
+t080201,08,0802,080201,Professional & Personal Care Services,Financial Services and Banking,Banking,,,6
+t080202,08,0802,080202,Professional & Personal Care Services,Financial Services and Banking,Using other financial services,,,6
+t080203,08,0802,080203,Professional & Personal Care Services,Financial Services and Banking,Waiting associated w/banking/financial services,,,6
+t080299,08,0802,080299,Professional & Personal Care Services,Financial Services and Banking,"Using financial services and banking, n.e.c.*",,,6
+t080301,08,0803,080301,Professional & Personal Care Services,Legal Services,Using legal services,,,6
+t080302,08,0803,080302,Professional & Personal Care Services,Legal Services,Waiting associated with legal services,,,6
+t080399,08,0803,080399,Professional & Personal Care Services,Legal Services,"Using legal services, n.e.c.*",,,6
+t080401,08,0804,080401,Professional & Personal Care Services,Medical and Care Services,Using health and care services outside the home,,,6
+t080402,08,0804,080402,Professional & Personal Care Services,Medical and Care Services,Using in-home health and care services,,,6
+t080403,08,0804,080403,Professional & Personal Care Services,Medical and Care Services,Waiting associated with medical services,,,6
+t080499,08,0804,080499,Professional & Personal Care Services,Medical and Care Services,"Using medical services, n.e.c.*",,,6
+t080501,08,0805,080501,Professional & Personal Care Services,Personal Care Services,Using personal care services,,,6
+t080502,08,0805,080502,Professional & Personal Care Services,Personal Care Services,Waiting associated w/personal care services,,,6
+t080599,08,0805,080599,Professional & Personal Care Services,Personal Care Services,"Using personal care services, n.e.c.*",,,6
+t080601,08,0806,080601,Professional & Personal Care Services,Real Estate,Activities rel. to purchasing/selling real estate,,,6
+t080602,08,0806,080602,Professional & Personal Care Services,Real Estate,Waiting associated w/purchasing/selling real estate,,,6
+t080699,08,0806,080699,Professional & Personal Care Services,Real Estate,"Using real estate services, n.e.c.*",,,6
+t080701,08,0807,080701,Professional & Personal Care Services,Veterinary Services (excluding grooming),Using veterinary services,,,6
+t080702,08,0807,080702,Professional & Personal Care Services,Veterinary Services (excluding grooming),Waiting associated with veterinary services,,,6
+t080799,08,0807,080799,Professional & Personal Care Services,Veterinary Services (excluding grooming),"Using veterinary services, n.e.c.*",,,6
+t080801,08,0808,080801,Professional & Personal Care Services,Security Procedures Related to Professional/Personal Services,Security procedures rel. to professional/personal svcs.,,,6
+t080899,08,0808,080899,Professional & Personal Care Services,Security Procedures Related to Professional/Personal Services,Security procedures rel. to professional/personal svcs n.e.c.*,,,6
+t089999,08,0899,089999,Professional & Personal Care Services,"Professional and Personal Services, n.e.c.*","Professional and personal services, n.e.c.*",,,6
+t090101,09,0901,090101,Household Services,Household Services (not done by self),Using interior cleaning services,,,6
+t090102,09,0901,090102,Household Services,Household Services (not done by self),Using meal preparation services,,,6
+t090103,09,0901,090103,Household Services,Household Services (not done by self),Using clothing repair and cleaning services,,,6
+t090104,09,0901,090104,Household Services,Household Services (not done by self),Waiting associated with using household services,,,6
+t090199,09,0901,090199,Household Services,Household Services (not done by self),"Using household services, n.e.c.*",,,6
+t090201,09,0902,090201,Household Services,Home Maintenance/Repair/Décor/Construction (not done by self),Using home maint/repair/décor/construction svcs,,,6
+t090202,09,0902,090202,Household Services,Home Maintenance/Repair/Décor/Construction (not done by self),Waiting associated w/ home main/repair/décor/constr,,,6
+t090299,09,0902,090299,Household Services,Home Maintenance/Repair/Décor/Construction (not done by self),"Using home maint/repair/décor/constr services, n.e.c.*",,,6
+t090301,09,0903,090301,Household Services,"Pet Services (not done by self, not vet)",Using pet services,,,6
+t090302,09,0903,090302,Household Services,"Pet Services (not done by self, not vet)",Waiting associated with pet services,,,6
+t090399,09,0903,090399,Household Services,"Pet Services (not done by self, not vet)","Using pet services, n.e.c.*",,,6
+t090401,09,0904,090401,Household Services,Lawn & Garden Services (not done by self),Using lawn and garden services,,,6
+t090402,09,0904,090402,Household Services,Lawn & Garden Services (not done by self),Waiting associated with using lawn & garden services,,,6
+t090499,09,0904,090499,Household Services,Lawn & Garden Services (not done by self),"Using lawn and garden services, n.e.c.*",,,6
+t090501,09,0905,090501,Household Services,Vehicle Maintenance & Repair Services (not done by self),Using vehicle maintenance or repair services,,,7
+t090502,09,0905,090502,Household Services,Vehicle Maintenance & Repair Services (not done by self),Waiting associated with vehicle main. or repair svcs,,,7
+t090599,09,0905,090599,Household Services,Vehicle Maintenance & Repair Services (not done by self),"Using vehicle maint. & repair svcs, n.e.c.*",,,7
+t099999,09,0999,099999,Household Services,"Household Services, n.e.c.*","Using household services, n.e.c.*",,,7
+t100101,10,1001,100101,Government Services & Civic Obligations,Using Government Services,Using police and fire services,,,7
+t100102,10,1001,100102,Government Services & Civic Obligations,Using Government Services,Using social services,,,7
+t100103,10,1001,100103,Government Services & Civic Obligations,Using Government Services,"Obtaining licenses & paying fines, fees, taxes",,,7
+t100199,10,1001,100199,Government Services & Civic Obligations,Using Government Services,"Using government services, n.e.c.*",,,7
+t100201,10,1002,100201,Government Services & Civic Obligations,Civic Obligations & Participation,Civic obligations & participation,,,7
+t100299,10,1002,100299,Government Services & Civic Obligations,Civic Obligations & Participation,"Civic obligations & participation, n.e.c.*",,,7
+t100381,10,1003,100381,Government Services & Civic Obligations,Waiting Associated w/ Government Services or Civic Obligations,Waiting associated with using government services,,"Includes 100301 (2003-2007), 100302 (2003-2007), 100304 (2008 and later years).",7
+t100383,10,1003,100383,Government Services & Civic Obligations,Waiting Associated w/ Government Services or Civic Obligations,Waiting associated w/civic obligations & participation,,"Includes 100303 (2003-2007), 100305 (2008 and later years)",7
+t100399,10,1003,100399,Government Services & Civic Obligations,Waiting Associated w/ Government Services or Civic Obligations,"Waiting assoc. w/govt svcs or civic obligations, n.e.c.*",,,7
+t100401,10,1004,100401,Government Services & Civic Obligations,Security Procedures Related to Government Services or Civic Obligations,Security procedures rel. to govt svcs/civic obligations,,,7
+t100499,10,1004,100499,Government Services & Civic Obligations,Security Procedures Related to Government Services or Civic Obligations,"Security procedures rel. to govt svcs/civic obligations, n.e.c.*",,,7
+t109999,10,1099,109999,Government Services & Civic Obligations,"Government services, n.e.c.*","Government services, n.e.c.*",,,7
+t110101,11,1101,110101,Eating and Drinking,Eating and Drinking,Eating and drinking,,,7
+t110199,11,1101,110199,Eating and Drinking,Eating and Drinking,"Eating and drinking, n.e.c.*",,,7
+t110281,11,1102,110281,Eating and Drinking,Waiting associated with Eating & Drinking,Waiting associated w/eating & drinking,,"Includes 110201 (All years); 110202, 110203 (2003)",7
+t110289,11,1102,110289,Eating and Drinking,Waiting associated with Eating & Drinking,"Waiting associated with eating & drinking, n.e.c.*",,Includes 110204 (2003); 110299 (All years),7
+t119999,11,1199,119999,Eating and Drinking,"Eating and Drinking, n.e.c.*","Eating and drinking, n.e.c.*",,,7
+t120101,12,1201,120101,"Socializing, Relaxing, and Leisure",Socializing and Communicating,Socializing and communicating with others,,,7
+t120199,12,1201,120199,"Socializing, Relaxing, and Leisure",Socializing and Communicating,"Socializing and communicating, n.e.c.*",,,7
+t120201,12,1202,120201,"Socializing, Relaxing, and Leisure",Attending or Hosting Social Events,Attending or hosting parties/receptions/ceremonies,,,7
+t120202,12,1202,120202,"Socializing, Relaxing, and Leisure",Attending or Hosting Social Events,Attending meetings for personal interest (not volunteering),,,7
+t120299,12,1202,120299,"Socializing, Relaxing, and Leisure",Attending or Hosting Social Events,"Attending/hosting social events, n.e.c.*",,,7
+t120301,12,1203,120301,"Socializing, Relaxing, and Leisure",Relaxing and Leisure,"Relaxing, thinking",,,7
+t120302,12,1203,120302,"Socializing, Relaxing, and Leisure",Relaxing and Leisure,Tobacco and drug use,,,7
+t120303,12,1203,120303,"Socializing, Relaxing, and Leisure",Relaxing and Leisure,Television and movies (not religious),,,7
+t120304,12,1203,120304,"Socializing, Relaxing, and Leisure",Relaxing and Leisure,Television (religious),,,7
+t120305,12,1203,120305,"Socializing, Relaxing, and Leisure",Relaxing and Leisure,Listening to the radio,,,7
+t120306,12,1203,120306,"Socializing, Relaxing, and Leisure",Relaxing and Leisure,Listening to/playing music (not radio),,,7
+t120307,12,1203,120307,"Socializing, Relaxing, and Leisure",Relaxing and Leisure,Playing games,,,7
+t120308,12,1203,120308,"Socializing, Relaxing, and Leisure",Relaxing and Leisure,Computer use for leisure (exc. Games),,,7
+t120309,12,1203,120309,"Socializing, Relaxing, and Leisure",Relaxing and Leisure,Arts and crafts as a hobby,,,7
+t120310,12,1203,120310,"Socializing, Relaxing, and Leisure",Relaxing and Leisure,Collecting as a hobby,,,7
+t120311,12,1203,120311,"Socializing, Relaxing, and Leisure",Relaxing and Leisure,"Hobbies, except arts & crafts and collecting",,,7
+t120312,12,1203,120312,"Socializing, Relaxing, and Leisure",Relaxing and Leisure,Reading for personal interest,,,7
+t120313,12,1203,120313,"Socializing, Relaxing, and Leisure",Relaxing and Leisure,Writing for personal interest,,,7
+t120399,12,1203,120399,"Socializing, Relaxing, and Leisure",Relaxing and Leisure,"Relaxing and leisure, n.e.c.*",,,7
+t120401,12,1204,120401,"Socializing, Relaxing, and Leisure",Arts and Entertainment (other than sports),Attending performing arts,,,8
+t120402,12,1204,120402,"Socializing, Relaxing, and Leisure",Arts and Entertainment (other than sports),Attending museums,,,8
+t120403,12,1204,120403,"Socializing, Relaxing, and Leisure",Arts and Entertainment (other than sports),Attending movies/film,,,8
+t120404,12,1204,120404,"Socializing, Relaxing, and Leisure",Arts and Entertainment (other than sports),Attending gambling establishments,,,8
+t120405,12,1204,120405,"Socializing, Relaxing, and Leisure",Arts and Entertainment (other than sports),Security procedures rel. to arts & entertainment,,,8
+t120499,12,1204,120499,"Socializing, Relaxing, and Leisure",Arts and Entertainment (other than sports),"Arts and entertainment, n.e.c.*",,,8
+t120501,12,1205,120501,"Socializing, Relaxing, and Leisure","Waiting associated with Socializing, Relaxing, and Leisure",Waiting assoc. w/socializing & communicating,,,8
+t120502,12,1205,120502,"Socializing, Relaxing, and Leisure","Waiting associated with Socializing, Relaxing, and Leisure",Waiting assoc. w/attending/hosting social events,,,8
+t120503,12,1205,120503,"Socializing, Relaxing, and Leisure","Waiting associated with Socializing, Relaxing, and Leisure",Waiting associated with relaxing/leisure,,,8
+t120504,12,1205,120504,"Socializing, Relaxing, and Leisure","Waiting associated with Socializing, Relaxing, and Leisure",Waiting associated with arts & entertainment,,,8
+t120599,12,1205,120599,"Socializing, Relaxing, and Leisure","Waiting associated with Socializing, Relaxing, and Leisure","Waiting associated with socializing, n.e.c.*",,,8
+t129999,12,1299,129999,"Socializing, Relaxing, and Leisure","Socializing, Relaxing, and Leisure, n.e.c.*","Socializing, relaxing, and leisure, n.e.c.*",,,8
+t130101,13,1301,130101,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Doing aerobics,,,8
+t130102,13,1301,130102,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Playing baseball,,,8
+t130103,13,1301,130103,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Playing basketball,,,8
+t130104,13,1301,130104,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Biking,,,8
+t130105,13,1301,130105,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Playing billiards,,,8
+t130106,13,1301,130106,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Boating,,,8
+t130107,13,1301,130107,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Bowling,,,8
+t130108,13,1301,130108,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation","Climbing, spelunking, caving",,,8
+t130109,13,1301,130109,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Dancing,,,8
+t130110,13,1301,130110,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Participating in equestrian sports,,,8
+t130111,13,1301,130111,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Fencing,,,8
+t130112,13,1301,130112,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Fishing,,,8
+t130113,13,1301,130113,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Playing football,,,8
+t130114,13,1301,130114,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Golfing,,,8
+t130115,13,1301,130115,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Doing gymnastics,,,8
+t130116,13,1301,130116,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Hiking,,,8
+t130117,13,1301,130117,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Playing hockey,,,8
+t130118,13,1301,130118,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Hunting,,,8
+t130119,13,1301,130119,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Participating in martial arts,,,8
+t130120,13,1301,130120,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Playing racquet sports,,,8
+t130121,13,1301,130121,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Participating in rodeo competitions,,,8
+t130122,13,1301,130122,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation","Roller skating, inline skating, skateboarding",,"The activity category ""Rollerblading"" (2003-2023) was renamed to ""Roller skating, inline skating, skateboarding"" in 2024.",8
+t130123,13,1301,130123,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Playing rugby,,,8
+t130124,13,1301,130124,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Running,,,8
+t130125,13,1301,130125,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation","Skiing, ice skating, snowboarding",,,8
+t130126,13,1301,130126,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Playing soccer,,,8
+t130127,13,1301,130127,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Softball,,,8
+t130128,13,1301,130128,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Using cardiovascular equipment,,,8
+t130129,13,1301,130129,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Vehicle touring/racing,,,8
+t130130,13,1301,130130,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Playing volleyball,,,8
+t130131,13,1301,130131,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Walking,,,8
+t130132,13,1301,130132,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Participating in water sports,,,8
+t130133,13,1301,130133,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Weightlifting/strength training,,,8
+t130134,13,1301,130134,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation","Working out, unspecified",,,8
+t130135,13,1301,130135,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Wrestling,,,8
+t130136,13,1301,130136,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Doing yoga,,,8
+t130199,13,1301,130199,"Sports, Exercise, & Recreation","Participating in Sports, Exercise, and Recreation",Playing sports n.e.c.*,,,8
+t130201,13,1302,130201,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching aerobics,,,9
+t130202,13,1302,130202,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching baseball,,,9
+t130203,13,1302,130203,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching basketball,,,9
+t130204,13,1302,130204,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching biking,,,9
+t130205,13,1302,130205,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching billiards,,,9
+t130206,13,1302,130206,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching boating,,,9
+t130207,13,1302,130207,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching bowling,,,9
+t130208,13,1302,130208,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,"Watching climbing, spelunking, caving",,,9
+t130209,13,1302,130209,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching dancing,,,9
+t130210,13,1302,130210,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching equestrian sports,,,9
+t130211,13,1302,130211,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching fencing,,,9
+t130212,13,1302,130212,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching fishing,,,9
+t130213,13,1302,130213,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching football,,,9
+t130214,13,1302,130214,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching golfing,,,9
+t130215,13,1302,130215,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching gymnastics,,,9
+t130216,13,1302,130216,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching hockey,,,9
+t130217,13,1302,130217,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching martial arts,,,9
+t130218,13,1302,130218,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching racquet sports,,,9
+t130219,13,1302,130219,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching rodeo competitions,,,9
+t130220,13,1302,130220,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,"Watching roller skating, inline skating, skateboarding",,"The activity category ""Watching rollerblading"" (2003-2023) was renamed to ""Watching roller skating, inline skating, skateboarding"" in 2024.",9
+t130221,13,1302,130221,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching rugby,,,9
+t130222,13,1302,130222,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching running,,,9
+t130223,13,1302,130223,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,"Watching skiing, ice skating, snowboarding",,,9
+t130224,13,1302,130224,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching soccer,,,9
+t130225,13,1302,130225,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching softball,,,9
+t130226,13,1302,130226,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching vehicle touring/racing,,,9
+t130227,13,1302,130227,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching volleyball,,,9
+t130228,13,1302,130228,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching walking,,,9
+t130229,13,1302,130229,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching water sports,,,9
+t130230,13,1302,130230,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching weightlifting/strength training,,,9
+t130231,13,1302,130231,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,"Watching people working out, unspecified",,,9
+t130232,13,1302,130232,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,Watching wrestling,,,9
+t130299,13,1302,130299,"Sports, Exercise, & Recreation",Attending Sports/Recreational Events,"Attending sporting events, n.e.c.*",,,9
+t130301,13,1303,130301,"Sports, Exercise, & Recreation","Waiting Associated with Sports, Exercise, & Recreation",Waiting related to playing sports or exercising,,,9
+t130302,13,1303,130302,"Sports, Exercise, & Recreation","Waiting Associated with Sports, Exercise, & Recreation",Waiting related to attending sporting events,,,9
+t130399,13,1303,130399,"Sports, Exercise, & Recreation","Waiting Associated with Sports, Exercise, & Recreation","Waiting associated with sports, exercise, & recreation, n.e.c.*",,,9
+t130401,13,1304,130401,"Sports, Exercise, & Recreation","Security Procedures Related to Sports, Exercise, & Recreation",Security related to playing sports or exercising,,,9
+t130402,13,1304,130402,"Sports, Exercise, & Recreation","Security Procedures Related to Sports, Exercise, & Recreation",Security related to attending sporting events,,,9
+t130499,13,1304,130499,"Sports, Exercise, & Recreation","Security Procedures Related to Sports, Exercise, & Recreation","Security related to sports, exercise, & recreation, n.e.c.*",,,9
+t139999,13,1399,139999,"Sports, Exercise, & Recreation","Sports, Exercise, and Recreation, n.e.c.*","Sports, exercise, & recreation, n.e.c.*",,,9
+t140101,14,1401,140101,Religious and Spiritual Activities,Religious/Spiritual Practices,Attending religious services,,,9
+t140102,14,1401,140102,Religious and Spiritual Activities,Religious/Spiritual Practices,Participation in religious practices,,,9
+t140103,14,1401,140103,Religious and Spiritual Activities,Religious/Spiritual Practices,Waiting associated w/religious & spiritual activities,,,9
+t140104,14,1401,140104,Religious and Spiritual Activities,Religious/Spiritual Practices,Security procedures rel. to religious & spiritual activities,,,9
+t140105,14,1401,140105,Religious and Spiritual Activities,Religious/Spiritual Practices,Religious education activities,,"The activity category ""Religious education activities"" (140105) was added to the lexicon in 2007. Examples previously classified as ""Taking class for personal interest"" (060102) were moved to 140105. This re-classification had a small impact on the ATUS estimates for these categories.",9
+t149999,14,1499,149999,Religious and Spiritual Activities,"Religious and Spiritual Practices, n.e.c.*","Religious and spiritual activities, n.e.c.*",,,9
+t150101,15,1501,150101,Volunteer Activities,Administrative & Support Activities,Computer use,,,10
+t150102,15,1501,150102,Volunteer Activities,Administrative & Support Activities,Organizing and preparing,,,10
+t150103,15,1501,150103,Volunteer Activities,Administrative & Support Activities,Reading,,,10
+t150104,15,1501,150104,Volunteer Activities,Administrative & Support Activities,Telephone calls (except hotline counseling),,,10
+t150105,15,1501,150105,Volunteer Activities,Administrative & Support Activities,Writing,,,10
+t150106,15,1501,150106,Volunteer Activities,Administrative & Support Activities,Fundraising,,,10
+t150199,15,1501,150199,Volunteer Activities,Administrative & Support Activities,"Administrative & support activities, n.e.c.*",,,10
+t150201,15,1502,150201,Volunteer Activities,Social Service & Care Activities (Except Medical),"Food preparation, presentation, clean-up",,,10
+t150202,15,1502,150202,Volunteer Activities,Social Service & Care Activities (Except Medical),Collecting & delivering clothing & other goods,,,10
+t150203,15,1502,150203,Volunteer Activities,Social Service & Care Activities (Except Medical),Providing care,,,10
+t150204,15,1502,150204,Volunteer Activities,Social Service & Care Activities (Except Medical),"Teaching, leading, counseling, mentoring",,,10
+t150299,15,1502,150299,Volunteer Activities,Social Service & Care Activities (Except Medical),"Social service & care activities, n.e.c.*",,,10
+t150301,15,1503,150301,Volunteer Activities,"Indoor & Outdoor Maintenance, Building, & Clean-up Activities","Building houses, wildlife sites, & other structures",,,10
+t150302,15,1503,150302,Volunteer Activities,"Indoor & Outdoor Maintenance, Building, & Clean-up Activities","Indoor & outdoor maintenance, repair, & clean-up",,,10
+t150399,15,1503,150399,Volunteer Activities,"Indoor & Outdoor Maintenance, Building, & Clean-up Activities","Indoor & outdoor maintenance, building & clean-up activities, n.e.c.*",,,10
+t150401,15,1504,150401,Volunteer Activities,Participating in Performance & Cultural Activities,Performing,,,10
+t150402,15,1504,150402,Volunteer Activities,Participating in Performance & Cultural Activities,Serving at volunteer events & cultural activities,,,10
+t150499,15,1504,150499,Volunteer Activities,Participating in Performance & Cultural Activities,"Participating in performance & cultural activities, n.e.c.*",,,10
+t150501,15,1505,150501,Volunteer Activities,"Attending Meetings, Conferences, & Training","Attending meetings, conferences, & training",,,10
+t150599,15,1505,150599,Volunteer Activities,"Attending Meetings, Conferences, & Training","Attending meetings, conferences, & training, n.e.c.*",,,10
+t150601,15,1506,150601,Volunteer Activities,Public Health & Safety Activities,Public health activities,,,10
+t150602,15,1506,150602,Volunteer Activities,Public Health & Safety Activities,Public safety activities,,,10
+t150699,15,1506,150699,Volunteer Activities,Public Health & Safety Activities,"Public health & safety activities, n.e.c.*",,,10
+t159989,15,1599,159989,Volunteer Activities,"Volunteer Activities, n.e.c.*","Volunteer activities, n.e.c.*","Includes Waiting Associated with Volunteer Activities; Security Procedures Associated with Volunteer Activities; Volunteer activities, n.e.c.*","Includes 150701, 150799 (2004 and later years); 150801, 150899 (2007 and later years); 159999 (All years)",10
+t160101,16,1601,160101,Telephone Calls,Telephone Calls (to or from),Telephone calls to/from family members,,,10
+t160102,16,1601,160102,Telephone Calls,Telephone Calls (to or from),"Telephone calls to/from friends, neighbors, or acquaintances",,,10
+t160103,16,1601,160103,Telephone Calls,Telephone Calls (to or from),Telephone calls to/from education services providers,,,10
+t160104,16,1601,160104,Telephone Calls,Telephone Calls (to or from),Telephone calls to/from salespeople,,,10
+t160105,16,1601,160105,Telephone Calls,Telephone Calls (to or from),Telephone calls to/from professional or personal care svcs providers,,,10
+t160106,16,1601,160106,Telephone Calls,Telephone Calls (to or from),Telephone calls to/from household services providers,,,10
+t160107,16,1601,160107,Telephone Calls,Telephone Calls (to or from),Telephone calls to/from paid child or adult care providers,,,10
+t160108,16,1601,160108,Telephone Calls,Telephone Calls (to or from),Telephone calls to/from government officials,,,10
+t169989,16,1699,169989,Telephone Calls,"Telephone Calls, n.e.c.*","Telephone calls, n.e.c.*","Includes Waiting Associated with telephone calls; Telephone calls (to or from), n.e.c.*; Telephone calls, n.e.c.*","Includes 160199, 160201, 160299 (2004 and later years); 169999 (All years)",10
+t180101,18,1801,180101,Traveling,Travel Related to Personal Care,Travel related to personal care,,"includes 170101 (2003-2004), 180101 (2005 and later years)",10
+t180199,18,1801,180199,Traveling,Travel Related to Personal Care,"Travel related to personal care, n.e.c.*",,"includes 170199 (2003-2004), 180199 (2005 and later years)",10
+t180280,18,1802,180280,Traveling,Travel Related to Household Activities,Travel related to household activities,,"Includes 170201, 170202, 170299 (2003-2004); 170203, 170204, 170205, 170206, 170207, 170208, 170209 (2004); 180201, 180202, 180203, 180204, 180205, 180206, 180207, 180208, 180209, 180299 (2005 and later years)",11
+t180381,18,1803,180381,Traveling,Travel Related to Caring For & Helping Household Members,Travel related to caring for and helping hh children,,"Includes 170301 (2003, 2004); 180301, 180302, 180303 (2005 and later years)",11
+t180382,18,1803,180382,Traveling,Travel Related to Caring For & Helping Household Members,Travel related to caring for and helping hh adults,,"Includes 170302 (2003, 2004); 180304, 180305 (2005 and later years)",11
+t180399,18,1803,180399,Traveling,Travel Related to Caring For & Helping Household Members,"Travel rel. to caring for & helping hh members, n.e.c.*",,Includes 170399 (2003-2004); 180399 (2005 and later years),11
+t180481,18,1804,180481,Traveling,Travel Related to Caring For & Helping Nonhousehold Members,Travel related to caring for and helping nonhh children,,"Includes 170401 (2003-2004); 180401, 180402, 180403 (2005 and later years)",11
+t180482,18,1804,180482,Traveling,Travel Related to Caring For & Helping Nonhousehold Members,Travel related to caring for and helping nonhh adults,,"Includes 170402 (2003-2004); 180404, 180405 (2005 and later years)",11
+t180499,18,1804,180499,Traveling,Travel Related to Caring For & Helping Nonhousehold Members,"Travel rel. to caring for & helping nonhh members, n.e.c.*",,includes 170499 (2003-2004); 180499 (2005 and later years),11
+t180501,18,1805,180501,Traveling,Travel Related to Work,Travel related to working,,includes 170501 (2003-2004); 180501 (2005 and later years),11
+t180502,18,1805,180502,Traveling,Travel Related to Work,Travel related to work-related activities,,includes 170502 (2003-2004); 180502 (2005 and later years),11
+t180589,18,1805,180589,Traveling,Travel Related to Work,"Travel related to work, n.e.c.*",,"Includes 170503, 170504 (2004); 170599 (2003-2004); 180503, 180504, 180599 (2005 and later years)",11
+t180601,18,1806,180601,Traveling,Travel Related to Education,Travel related to taking class,,includes 170601 (2003-2004); 180601 (2005 and later years),11
+t180682,18,1806,180682,Traveling,Travel Related to Education,Travel related to education (except taking class),,"Includes 170602 (2003, 2004); 180602, 180603, 180604 (2005 and later years)",11
+t180699,18,1806,180699,Traveling,Travel Related to Education,"Travel related to education, n.e.c.*",,includes 170699 (2003-2004); 180699 (2005 and later years),11
+t180701,18,1807,180701,Traveling,Travel Related to Consumer Purchases,Travel related to grocery shopping,,includes 170701 (2003-2004); 180701 (2005 and later years),11
+t180782,18,1807,180782,Traveling,Travel Related to Consumer Purchases,Travel related to shopping (except grocery shopping),,"Includes 170702, 170799 (2003-2004); 170703 (2004); 180702, 180703, 180704, 180799 (2005 and later years)",11
+t180801,18,1808,180801,Traveling,Travel Related to Using Professional and Personal Care Services,Travel related to using childcare services,,includes 170801 (2003-2004); 180801 (2005 and later years),11
+t180802,18,1808,180802,Traveling,Travel Related to Using Professional and Personal Care Services,Travel related to using financial services and banking,,includes 170802 (2003-2004); 180802 (2005 and later years),11
+t180803,18,1808,180803,Traveling,Travel Related to Using Professional and Personal Care Services,Travel related to using legal services,,includes 170803 (2003-2004); 180803 (2005 and later years),11
+t180804,18,1808,180804,Traveling,Travel Related to Using Professional and Personal Care Services,Travel related to using medical services,,includes 170804 (2003-2004); 180804 (2005 and later years),11
+t180805,18,1808,180805,Traveling,Travel Related to Using Professional and Personal Care Services,Travel related to using personal care services,,includes 170805 (2003-2004); 180805 (2005 and later years),11
+t180806,18,1808,180806,Traveling,Travel Related to Using Professional and Personal Care Services,Travel related to using real estate services,,includes 170806 (2003-2004); 180806 (2005 and later years),11
+t180807,18,1808,180807,Traveling,Travel Related to Using Professional and Personal Care Services,Travel related to using veterinary services,,includes 170807 (2003-2004); 180807 (2005 and later years),11
+t180899,18,1808,180899,Traveling,Travel Related to Using Professional and Personal Care Services,"Travel rel. to using prof. & personal care services, n.e.c.*",,includes 170899 (2003-2004); 180899 (2005 and later years),11
+t180901,18,1809,180901,Traveling,Travel Related to Using Household Services,Travel related to using household services,,includes 170901 (2003-2004); 180901 (2005 and later years),11
+t180902,18,1809,180902,Traveling,Travel Related to Using Household Services,Travel related to using home main./repair/décor./construction svcs,,includes 170902 (2003-2004); 180902 (2005 and later years),11
+t180903,18,1809,180903,Traveling,Travel Related to Using Household Services,Travel related to using pet services (not vet),,includes 170903 (2003-2004); 180903 (2005 and later years),11
+t180904,18,1809,180904,Traveling,Travel Related to Using Household Services,Travel related to using lawn and garden services,,includes 170904 (2003-2004); 180904 (2005 and later years),11
+t180905,18,1809,180905,Traveling,Travel Related to Using Household Services,Travel related to using vehicle maintenance & repair services,,includes 170905 (2003-2004); 180905 (2005 and later years),11
+t180999,18,1809,180999,Traveling,Travel Related to Using Household Services,"Travel related to using household services, n.e.c.*",,includes 170999 (2003-2004); 180999 (2005 and later years),11
+t181002,18,1810,181002,Traveling,Travel Related to Using Government Services & Civic Obligations,Travel related to civic obligations & participation,,includes 171004 (2003-2004); 181002 (2005 and later years),11
+t181081,18,1810,181081,Traveling,Travel Related to Using Government Services & Civic Obligations,Travel related to using government services,,"includes 171001, 171002, 171003 (2003-2004); 181001 (2005 and later years)",11
+t181099,18,1810,181099,Traveling,Travel Related to Using Government Services & Civic Obligations,"Travel rel. to govt svcs & civic obligations, n.e.c.*",,includes 171099 (2003-2004); 181099 (2005 and later years),11
+t181101,18,1811,181101,Traveling,Travel Related to Eating and Drinking,Travel related to eating and drinking,,includes 171101 (2003-2004); 181101 (2005 and later years),11
+t181199,18,1811,181199,Traveling,Travel Related to Eating and Drinking,"Travel related to eating and drinking, n.e.c.*",,includes 171199 (2003-2004); 181199 (2005 and later years),11
+t181201,18,1812,181201,Traveling,"Travel Related to Socializing, Relaxing, and Leisure",Travel related to socializing and communicating,,includes 171201 (2003-2004); 181201 (2005 and later years),11
+t181202,18,1812,181202,Traveling,"Travel Related to Socializing, Relaxing, and Leisure",Travel related to attending or hosting social events,,includes 171202 (2003-2004); 181202 (2005 and later years),11
+t181204,18,1812,181204,Traveling,"Travel Related to Socializing, Relaxing, and Leisure",Travel related to arts and entertainment,,includes 171204 (2003-2004); 181204 (2005 and later years),11
+t181283,18,1812,181283,Traveling,"Travel Related to Socializing, Relaxing, and Leisure",Travel related to relaxing and leisure,,"Includes 171203 (2003-2004); 181203, 181205 (2005 and later years)",11
+t181299,18,1812,181299,Traveling,"Travel Related to Socializing, Relaxing, and Leisure","Travel rel. to socializing, relaxing, & leisure, n.e.c.*",,includes 171299 (2003-2004); 181299 (2005 and later years),11
+t181301,18,1813,181301,Traveling,"Travel Related to Sports, Exercise, and Recreation",Travel related to participating in sports/exercise/recreation,,includes 171301 (2003-2004); 181301 (2005 and later years),12
+t181302,18,1813,181302,Traveling,"Travel Related to Sports, Exercise, and Recreation",Travel related to attending sporting/recreational events,,includes 171302 (2003-2004); 181302 (2005 and later years),12
+t181399,18,1813,181399,Traveling,"Travel Related to Sports, Exercise, and Recreation","Travel related to sports, exercise, & recreation, n.e.c.*",,includes 171399 (2003-2004); 181399 (2005 and later years),12
+t181401,18,1814,181401,Traveling,Travel Related to Religious/Spiritual Activities,Travel related to religious/spiritual practices,,includes 171401 (2003-2004); 181401 (2005 and later years),12
+t181499,18,1814,181499,Traveling,Travel Related to Religious/Spiritual Activities,"Travel rel. to religious/spiritual activities, n.e.c.*",,includes 171499 (2003-2004); 181499 (2005 and later years),12
+t181501,18,1815,181501,Traveling,Travel Related to Volunteer Activities,Travel related to volunteering,,includes 171501 (2003-2004); 181501 (2005 and later years),12
+t181599,18,1815,181599,Traveling,Travel Related to Volunteer Activities,"Travel related to volunteer activities, n.e.c.*",,includes 171599 (2003-2004); 181599 (2005 and later years),12
+t181601,18,1816,181601,Traveling,Travel Related to Telephone Calls,Travel related to phone calls,,includes 171601 (2003-2004); 181601 (2005 and later years),12
+t181699,18,1816,181699,Traveling,Travel Related to Telephone Calls,"Travel rel. to phone calls, n.e.c.*",,includes 171699 (2003-2004); 181699 (2005 and later years),12
+t181801,18,1818,181801,Traveling,Security Procedures Related to Traveling,Security procedures related to traveling,,includes 171701 (2003-2004); 181801 (2005 and later years),12
+t181899,18,1818,181899,Traveling,Security Procedures Related to Traveling,"Security procedures related to traveling, n.e.c.*",,includes 171799 (2003-2004); 181899 (2005 and later years),12
+t189999,18,1899,189999,Traveling,"Traveling, n.e.c.*","Traveling, n.e.c.*",,includes 179999 (2003-2004); 189999 (2005 and later years),12
+t500101,50,5001,500101,Data Codes,Unable to Code,Insufficient detail in verbatim,,,12
+t500103,50,5001,500103,Data Codes,Unable to Code,Missing travel or destination,,,12
+t500104,50,5001,500104,Data Codes,Unable to Code,Recorded simultaneous activities incorrectly,,code was used in 2003-2012 only,12
+t500105,50,5001,500105,Data Codes,Unable to Code,"Respondent refused to provide information/""none of your business""",,,12
+t500106,50,5001,500106,Data Codes,Unable to Code,Gap/can't remember,,,12
+t500107,50,5001,500107,Data Codes,Unable to Code,Unable to code activity at 1st tier,,,12
+t509989,50,5099,509989,Data Codes,"Data codes, n.e.c.*","Data codes, n.e.c.*",,includes 500102 (2003); 509999 (All years),12
