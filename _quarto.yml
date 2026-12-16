@@ -5,6 +5,15 @@ project:
   preview:
     watch-inputs: false
   output-dir: docs
+  render: # ChatGPT fix to quarto attempting to render folders from within docs
+    - index.qmd
+    - about.qmd
+    - appendix.qmd
+    - Analysis/analysis_atus.ipynb
+    - Analysis/analysis_demographics.ipynb
+    - Analysis/analysis_detailed.ipynb
+    - Analysis/analysis_sankey.ipynb
+    - Analysis/explore_atus.ipynb
 
 website:
   title: "American Time Use"

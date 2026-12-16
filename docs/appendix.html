@@ -436,15 +436,20 @@ if (typeof window.define === "function") {
 +
 \underbrace{\Delta D\frac{P_{2003}+P_{2025}}{2}}_{\text{Duration contribution}}
 \tag{1}\]</span></span></p>
+<ul>
+<li>(M), (P), and (D) are changes between 2003 and 2025</li>
+<li>Decomposition symmetrically distributes the interaction between participation and duration across both contributions, which sum exactly to the observed change in mean duration</li>
+<li>this is a <strong>mathematical decomposition</strong>, not a causal explanation.</li>
+</ul>
 </section>
 <section id="analysis-notebooks" class="level2">
 <h2 class="anchored" data-anchor-id="analysis-notebooks">Analysis Notebooks</h2>
 <ul>
-<li><a href="./Analysis/explore_atus.html">Data Exploration</a></li>
-<li><a href="./Analysis/analysis_atus.html">Broad Activity Analysis</a></li>
-<li><a href="./Analysis/analysis_detailed.html">Detailed Activity Analysis</a></li>
-<li><a href="./Analysis/analysis_demographics.html">Demographic Analysis</a></li>
-<li><a href="./Analysis/analysis_sankey.html">Sankey Analysis</a></li>
+<li><a href="./Analysis/explore_atus.html">Data Exploration</a> | Data integration, exploration, cleaning, validation</li>
+<li><a href="./Analysis/analysis_atus.html">Broad Activity Analysis</a> | Hierarchical aggregation, historical trends, participation, duration</li>
+<li><a href="./Analysis/analysis_detailed.html">Detailed Activity Analysis</a> | Detailed activity trends and historical change decomposition</li>
+<li><a href="./Analysis/analysis_demographics.html">Demographic Analysis</a> | Demographic comparison and geographic analysis</li>
+<li><a href="./Analysis/analysis_sankey.html">Sankey Analysis</a> | Hierarchical flow visualization and exploration</li>
 </ul>
 </section>
 <section id="reproducibility" class="level2">
@@ -452,6 +457,9 @@ if (typeof window.define === "function") {
 </section>
 <section id="ai-use-and-acknowledgments" class="level2">
 <h2 class="anchored" data-anchor-id="ai-use-and-acknowledgments">AI Use and Acknowledgments</h2>
+<p>I used ChatGPT 6.2 throughout the project, making sure to stay within what is allowed for the course. I uploaded a copy of the assignment to ChatGPT, and instructed it not to allow deviations from the AI Use Policy. Besides explicit use of ChatGPT, Gemini inherently was involved whenever a code question was googled. No AI wrote any text used in the narrative. While I do have the Grammarly extension, I have disabled all AI features.</p>
+<p>Examples of use: - Interpreting dataset documentation - Converting the activity lexicon from PDF to CSV (followed by manual verification) - R debugging, and to the best of my ability all fixes were cited with a comment - Dataset and step verification: <code>stopifnot()</code> statements came from ChatGPT to make sure nothing broke along the way. - Visualization fixing: identifying which setting affects something I wanted to change explained in plain speech - Plotly and Quarto formatting issues - Final proofread of entire narrative</p>
+<p>The AI assisted JavaScript Bonus was entirely AI generated with human direction, as per project guidlines.</p>
 
 
 </section>
