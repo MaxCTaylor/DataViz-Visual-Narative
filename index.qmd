@@ -106,17 +106,25 @@ Through this breakdown, we can identify that, in 2025, employed respondents allo
 
 ## Whose Time is Changing?
 
+### Age {.unnumbered}
+
 {{< embed Analysis/analysis_demographics.ipynb#fig-age-heatmap >}}
 
 The above heatmap displays the eight Tier 3 activities with the largest absolute historical changes within any of seven age groups. The most striking example can be seen in [Television and movies (not religious)]{.activity-label}, where the 15–24-year-old and 65–74-year-old age groups exhibit completely opposite trends at -30.5 and + 33.3 minutes per day respectively. Even beyond the two extremes, respondents ages 15–54 are watching less TV, while those 55 and up are watching more. Looking at [Playing games]{.activity-label}, we can see that the largest increase in time spent is concentrated among 15–34-year-olds, which stands in contrast to [Sleeping]{.activity-label}, which increased fairly evenly across the board. Population-level changes can therefore conceal differences in both the magnitude and direction of historical trends.
+
+### Sex and Household Children {.unnumbered}
 
 Demographic differences become even more interesting when we consider how demographic characteristics can interact. 
 {{< embed Analysis/analysis_demographics.ipynb#fig-sex-child-trends >}}
 The above graph shows the Tier 3 categories [Work, main job]{.activity-label}, [Playing games]{.activity-label}, and [Food and drink preparation]{.activity-label}, for respondents aged 25–54 split by both respondent sex and the presence of respondents’ own household children. At the surface level, it is immediately apparent that men spend more time than women on average doing main-job work. However, the magnitude of this difference varies with whether or not those respondents have a child they care for. The difference between men's and women’s time spent working with a child decreased from 154 minutes in 2003 to 97.1 minutes per day. This gap shrinks even further to only ~33.5 minutes in 2025 in households without children. If we look at [Playing games]{.activity-label}, we see that women spend a similar amount of time playing games regardless of own household children. However, while men play a similar amount of time when they have a child, without a child there is a gap, especially in the years after 2021. We can also see that women spend, on average, more time cooking than men, especially if they are cooking for children as well.
 
+### Educational Attainment {.unnnumbered}
+
 The following graph compares historical activity trends across five levels of education for respondents ages 25–64. The legend can be used to toggle educational groups, and hovering over an observation provides more information. 
 {{< embed Analysis/analysis_demographics.ipynb#fig-education-trends >}}
 Once again, [Television and movies (not religious)]{.activity-label} serves as an interesting example. The difference in daily viewing time between respondents with less than a high school education and those with graduate degrees narrowed from approximately 102 minutes in 2003 to 70 minutes in 2025. This same narrowing can be seen across activities, indicating that some differences between educational attainment have diminished over time. 
+
+### Geographic Variation {.unnumbered}
 
 Geographic location offers yet another dimension through which we can examine differences in time allocation. To increase state-level sample sizes, the following map calculates means from pooled data from 2015–2024 (excluding 2020). All 18 Tier 1 activity categories can be displayed using the activity dropdown. 
 {{< embed Analysis/analysis_demographics.ipynb#fig-state-time-use >}}
