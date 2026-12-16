@@ -72,6 +72,7 @@ format:
           window.define.amd = undefined;
         }
         </script>
+    html-math-method: mathml # ChatGPT sourced fix for LaTeX not loading offline
 
 execute:
   echo: false
