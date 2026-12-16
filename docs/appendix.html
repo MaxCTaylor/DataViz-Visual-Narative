@@ -110,6 +110,10 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link active" href="./appendix.html" aria-current="page"> 
 <span class="menu-text">Appendix</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./bonuses.html"> 
+<span class="menu-text">Interactive Explorations (bonuses)</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -177,6 +181,12 @@ ul.task-list li input[type="checkbox"] {
   <div class="sidebar-item-container"> 
   <a href="./Analysis/analysis_sankey.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Sankey Analysis</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Analysis/analysis_temporal.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Temporal Analysis</span></a>
   </div>
 </li>
       </ul>
@@ -393,7 +403,7 @@ if (typeof window.define === "function") {
 <h3 class="anchored" data-anchor-id="limitations">Limitations</h3>
 <ul>
 <li>Repeated cross-sectional, not longitudinal data</li>
-<li>Primary activites only, limiting capture of simultaneous activity</li>
+<li>Primary activities only, limiting capture of simultaneous activity</li>
 <li>Potential changes in activity classifications and population composition</li>
 <li>Limited state-level representativeness</li>
 <li>Descriptive analysis only; no significance testing or causal inference</li>
@@ -422,16 +432,21 @@ if (typeof window.define === "function") {
 <li><a href="./Analysis/analysis_detailed.html">Detailed Activity Analysis</a> | Detailed activity trends and historical change decomposition</li>
 <li><a href="./Analysis/analysis_demographics.html">Demographic Analysis</a> | Demographic comparison and geographic analysis</li>
 <li><a href="./Analysis/analysis_sankey.html">Sankey Analysis</a> | Hierarchical flow visualization and exploration</li>
+<li><a href="./Analysis/analysis_temporal.html">Temporal Analysis</a> | Individual activity episodes, daily diary visualization, and Shiny data preparation</li>
 </ul>
 </section>
 <section id="reproducibility" class="level2">
 <h2 class="anchored" data-anchor-id="reproducibility">Reproducibility</h2>
+<p>Instructions for acquiring the original data, configuring the environment, and reproducing the analysis are available in the <a href="README.md">README</a>.</p>
 </section>
 <section id="ai-use-and-acknowledgments" class="level2">
 <h2 class="anchored" data-anchor-id="ai-use-and-acknowledgments">AI Use and Acknowledgments</h2>
 <p>I used ChatGPT 6.2 throughout the project, making sure to stay within what is allowed for the course. I uploaded a copy of the assignment to ChatGPT, and instructed it not to allow deviations from the AI Use Policy. Besides explicit use of ChatGPT, Gemini inherently was involved whenever a code question was googled. No AI wrote any text used in the narrative. While I do have the Grammarly extension, I have disabled all AI features.</p>
-<p>Examples of use: - Interpreting dataset documentation - Converting the activity lexicon from PDF to CSV (followed by manual verification) - R debugging, and to the best of my ability all fixes were cited with a comment - Dataset and step verification: <code>stopifnot()</code> statements came from ChatGPT to make sure nothing broke along the way. - Visualization fixing: identifying which setting affects something I wanted to change explained in plain speech - Plotly and Quarto formatting issues - Final proofread of entire narrative</p>
+<p>Examples of use: - Interpreting dataset documentation - Converting the activity lexicon from PDF to CSV (followed by manual verification) - R debugging, and to the best of my ability all fixes were cited with a comment - Dataset and step verification: <code>stopifnot()</code> statements came from ChatGPT to make sure nothing broke along the way. - Visualization fixing: identifying which setting affects something I wanted to change explained in plain speech - Shiny implementation into the overall project, along with reactive logic help - Plotly and Quarto formatting issues - Final proofread of entire narrative</p>
 <p>The AI-assisted JavaScript Bonus was entirely AI generated with human direction, as per project guidelines.</p>
+<ul>
+<li>I proposed the interactive activity spine and hover-to-expand hierarchy and supplied my R analysis output, activity colors, project styling and design feedback. For the separately designated advanced JavaScript bonus, I used ChatGPT (Codex) to design the visual treatment, write the standalone HTML, CSS and JavaScript, embed the annual data, and implement the animated Canvas ribbons, magnification, year controls and mobile interactions. ChatGPT also checked the annual totals and parent–child sums and refined the visualization using browser tests and screenshots.</li>
+</ul>
 
 
 </section>

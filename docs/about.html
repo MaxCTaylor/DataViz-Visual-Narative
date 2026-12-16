@@ -110,6 +110,10 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./appendix.html"> 
 <span class="menu-text">Appendix</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./bonuses.html"> 
+<span class="menu-text">Interactive Explorations (bonuses)</span></a>
+  </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -173,7 +177,7 @@ if (typeof window.define === "function") {
 <h2 class="anchored" data-anchor-id="the-data">The Data</h2>
 <!-- ATUS overview -->
 <p>The <em>American Time Use Survey</em> (ATUS) is conducted by the U.S. Bureau of Labor Statistics, collecting annual daily diary and demographic information from Americans aged 15 and older. Each single-day activity diary accounts for all 1,440 minutes in the day. The data spans from 2003 through 2025, with the exception of 2020 due to pandemic-related gaps in data collection. All data can be found on the <a href="https://www.bls.gov/tus/">ATUS Website</a></p>
-<p><strong>Files</strong>: - Activity Summary File (atussum_0325.dat): Primary analytical dataset, containing total daily minutes spent on each activity by each respondent, along with survey weights and selected respondent characteristics. - Respondent File (atusresp_0325.dat): Additional respondent characteristics, allowing for more detailed demographic and household comparisons. - Activity File (atusact_0325.dat): Individual activity episodes rather than daily totals, including timing, duration, and classification. Allows for analysis of when activities occur throughout the day, which unfortunately was cut from this final product for time and space. - ATUS-CPS File (atuscps_0325.dat): Contains information from the Current Population Survey, used specifically for state-level geographic identifiers. - Supplementary documents for survey methodology, survey weights, variable meanings, etc. : ATUS User’s Guide; ATUS Activity Coding Lexicon, 2003-2025; U.S. Census Bureau State FIPS Codes</p>
+<p><strong>Files</strong>: - Activity Summary File (atussum_0325.dat): Primary analytical dataset, containing total daily minutes spent on each activity by each respondent, along with survey weights and selected respondent characteristics. - Respondent File (atusresp_0325.dat): Additional respondent characteristics, allowing for more detailed demographic and household comparisons. - Activity File (atusact_0325.dat): Individual activity episodes rather than daily totals, including timing, duration, and classification. Allows for analysis of when activities occur throughout the day. - ATUS-CPS File (atuscps_0325.dat): Contains information from the Current Population Survey, used specifically for state-level geographic identifiers. - Supplementary documents for survey methodology, survey weights, variable meanings, etc. : ATUS User’s Guide; ATUS Activity Coding Lexicon, 2003-2025; U.S. Census Bureau State FIPS Codes</p>
 </section>
 <section id="analytical-approach" class="level2">
 <h2 class="anchored" data-anchor-id="analytical-approach">Analytical Approach</h2>
@@ -181,6 +185,7 @@ if (typeof window.define === "function") {
 <p>The raw data was processed and analyzed across four dimensions: Historically across 22 survey years, Hierarchically across three levels of activity specificity, Decompositionally distinguishing changes in participation from changes in conditional duration, and Demographically investigating patterns across population subgroups.</p>
 <p>All analyses were conducted in R, primarily in Jupyter notebooks, using ggplot2, Plotly, and Quarto.</p>
 <p>For detailed methodology and reproducibility, see the <a href="./appendix.html">Technical Appendix</a></p>
+<p>Supplementing the primary narrative, two additional interactive visualizations explore individual daily diaries and the hierarchical distribution of Americans’ time across activities. Both are available under <a href="./bonuses.html">Interactive Explorations</a></p>
 </section>
 <section id="about-the-author" class="level2">
 <h2 class="anchored" data-anchor-id="about-the-author">About the Author</h2>

@@ -1,5 +1,26 @@
 [
   {
+    "objectID": "bonuses.html",
+    "href": "bonuses.html",
+    "title": "Interactive Explorations",
+    "section": "",
+    "text": "Beyond the primary visual narrative, these two interactive visualizations offer additional ways to explore the American Time Use Survey."
+  },
+  {
+    "objectID": "bonuses.html#the-shape-of-a-day",
+    "href": "bonuses.html#the-shape-of-a-day",
+    "title": "Interactive Explorations",
+    "section": "The Shape of a Day",
+    "text": "The Shape of a Day\nExplore how the 1,440 minutes of an average day break down into increasingly detailed activities. Hover over activities to expand their constituent categories, and change the year to explore changes over time.\nLaunch interactive visualization\nAdvanced AI-assisted JavaScript visualization."
+  },
+  {
+    "objectID": "bonuses.html#a-day-in-american-life",
+    "href": "bonuses.html#a-day-in-american-life",
+    "title": "Interactive Explorations",
+    "section": "A Day in American Life",
+    "text": "A Day in American Life\nWhile the preceding visualization examines average time allocation, this visualization explores individual daily diaries, revealing variation in when and how Americans spend their time.\nFilter respondents by year, employment status, and day type, and sort diaries by time spent in specific activities.\n\nRunning the application\nThis server-side Shiny application can be launched locally from the project root:\n​r shiny::runApp(\"Analysis/shiny-raster\", launch.browser = TRUE) ​\nEach row represents an individual respondent’s diary, beginning at 4 AM. The displayed diaries are sampled without survey weighting."
+  },
+  {
     "objectID": "Analysis/explore_atus.html",
     "href": "Analysis/explore_atus.html",
     "title": "American Time Use Survey: Exploratory Analysis",
@@ -186,14 +207,14 @@
     "href": "about.html#the-data",
     "title": "About the project",
     "section": "The Data",
-    "text": "The Data\n\nThe American Time Use Survey (ATUS) is conducted by the U.S. Bureau of Labor Statistics, collecting annual daily diary and demographic information from Americans aged 15 and older. Each single-day activity diary accounts for all 1,440 minutes in the day. The data spans from 2003 through 2025, with the exception of 2020 due to pandemic-related gaps in data collection. All data can be found on the ATUS Website\nFiles: - Activity Summary File (atussum_0325.dat): Primary analytical dataset, containing total daily minutes spent on each activity by each respondent, along with survey weights and selected respondent characteristics. - Respondent File (atusresp_0325.dat): Additional respondent characteristics, allowing for more detailed demographic and household comparisons. - Activity File (atusact_0325.dat): Individual activity episodes rather than daily totals, including timing, duration, and classification. Allows for analysis of when activities occur throughout the day, which unfortunately was cut from this final product for time and space. - ATUS-CPS File (atuscps_0325.dat): Contains information from the Current Population Survey, used specifically for state-level geographic identifiers. - Supplementary documents for survey methodology, survey weights, variable meanings, etc. : ATUS User’s Guide; ATUS Activity Coding Lexicon, 2003-2025; U.S. Census Bureau State FIPS Codes"
+    "text": "The Data\n\nThe American Time Use Survey (ATUS) is conducted by the U.S. Bureau of Labor Statistics, collecting annual daily diary and demographic information from Americans aged 15 and older. Each single-day activity diary accounts for all 1,440 minutes in the day. The data spans from 2003 through 2025, with the exception of 2020 due to pandemic-related gaps in data collection. All data can be found on the ATUS Website\nFiles: - Activity Summary File (atussum_0325.dat): Primary analytical dataset, containing total daily minutes spent on each activity by each respondent, along with survey weights and selected respondent characteristics. - Respondent File (atusresp_0325.dat): Additional respondent characteristics, allowing for more detailed demographic and household comparisons. - Activity File (atusact_0325.dat): Individual activity episodes rather than daily totals, including timing, duration, and classification. Allows for analysis of when activities occur throughout the day. - ATUS-CPS File (atuscps_0325.dat): Contains information from the Current Population Survey, used specifically for state-level geographic identifiers. - Supplementary documents for survey methodology, survey weights, variable meanings, etc. : ATUS User’s Guide; ATUS Activity Coding Lexicon, 2003-2025; U.S. Census Bureau State FIPS Codes"
   },
   {
     "objectID": "about.html#analytical-approach",
     "href": "about.html#analytical-approach",
     "title": "About the project",
     "section": "Analytical Approach",
-    "text": "Analytical Approach\n\nThe raw data was processed and analyzed across four dimensions: Historically across 22 survey years, Hierarchically across three levels of activity specificity, Decompositionally distinguishing changes in participation from changes in conditional duration, and Demographically investigating patterns across population subgroups.\nAll analyses were conducted in R, primarily in Jupyter notebooks, using ggplot2, Plotly, and Quarto.\nFor detailed methodology and reproducibility, see the Technical Appendix"
+    "text": "Analytical Approach\n\nThe raw data was processed and analyzed across four dimensions: Historically across 22 survey years, Hierarchically across three levels of activity specificity, Decompositionally distinguishing changes in participation from changes in conditional duration, and Demographically investigating patterns across population subgroups.\nAll analyses were conducted in R, primarily in Jupyter notebooks, using ggplot2, Plotly, and Quarto.\nFor detailed methodology and reproducibility, see the Technical Appendix\nSupplementing the primary narrative, two additional interactive visualizations explore individual daily diaries and the hierarchical distribution of Americans’ time across activities. Both are available under Interactive Explorations"
   },
   {
     "objectID": "about.html#about-the-author",
@@ -271,7 +292,7 @@
     "href": "appendix.html#data-preparation-and-methodology",
     "title": "Technical Appendix",
     "section": "Data Preparation and Methodology",
-    "text": "Data Preparation and Methodology\n\nData Integration\n\nMerged Activity Summary and Respondent files on TUCASEID with a one-to-one join\nInitial dataset: 258,954 respondents, 571 variables\nSeparately joined ATUS-CPS data to obtain geographic identifiers\n\n\n\nSample Selection\n\nExcluded 2020 due to interrupted data collection\nRetained 2025 (which has less data due to the government shutdown) using BLS-adjusted survey weights\nFinal dataset: 250,172 respondents across 22 survey years\n\n\n\nActivity Classification\n\nReconstructed hierarchical classifications using activity codes.\n18 Tier 1, 107 Tier 2, and 431 Tier 3 categories\nConverted official coding lexicon from PDF to CSV with AI assistance and manual verification\nAggregated detailed activity durations into broader categories\n\n\n\nData Validation\n\nUnique respondent identifiers\nNonnegative activity durations and positive survey weights\nExactly 1,440 minutes per respondent across each activity tier\nVerified mathematical consistency between analytical measures\n\n\n\nSurvey Weighting and Analytical Measures\n\nUsed TUFNWGTP to produce survey-weighted estimates\nDefine (w_i) as respondent weight and (t_i) as activity duration\n\nI(ti&gt;0)I(t_i &gt; 0) equals 1 if the respondent participated in the activity on their diary day, and 0 otherwise.\nMean daily duration:\nM=∑iwiti∑iwi\n  M = \\frac{\\sum_i w_i t_i}{\\sum_i w_i}\n  \nParticipation rate:\nP=∑iwiI(ti&gt;0)∑iwi\n  P = \\frac{\\sum_i w_i I(t_i &gt; 0)}{\\sum_i w_i}\n  \nConditional duration:\nD=∑i:ti&gt;0witi∑i:ti&gt;0wi\n  D = \\frac{\\sum_{i:t_i&gt;0} w_i t_i}{\\sum_{i:t_i&gt;0} w_i}\n  \n\n\nFormulas adapted from the American Time Use Survey User’s Guide, Section 7.4.\n\nParticipation refers specifically to the diary day\nConditional duration is undefined when participation is zero\n\n\n\nDemographic and Geographic Analysis\n\nAge: all respondents\nEmployment and diary day: grouped by employment status and weekday/weekend\nAge restrictions improve comparability across demographic groups\n\nSex x own household children: Ages 25-54\nEducational attainment: Ages 25-64\n\nGeography: pooled 2015-2024, excluding 2020\n\n\n\nLimitations\n\nRepeated cross-sectional, not longitudinal data\nPrimary activites only, limiting capture of simultaneous activity\nPotential changes in activity classifications and population composition\nLimited state-level representativeness\nDescriptive analysis only; no significance testing or causal inference",
+    "text": "Data Preparation and Methodology\n\nData Integration\n\nMerged Activity Summary and Respondent files on TUCASEID with a one-to-one join\nInitial dataset: 258,954 respondents, 571 variables\nSeparately joined ATUS-CPS data to obtain geographic identifiers\n\n\n\nSample Selection\n\nExcluded 2020 due to interrupted data collection\nRetained 2025 (which has less data due to the government shutdown) using BLS-adjusted survey weights\nFinal dataset: 250,172 respondents across 22 survey years\n\n\n\nActivity Classification\n\nReconstructed hierarchical classifications using activity codes.\n18 Tier 1, 107 Tier 2, and 431 Tier 3 categories\nConverted official coding lexicon from PDF to CSV with AI assistance and manual verification\nAggregated detailed activity durations into broader categories\n\n\n\nData Validation\n\nUnique respondent identifiers\nNonnegative activity durations and positive survey weights\nExactly 1,440 minutes per respondent across each activity tier\nVerified mathematical consistency between analytical measures\n\n\n\nSurvey Weighting and Analytical Measures\n\nUsed TUFNWGTP to produce survey-weighted estimates\nDefine (w_i) as respondent weight and (t_i) as activity duration\n\nI(ti&gt;0)I(t_i &gt; 0) equals 1 if the respondent participated in the activity on their diary day, and 0 otherwise.\nMean daily duration:\nM=∑iwiti∑iwi\n  M = \\frac{\\sum_i w_i t_i}{\\sum_i w_i}\n  \nParticipation rate:\nP=∑iwiI(ti&gt;0)∑iwi\n  P = \\frac{\\sum_i w_i I(t_i &gt; 0)}{\\sum_i w_i}\n  \nConditional duration:\nD=∑i:ti&gt;0witi∑i:ti&gt;0wi\n  D = \\frac{\\sum_{i:t_i&gt;0} w_i t_i}{\\sum_{i:t_i&gt;0} w_i}\n  \n\n\nFormulas adapted from the American Time Use Survey User’s Guide, Section 7.4.\n\nParticipation refers specifically to the diary day\nConditional duration is undefined when participation is zero\n\n\n\nDemographic and Geographic Analysis\n\nAge: all respondents\nEmployment and diary day: grouped by employment status and weekday/weekend\nAge restrictions improve comparability across demographic groups\n\nSex x own household children: Ages 25-54\nEducational attainment: Ages 25-64\n\nGeography: pooled 2015-2024, excluding 2020\n\n\n\nLimitations\n\nRepeated cross-sectional, not longitudinal data\nPrimary activities only, limiting capture of simultaneous activity\nPotential changes in activity classifications and population composition\nLimited state-level representativeness\nDescriptive analysis only; no significance testing or causal inference",
     "crumbs": [
       "Appendix",
       "Overview"
@@ -293,7 +314,7 @@
     "href": "appendix.html#analysis-notebooks",
     "title": "Technical Appendix",
     "section": "Analysis Notebooks",
-    "text": "Analysis Notebooks\n\nData Exploration | Data integration, exploration, cleaning, validation\nBroad Activity Analysis | Hierarchical aggregation, historical trends, participation, duration\nDetailed Activity Analysis | Detailed activity trends and historical change decomposition\nDemographic Analysis | Demographic comparison and geographic analysis\nSankey Analysis | Hierarchical flow visualization and exploration",
+    "text": "Analysis Notebooks\n\nData Exploration | Data integration, exploration, cleaning, validation\nBroad Activity Analysis | Hierarchical aggregation, historical trends, participation, duration\nDetailed Activity Analysis | Detailed activity trends and historical change decomposition\nDemographic Analysis | Demographic comparison and geographic analysis\nSankey Analysis | Hierarchical flow visualization and exploration\nTemporal Analysis | Individual activity episodes, daily diary visualization, and Shiny data preparation",
     "crumbs": [
       "Appendix",
       "Overview"
@@ -304,7 +325,7 @@
     "href": "appendix.html#reproducibility",
     "title": "Technical Appendix",
     "section": "Reproducibility",
-    "text": "Reproducibility",
+    "text": "Reproducibility\nInstructions for acquiring the original data, configuring the environment, and reproducing the analysis are available in the README.",
     "crumbs": [
       "Appendix",
       "Overview"
@@ -315,7 +336,7 @@
     "href": "appendix.html#ai-use-and-acknowledgments",
     "title": "Technical Appendix",
     "section": "AI Use and Acknowledgments",
-    "text": "AI Use and Acknowledgments\nI used ChatGPT 6.2 throughout the project, making sure to stay within what is allowed for the course. I uploaded a copy of the assignment to ChatGPT, and instructed it not to allow deviations from the AI Use Policy. Besides explicit use of ChatGPT, Gemini inherently was involved whenever a code question was googled. No AI wrote any text used in the narrative. While I do have the Grammarly extension, I have disabled all AI features.\nExamples of use: - Interpreting dataset documentation - Converting the activity lexicon from PDF to CSV (followed by manual verification) - R debugging, and to the best of my ability all fixes were cited with a comment - Dataset and step verification: stopifnot() statements came from ChatGPT to make sure nothing broke along the way. - Visualization fixing: identifying which setting affects something I wanted to change explained in plain speech - Plotly and Quarto formatting issues - Final proofread of entire narrative\nThe AI-assisted JavaScript Bonus was entirely AI generated with human direction, as per project guidelines.",
+    "text": "AI Use and Acknowledgments\nI used ChatGPT 6.2 throughout the project, making sure to stay within what is allowed for the course. I uploaded a copy of the assignment to ChatGPT, and instructed it not to allow deviations from the AI Use Policy. Besides explicit use of ChatGPT, Gemini inherently was involved whenever a code question was googled. No AI wrote any text used in the narrative. While I do have the Grammarly extension, I have disabled all AI features.\nExamples of use: - Interpreting dataset documentation - Converting the activity lexicon from PDF to CSV (followed by manual verification) - R debugging, and to the best of my ability all fixes were cited with a comment - Dataset and step verification: stopifnot() statements came from ChatGPT to make sure nothing broke along the way. - Visualization fixing: identifying which setting affects something I wanted to change explained in plain speech - Shiny implementation into the overall project, along with reactive logic help - Plotly and Quarto formatting issues - Final proofread of entire narrative\nThe AI-assisted JavaScript Bonus was entirely AI generated with human direction, as per project guidelines.\n\nI proposed the interactive activity spine and hover-to-expand hierarchy and supplied my R analysis output, activity colors, project styling and design feedback. For the separately designated advanced JavaScript bonus, I used ChatGPT (Codex) to design the visual treatment, write the standalone HTML, CSS and JavaScript, embed the annual data, and implement the animated Canvas ribbons, magnification, year controls and mobile interactions. ChatGPT also checked the annual totals and parent–child sums and refined the visualization using browser tests and screenshots.",
     "crumbs": [
       "Appendix",
       "Overview"
@@ -410,7 +431,7 @@
     "href": "Analysis/analysis_sankey.html#data-preparation",
     "title": "American Time Use Survey: Hierarchical Exploration",
     "section": "1 Data Preparation",
-    "text": "1 Data Preparation\n\n1.1 Packages and Data Sources\n\n\nLoad R packages and prepared annual activity summaries\n# Load packages\nlibrary(tidyverse)\nlibrary(ggplot2)\nlibrary(ggthemes)\nlibrary(plotly)\n\nsource(\"shiny/sankey_functions.R\")\nsource(\"R/style.R\")\n\n# Load prepared annual activity summaries\nannual_activity_summaries &lt;- readRDS(\n  \"data/processed/annual_activity_summaries.rds\"\n)\n\n# Restore individual objects\nlist2env(\n  annual_activity_summaries,\n  envir = environment()\n)\n\n# Default plot dimensions\noptions(\n  repr.plot.width = 9,\n  repr.plot.height = 5\n)",
+    "text": "1 Data Preparation\n\n1.1 Packages and Data Sources\n\n\nLoad R packages and prepared annual activity summaries\n# Load packages\nlibrary(tidyverse)\nlibrary(ggplot2)\nlibrary(ggthemes)\nlibrary(plotly)\n\nsource(\"shiny/sankey_functions.R\")\nsource(\"R/style.R\")\n\n# Load prepared annual activity summaries\nannual_activity_summaries &lt;- readRDS(\n  \"data/processed/annual_activity_summaries.rds\"\n)\n\n# Restore individual objects\nlist2env(\n  annual_activity_summaries,\n  envir = environment()\n)\n\n# Default plot dimensions\noptions(\n  repr.plot.width = 9,\n  repr.plot.height = 5\n)\n\n\n\n\nShow R code\nsankey_export &lt;- bind_rows(\n  annual_tier1_long |&gt; mutate(tier = 1, parent_activity = NA_character_),\n  annual_tier2_long |&gt; mutate(tier = 2),\n  annual_tier3_long |&gt; mutate(tier = 3)\n) |&gt;\n  transmute(\n    year = TUYEAR,\n    tier,\n    code = activity,\n    parent = parent_activity,\n    label = activity_label,\n    minutes = mean_minutes,\n    color = if_else(\n      tier == 1,\n      unname(tier1_colors[activity_label]),\n      unname(tier2_colors[substr(activity, 1, 9)])\n    )\n  )\n\ndir.create(\"sankey-js\", showWarnings = FALSE)\n\njsonlite::write_json(\n  sankey_export,\n  \"sankey-js/sankey_data.json\",\n  dataframe = \"rows\",\n  digits = NA\n)",
     "crumbs": [
       "Appendix",
       "Analysis Notebooks",
@@ -427,6 +448,18 @@
       "Appendix",
       "Analysis Notebooks",
       "Sankey Analysis"
+    ]
+  },
+  {
+    "objectID": "Analysis/analysis_temporal.html",
+    "href": "Analysis/analysis_temporal.html",
+    "title": "American Time Use",
+    "section": "",
+    "text": "Rows: 10\n\nColumns: 29\n\n$ TUCASEID     &lt;chr&gt; \"20030100013280\", \"20030100013280\", \"20030100013280\", \"20…\n\n$ TUACTIVITY_N &lt;dbl&gt; 1, 2, 3, 4, 5, 6, 7, 8, 9, 1\n\n$ TUACTDUR24   &lt;dbl&gt; 60, 30, 600, 150, 5, 175, 270, 10, 140, 180\n\n$ TUCC5        &lt;dbl&gt; -1, -1, -1, -1, -1, -1, -1, -1, -1, -1\n\n$ TUCC5B       &lt;dbl&gt; -1, -1, -1, -1, -1, -1, -1, -1, -1, -1\n\n$ TRTCCTOT_LN  &lt;dbl&gt; -1, -1, -1, -1, -1, -1, -1, -1, -1, -1\n\n$ TRTCC_LN     &lt;dbl&gt; -1, -1, -1, -1, -1, -1, -1, -1, -1, -1\n\n$ TRTCOC_LN    &lt;dbl&gt; -1, -1, -1, -1, -1, -1, -1, -1, -1, -1\n\n$ TUSTARTTIM   &lt;time&gt; 04:00:00, 05:00:00, 05:30:00, 15:30:00, 18:00:00, 18:05:0…\n\n$ TUSTOPTIME   &lt;time&gt; 05:00:00, 05:30:00, 15:30:00, 18:00:00, 18:05:00, 21:00:0…\n\n$ TRCODEP      &lt;chr&gt; \"130124\", \"010201\", \"010101\", \"120303\", \"110101\", \"120303…\n\n$ TRTIER1P     &lt;chr&gt; \"13\", \"01\", \"01\", \"12\", \"11\", \"12\", \"01\", \"01\", \"13\", \"01\"\n\n$ TRTIER2P     &lt;chr&gt; \"1301\", \"0102\", \"0101\", \"1203\", \"1101\", \"1203\", \"0101\", \"…\n\n$ TUCC8        &lt;dbl&gt; 97, 0, 0, 0, 0, 0, 0, 0, 0, 97\n\n$ TUCUMDUR     &lt;dbl&gt; 60, 90, 690, 840, 845, 1020, 1290, 1300, 1470, 180\n\n$ TUCUMDUR24   &lt;dbl&gt; 60, 90, 690, 840, 845, 1020, 1290, 1300, 1440, 180\n\n$ TUACTDUR     &lt;dbl&gt; 60, 30, 600, 150, 5, 175, 270, 10, 170, 180\n\n$ TR_03CC57    &lt;dbl&gt; -1, -1, -1, -1, -1, -1, -1, -1, -1, -1\n\n$ TRTO_LN      &lt;dbl&gt; -1, -1, -1, -1, -1, -1, -1, -1, -1, -1\n\n$ TRTONHH_LN   &lt;dbl&gt; -1, -1, -1, -1, -1, -1, -1, -1, -1, -1\n\n$ TRTOHH_LN    &lt;dbl&gt; -1, -1, -1, -1, -1, -1, -1, -1, -1, -1\n\n$ TRTHH_LN     &lt;dbl&gt; -1, -1, -1, -1, -1, -1, -1, -1, -1, -1\n\n$ TRTNOHH_LN   &lt;dbl&gt; -1, -1, -1, -1, -1, -1, -1, -1, -1, -1\n\n$ TEWHERE      &lt;dbl&gt; 9, -1, -1, 1, 1, 1, -1, -1, 9, -1\n\n$ TUCC7        &lt;dbl&gt; -1, -1, -1, -1, -1, -1, -1, -1, -1, -1\n\n$ TRWBELIG     &lt;dbl&gt; -1, -1, -1, -1, -1, -1, -1, -1, -1, -1\n\n$ TRTEC_LN     &lt;dbl&gt; -1, -1, -1, -1, -1, -1, -1, -1, -1, -1\n\n$ TUEC24       &lt;dbl&gt; -1, -1, -1, -1, -1, -1, -1, -1, -1, -1\n\n$ TUDURSTOP    &lt;dbl&gt; -1, -1, -1, -1, -1, -1, -1, -1, -1, -1\n\n\n\n\n\n\n\nA tibble: 6 × 5\n\n\nTUCASEID\nepisode\nactivity\nstart\nend\n\n\n&lt;chr&gt;\n&lt;dbl&gt;\n&lt;chr&gt;\n&lt;dbl&gt;\n&lt;dbl&gt;\n\n\n\n\n20030100013280\n1\ncode_13\n0\n60\n\n\n20030100013280\n2\ncode_01\n60\n90\n\n\n20030100013280\n3\ncode_01\n90\n690\n\n\n20030100013280\n4\ncode_12\n690\n840\n\n\n20030100013280\n5\ncode_11\n840\n845\n\n\n20030100013280\n6\ncode_12\n845\n1020\n\n\n\n\n\n\n\n\nA tibble: 1 × 2\n\n\nvalid\nn\n\n\n&lt;lgl&gt;\n&lt;int&gt;\n\n\n\n\nTRUE\n258954\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Appendix",
+      "Analysis Notebooks",
+      "Temporal Analysis"
     ]
   }
 ]

@@ -2,6 +2,7 @@ project:
   type: website
   resources:
     - Analysis/sankey-js/sankey.html
+    - README.md
   preview:
     watch-inputs: false
   output-dir: docs
