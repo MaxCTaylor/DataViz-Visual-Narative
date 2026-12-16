@@ -40,10 +40,14 @@
 }
 
 .activity-label {
-    color: var(--bs-primary);
-    text-decoration: underline;
-    text-underline-offset: 0.15em;
-    text-decoration-thickness: 1px;
+    color: #48439B;
+    background-color: rgba(72, 67, 155, 0.15);
+    font-weight: 500;
+    padding: 0.08em 0.3em;
+    border-radius: 4px;
+    text-decoration: none;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
 }
 
 /* Site-wide Visual Identity */
@@ -95,6 +99,11 @@ main.content,
     max-width: 100%;
     height: auto;
     margin: 0 auto;
+}
+
+#cell-fig-daily-allocation {
+    max-width: 650px;
+    margin-inline: auto;
 }
 
 /* Interactive Graphics */

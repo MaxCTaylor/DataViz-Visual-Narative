@@ -7,6 +7,15 @@ toc: true
 
 ## Data Preperation and Methodology
 
+## Historical change decomposition {#decomposition}
+
+$$
+\Delta M =
+\underbrace{\Delta P\frac{D_{2003}+D_{2025}}{2}}_{\text{Participation contribution}}
++
+\underbrace{\Delta D\frac{P_{2003}+P_{2025}}{2}}_{\text{Duration contribution}}
+$$ {#eq-decomposition}
+
 ## Analysis Notebooks
 
 - [Data Exploration](Analysis/explore_atus.ipynb)
