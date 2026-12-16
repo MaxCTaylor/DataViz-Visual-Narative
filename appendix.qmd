@@ -77,6 +77,7 @@ activity_lexicon.csv is an AI-extracted, manually checked derivation of the offi
 - Conditional duration is undefined when participation is zero
 
 ### Demographic and Geographic Analysis
+
 - Age: all respondents
 - Employment and diary day: grouped by employment status and weekday/weekend
 - Age restrictions improve comparability across demographic groups
@@ -122,6 +123,7 @@ Instructions for acquiring the original data, configuring the environment, and r
 I used ChatGPT 6.2 throughout the project, making sure to stay within what is allowed for the course. I uploaded a copy of the assignment to ChatGPT, and instructed it not to allow deviations from the AI Use Policy. Besides explicit use of ChatGPT, Gemini inherently was involved whenever a code question was googled. No AI wrote any text used in the narrative. While I do have the Grammarly extension, I have disabled all AI features.
 
 Examples of use:
+
 - Interpreting dataset documentation
 - Converting the activity lexicon from PDF to CSV (followed by manual verification)
 - R debugging, and to the best of my ability all fixes were cited with a comment
