@@ -21,16 +21,16 @@ toc: true
 | [ATUS Activity Coding Lexicon](https://www.bls.gov/tus/lexicons/lexiconnoex0325.pdf) | Hierarchical activity classification and descriptive labels |
 | [Census Bureau State FIPS Codes](https://www.census.gov/library/reference/code-lists/ansi/ansi-codes-for-states.html) | Mapping geographic identifiers to state names and abbreviations |
 
-Source: [BLS American Time Use Survey — 2003–2025 Data Files](https://www.bls.gov/tus/data/datafiles-0325.html)
+Source: [BLS American Time Use Survey — 2003–2025 Data Files](https://www.bls.gov/tus/data/datafiles-0325.htm)
 
-activity_lexicon.csv is an AI-extracted, manually checked derivation of the offical BLS coding lexicon to allow for easier use in analysis.
+activity_lexicon.csv is an AI-extracted, manually checked derivation of the official BLS coding lexicon to allow for easier use in analysis.
 
 ## Data Preparation and Methodology
 
 ### Data Integration
 - Merged Activity Summary and Respondent files on `TUCASEID` with a one-to-one join
 - Initial dataset: 258,954 respondents, 571 variables
-- Separatetly joined ATUS-CPS data to obtain geographic identifiers
+- Separately joined ATUS-CPS data to obtain geographic identifiers
 
 ### Sample Selection
 - Excluded 2020 due to interrupted data collection
@@ -40,18 +40,19 @@ activity_lexicon.csv is an AI-extracted, manually checked derivation of the offi
 ### Activity Classification
 - Reconstructed hierarchical classifications using activity codes.
 - 18 Tier 1, 107 Tier 2, and 431 Tier 3 categories
-- Converted official coding lexicon from PDF to CSV with AI assistance and manual verificatoin
-- Aggregated detailed activity durations into broader catgories
+- Converted official coding lexicon from PDF to CSV with AI assistance and manual verification
+- Aggregated detailed activity durations into broader categories
 
-### Data Validatino
+### Data Validation
 - Unique respondent identifiers
 - Nonnegative activity durations and positive survey weights
 - Exactly 1,440 minutes per respondent across each activity tier
 - Verified mathematical consistency between analytical measures
 
 ### Survey Weighting and Analytical Measures
-- Used `TUFNWGTP` to produce survey-weighted estimtates 
+- Used `TUFNWGTP` to produce survey-weighted estimates 
 - Define \(w_i\) as respondent weight and \(t_i\) as activity duration
+    - $I(t_i > 0)$ equals 1 if the respondent participated in the activity on their diary day, and 0 otherwise.
     - Mean daily duration:
 
         $$
@@ -88,7 +89,7 @@ activity_lexicon.csv is an AI-extracted, manually checked derivation of the offi
 - Primary activites only, limiting capture of simultaneous activity
 - Potential changes in activity classifications and population composition
 - Limited state-level representativeness
-- Descriptive analysisonly; no significance testing or causal inference
+- Descriptive analysis only; no significance testing or causal inference
 
 ## Historical change decomposition {#decomposition}
 
@@ -126,5 +127,5 @@ Examples of use:
 - Plotly and Quarto formatting issues
 - Final proofread of entire narrative
 
-The AI assisted JavaScript Bonus was entirely AI generated with human direction, as per project guidlines.
+The AI-assisted JavaScript Bonus was entirely AI generated with human direction, as per project guidelines.
 
