@@ -86,7 +86,7 @@ activity_lexicon.csv is an AI-extracted, manually checked derivation of the offi
 
 ### Limitations
 - Repeated cross-sectional, not longitudinal data
-- Primary activites only, limiting capture of simultaneous activity
+- Primary activities only, limiting capture of simultaneous activity
 - Potential changes in activity classifications and population composition
 - Limited state-level representativeness
 - Descriptive analysis only; no significance testing or causal inference
@@ -111,8 +111,11 @@ $$ {#eq-decomposition}
 - [Detailed Activity Analysis](Analysis/analysis_detailed.ipynb) | Detailed activity trends and historical change decomposition
 - [Demographic Analysis](Analysis/analysis_demographics.ipynb) | Demographic comparison and geographic analysis
 - [Sankey Analysis](Analysis/analysis_sankey.ipynb) | Hierarchical flow visualization and exploration
+- [Temporal Analysis](Analysis/analysis_temporal.ipynb) | Individual activity episodes, daily diary visualization, and Shiny data preparation
 
 ## Reproducibility
+
+Instructions for acquiring the original data, configuring the environment, and reproducing the analysis are available in the [README](README.md).
 
 ## AI Use and Acknowledgments
 
@@ -124,8 +127,11 @@ Examples of use:
 - R debugging, and to the best of my ability all fixes were cited with a comment
 - Dataset and step verification: `stopifnot()` statements came from ChatGPT to make sure nothing broke along the way.
 - Visualization fixing: identifying which setting affects something I wanted to change explained in plain speech
+- Shiny implementation into the overall project, along with reactive logic help
 - Plotly and Quarto formatting issues
 - Final proofread of entire narrative
 
 The AI-assisted JavaScript Bonus was entirely AI generated with human direction, as per project guidelines.
+
+- I proposed the interactive activity spine and hover-to-expand hierarchy and supplied my R analysis output, activity colors, project styling and design feedback. For the separately designated advanced JavaScript bonus, I used ChatGPT (Codex) to design the visual treatment, write the standalone HTML, CSS and JavaScript, embed the annual data, and implement the animated Canvas ribbons, magnification, year controls and mobile interactions. ChatGPT also checked the annual totals and parent–child sums and refined the visualization using browser tests and screenshots.
 

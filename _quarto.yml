@@ -14,6 +14,7 @@ project:
     - Analysis/analysis_detailed.ipynb
     - Analysis/analysis_sankey.ipynb
     - Analysis/explore_atus.ipynb
+    - Analysis/analysis_temporal.ipynb
     - bonuses.qmd
 
 website:
@@ -53,6 +54,8 @@ website:
               text: Demographic Analysis
             - href: Analysis/analysis_sankey.ipynb
               text: Sankey Analysis
+            - href: Analysis/analysis_temporal.ipynb
+              text: Temporal Analysis
 
   back-to-top-navigation: true
 

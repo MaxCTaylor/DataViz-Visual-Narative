@@ -52,6 +52,8 @@ All analyses were conducted in R, primarily in Jupyter notebooks, using ggplot2,
 
 For detailed methodology and reproducibility, see the [Technical Appendix](appendix.qmd)
 
+Supplementing the primary narrative, two additional interactive visualizations explore individual daily diaries and the hierarchical distribution of Americans' time across activities. Both are available under [Interactive Explorations](bonuses.qmd)
+
 ## About the Author
 
 **Maxwell Taylor**
