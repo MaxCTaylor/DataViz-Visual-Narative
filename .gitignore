@@ -3,6 +3,7 @@
 *.csv
 *.dat
 *.rds
+/*.zip
 atusintcodebk0325.pdf
 lexiconnoex0325.pdf
 !Analysis/Data/Processed/activity_lexicon.csv

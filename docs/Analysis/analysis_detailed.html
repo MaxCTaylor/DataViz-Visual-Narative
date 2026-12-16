@@ -117,35 +117,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <script type="application/javascript">define('jquery', [],function() {return window.jQuery;})</script>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <link rel="stylesheet" href="../styles.css">
 </head>
@@ -1565,22 +1536,22 @@ Figure&nbsp;1
 <h4 data-number="3.2.1" class="anchored" data-anchor-id="participation-and-duration-contribution-7a"><span class="header-section-number">3.2.1</span> Participation and Duration Contribution (7A)</h4>
 <p>Changes in population-level activity duration may arise from changes in the proportion of people participating in an activity, changes in the duration of the activity among participants, or a combination of both.</p>
 <p>The weighted population mean duration can be expressed as:</p>
-<p><span class="math display">\[
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mi>P</mi><mo>×</mo><mi>D</mi></mrow><annotation encoding="application/x-tex">
 M = P \times D
-\]</span></p>
+</annotation></semantics></math></p>
 <p>Where:</p>
 <ul>
-<li><span class="math inline">\(M\)</span> = weighted population mean duration (minutes per day)</li>
-<li><span class="math inline">\(P\)</span> = weighted participation rate(expressed as a proportion)</li>
-<li><span class="math inline">\(D\)</span> = weighted mean duration among participants (minutes per day)</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math> = weighted population mean duration (minutes per day)</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math> = weighted participation rate(expressed as a proportion)</li>
+<li><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>D</mi><annotation encoding="application/x-tex">D</annotation></semantics></math> = weighted mean duration among participants (minutes per day)</li>
 </ul>
 <p>The change in population mean duration between two years is therefore:</p>
-<p><span class="math display">\[
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>M</mi><mo>=</mo><msub><mi>M</mi><mn>1</mn></msub><mo>−</mo><msub><mi>M</mi><mn>0</mn></msub><mo>=</mo><msub><mi>P</mi><mn>1</mn></msub><msub><mi>D</mi><mn>1</mn></msub><mo>−</mo><msub><mi>P</mi><mn>0</mn></msub><msub><mi>D</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">
 \Delta M = M_1 - M_0 = P_1D_1 - P_0D_0
-\]</span></p>
-<p>where subscripts <span class="math inline">\(0\)</span> and <span class="math inline">\(1\)</span> represent 2003 and 2025, respectively.</p>
+</annotation></semantics></math></p>
+<p>where subscripts <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0</mn><annotation encoding="application/x-tex">0</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math> represent 2003 and 2025, respectively.</p>
 <p>Because participation and conditional duration are measured in different units, their changes cannot be directly compared. However, we can decompose the overall change into two additive components:</p>
-<p><span class="math display">\[
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>M</mi><mo>=</mo><munder><munder><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>P</mi><mn>1</mn></msub><mo>−</mo><msub><mi>P</mi><mn>0</mn></msub><mo stretchy="false" form="postfix">)</mo><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><msub><mi>D</mi><mn>0</mn></msub><mo>+</mo><msub><mi>D</mi><mn>1</mn></msub></mrow><mn>2</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">Participation contribution</mtext></munder><mo>+</mo><munder><munder><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>D</mi><mn>1</mn></msub><mo>−</mo><msub><mi>D</mi><mn>0</mn></msub><mo stretchy="false" form="postfix">)</mo><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><msub><mi>P</mi><mn>0</mn></msub><mo>+</mo><msub><mi>P</mi><mn>1</mn></msub></mrow><mn>2</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">Duration contribution</mtext></munder></mrow><annotation encoding="application/x-tex">
 \Delta M =
 \underbrace{
     (P_1-P_0)\left(\frac{D_0+D_1}{2}\right)
@@ -1589,7 +1560,7 @@ M = P \times D
 \underbrace{
     (D_1-D_0)\left(\frac{P_0+P_1}{2}\right)
 }_{\text{Duration contribution}}
-\]</span></p>
+</annotation></semantics></math></p>
 <p>This approach uses the average endpoint values to distribute the interaction between changes in participation and duration equally across the two components.</p>
 <p>Both contributions are therefore expressed in the same units (weighted mean minutes per day) and sum to the observed change in population mean duration.</p>
 <p>This decomposition allows us to distinguish between changes associated with how many people participate in an activity and changes associated with how long participants spend on that activity. These contributions are mathematical and descriptive, rather than estimates of causal effects.</p>

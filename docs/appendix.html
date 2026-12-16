@@ -77,35 +77,6 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -384,19 +355,19 @@ if (typeof window.define === "function") {
 <li>Used <code>TUFNWGTP</code> to produce survey-weighted estimates</li>
 <li>Define (w_i) as respondent weight and (t_i) as activity duration
 <ul>
-<li><p><span class="math inline">\(I(t_i &gt; 0)\)</span> equals 1 if the respondent participated in the activity on their diary day, and 0 otherwise.</p></li>
+<li><p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>t</mi><mi>i</mi></msub><mo>&gt;</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">I(t_i &gt; 0)</annotation></semantics></math> equals 1 if the respondent participated in the activity on their diary day, and 0 otherwise.</p></li>
 <li><p>Mean daily duration:</p>
-<p><span class="math display">\[
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mfrac><mrow><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>w</mi><mi>i</mi></msub><msub><mi>t</mi><mi>i</mi></msub></mrow><mrow><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>w</mi><mi>i</mi></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">
   M = \frac{\sum_i w_i t_i}{\sum_i w_i}
-  \]</span></p></li>
+  </annotation></semantics></math></p></li>
 <li><p>Participation rate:</p>
-<p><span class="math display">\[
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mfrac><mrow><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>w</mi><mi>i</mi></msub><mi>I</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>t</mi><mi>i</mi></msub><mo>&gt;</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><mrow><munder><mo>∑</mo><mi>i</mi></munder><msub><mi>w</mi><mi>i</mi></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">
   P = \frac{\sum_i w_i I(t_i &gt; 0)}{\sum_i w_i}
-  \]</span></p></li>
+  </annotation></semantics></math></p></li>
 <li><p>Conditional duration:</p>
-<p><span class="math display">\[
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>D</mi><mo>=</mo><mfrac><mrow><munder><mo>∑</mo><mrow><mi>i</mi><mo>:</mo><msub><mi>t</mi><mi>i</mi></msub><mo>&gt;</mo><mn>0</mn></mrow></munder><msub><mi>w</mi><mi>i</mi></msub><msub><mi>t</mi><mi>i</mi></msub></mrow><mrow><munder><mo>∑</mo><mrow><mi>i</mi><mo>:</mo><msub><mi>t</mi><mi>i</mi></msub><mo>&gt;</mo><mn>0</mn></mrow></munder><msub><mi>w</mi><mi>i</mi></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">
   D = \frac{\sum_{i:t_i&gt;0} w_i t_i}{\sum_{i:t_i&gt;0} w_i}
-  \]</span></p></li>
+  </annotation></semantics></math></p></li>
 </ul></li>
 </ul>
 <p><em>Formulas adapted from the <a href="https://www.bls.gov/tus/atususersguide.pdf">American Time Use Survey User’s Guide</a>, Section 7.4.</em></p>
@@ -431,12 +402,12 @@ if (typeof window.define === "function") {
 </section>
 <section id="decomposition" class="level2">
 <h2 class="anchored" data-anchor-id="decomposition">Historical change decomposition</h2>
-<p><span id="eq-decomposition"><span class="math display">\[
+<p><span id="eq-decomposition"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>M</mi><mo>=</mo><munder><munder><mrow><mi mathvariant="normal">Δ</mi><mi>P</mi><mfrac><mrow><msub><mi>D</mi><mn>2003</mn></msub><mo>+</mo><msub><mi>D</mi><mn>2025</mn></msub></mrow><mn>2</mn></mfrac></mrow><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">Participation contribution</mtext></munder><mo>+</mo><munder><munder><mrow><mi mathvariant="normal">Δ</mi><mi>D</mi><mfrac><mrow><msub><mi>P</mi><mn>2003</mn></msub><mo>+</mo><msub><mi>P</mi><mn>2025</mn></msub></mrow><mn>2</mn></mfrac></mrow><mo accent="true">⏟</mo></munder><mtext mathvariant="normal">Duration contribution</mtext></munder><mspace width="2.0em"></mspace><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">
 \Delta M =
 \underbrace{\Delta P\frac{D_{2003}+D_{2025}}{2}}_{\text{Participation contribution}}
 +
 \underbrace{\Delta D\frac{P_{2003}+P_{2025}}{2}}_{\text{Duration contribution}}
-\tag{1}\]</span></span></p>
+ \qquad(1)</annotation></semantics></math></span></p>
 <ul>
 <li>(M), (P), and (D) are changes between 2003 and 2025</li>
 <li>Decomposition symmetrically distributes the interaction between participation and duration across both contributions, which sum exactly to the observed change in mean duration</li>
