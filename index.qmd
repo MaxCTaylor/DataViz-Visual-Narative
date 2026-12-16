@@ -85,16 +85,8 @@ $$
 \times
 \underbrace{D}_{\text{Conditional duration}}
 $$
-Consider an activity with 20% participation and a conditional duration of 60 minutes. 
-::: {.callout-note collapse="true" appearance="simple" icon=false}
-## Example
-
-$$
-M = 0.20 \times 60 = 12 \text{ minutes}
-$$
-
-:::
-Its population-level mean would only be 12 minutes. Doubling either participation or conditional duration would result in the same population-level increase, despite representing two entirely different changes in behavior.
+ 
+Consider an activity with 20% participation and a conditional duration of 60 minutes. Its population-level mean would only be 12 minutes. Doubling either participation or conditional duration would result in the same population-level increase, despite representing two entirely different changes in behavior.
 
 The following interactive visual allows us to apply this distinction to the *ATUS* data, using the dropdown to select any of the 18 Tier 1 activity categories to independently examine historical trends in both participation and conditional duration. This graph highlights instances of participation and conditional duration following different, or even opposing, patterns.
 
