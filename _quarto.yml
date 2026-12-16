@@ -1,7 +1,7 @@
 project:
   type: website
   resources:
-    - shiny-live/
+    - Analysis/sankey-js/sankey.html
   preview:
     watch-inputs: false
   output-dir: docs
@@ -14,6 +14,7 @@ project:
     - Analysis/analysis_detailed.ipynb
     - Analysis/analysis_sankey.ipynb
     - Analysis/explore_atus.ipynb
+    - bonuses.qmd
 
 website:
   title: "American Time Use"
@@ -28,6 +29,8 @@ website:
         text: About
       - href: appendix.qmd
         text: Appendix
+      - href: bonuses.qmd
+        text: Interactive Explorations (bonuses)
     tools:
       - icon: github
         href: https://github.com/MaxCTaylor/DataViz-Visual-Narative

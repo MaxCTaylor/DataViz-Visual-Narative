@@ -39,7 +39,7 @@ The *American Time Use Survey* (ATUS) is conducted by the U.S. Bureau of Labor S
 **Files**:
 - Activity Summary File (atussum_0325.dat): Primary analytical dataset, containing total daily minutes spent on each activity by each respondent, along with survey weights and selected respondent characteristics.
 - Respondent File (atusresp_0325.dat): Additional respondent characteristics, allowing for more detailed demographic and household comparisons.
-- Activity File (atusact_0325.dat): Individual activity episodes rather than daily totals, including timing, duration, and classification. Allows for analysis of when activities occur throughout the day, which unfortunately was cut from this final product for time and space.
+- Activity File (atusact_0325.dat): Individual activity episodes rather than daily totals, including timing, duration, and classification. Allows for analysis of when activities occur throughout the day.
 - ATUS-CPS File (atuscps_0325.dat): Contains information from the Current Population Survey, used specifically for state-level geographic identifiers.
 - Supplementary documents for survey methodology, survey weights, variable meanings, etc. : ATUS User's Guide; ATUS Activity Coding Lexicon, 2003-2025; U.S. Census Bureau State FIPS Codes
 

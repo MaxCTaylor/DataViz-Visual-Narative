@@ -1,0 +1,29 @@
+---
+title: "Interactive Explorations"
+---
+
+Beyond the primary visual narrative, these two interactive visualizations offer additional ways to explore the American Time Use Survey.
+
+## The Shape of a Day
+
+Explore how the 1,440 minutes of an average day break down into increasingly detailed activities. Hover over activities to expand their constituent categories, and change the year to explore changes over time.
+
+[Launch interactive visualization](Analysis/sankey-js/sankey.html){.btn .btn-primary target="_blank" rel="noopener"}
+
+*Advanced AI-assisted JavaScript visualization.*
+
+## A Day in American Life
+
+While the preceding visualization examines average time allocation, this visualization explores individual daily diaries, revealing variation in when and how Americans spend their time.
+
+Filter respondents by year, employment status, and day type, and sort diaries by time spent in specific activities.
+
+### Running the application
+
+This server-side Shiny application can be launched locally from the project root:
+
+​```r
+shiny::runApp("Analysis/shiny-raster", launch.browser = TRUE)
+​```
+
+Each row represents an individual respondent's diary, beginning at 4 AM. The displayed diaries are sampled without survey weighting.
