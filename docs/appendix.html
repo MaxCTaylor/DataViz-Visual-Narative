@@ -230,7 +230,7 @@ window.Quarto = {
   <li><a href="#data-integration" id="toc-data-integration" class="nav-link" data-scroll-target="#data-integration">Data Integration</a></li>
   <li><a href="#sample-selection" id="toc-sample-selection" class="nav-link" data-scroll-target="#sample-selection">Sample Selection</a></li>
   <li><a href="#activity-classification" id="toc-activity-classification" class="nav-link" data-scroll-target="#activity-classification">Activity Classification</a></li>
-  <li><a href="#data-validatino" id="toc-data-validatino" class="nav-link" data-scroll-target="#data-validatino">Data Validatino</a></li>
+  <li><a href="#data-validation" id="toc-data-validation" class="nav-link" data-scroll-target="#data-validation">Data Validation</a></li>
   <li><a href="#survey-weighting-and-analytical-measures" id="toc-survey-weighting-and-analytical-measures" class="nav-link" data-scroll-target="#survey-weighting-and-analytical-measures">Survey Weighting and Analytical Measures</a></li>
   <li><a href="#demographic-and-geographic-analysis" id="toc-demographic-and-geographic-analysis" class="nav-link" data-scroll-target="#demographic-and-geographic-analysis">Demographic and Geographic Analysis</a></li>
   <li><a href="#limitations" id="toc-limitations" class="nav-link" data-scroll-target="#limitations">Limitations</a></li>
@@ -338,8 +338,8 @@ if (typeof window.define === "function") {
 </tr>
 </tbody>
 </table>
-<p>Source: <a href="https://www.bls.gov/tus/data/datafiles-0325.html">BLS American Time Use Survey — 2003–2025 Data Files</a></p>
-<p>activity_lexicon.csv is an AI-extracted, manually checked derivation of the offical BLS coding lexicon to allow for easier use in analysis.</p>
+<p>Source: <a href="https://www.bls.gov/tus/data/datafiles-0325.htm">BLS American Time Use Survey — 2003–2025 Data Files</a></p>
+<p>activity_lexicon.csv is an AI-extracted, manually checked derivation of the official BLS coding lexicon to allow for easier use in analysis.</p>
 </section>
 </section>
 <section id="data-preparation-and-methodology" class="level2">
@@ -349,7 +349,7 @@ if (typeof window.define === "function") {
 <ul>
 <li>Merged Activity Summary and Respondent files on <code>TUCASEID</code> with a one-to-one join</li>
 <li>Initial dataset: 258,954 respondents, 571 variables</li>
-<li>Separatetly joined ATUS-CPS data to obtain geographic identifiers</li>
+<li>Separately joined ATUS-CPS data to obtain geographic identifiers</li>
 </ul>
 </section>
 <section id="sample-selection" class="level3">
@@ -365,12 +365,12 @@ if (typeof window.define === "function") {
 <ul>
 <li>Reconstructed hierarchical classifications using activity codes.</li>
 <li>18 Tier 1, 107 Tier 2, and 431 Tier 3 categories</li>
-<li>Converted official coding lexicon from PDF to CSV with AI assistance and manual verificatoin</li>
-<li>Aggregated detailed activity durations into broader catgories</li>
+<li>Converted official coding lexicon from PDF to CSV with AI assistance and manual verification</li>
+<li>Aggregated detailed activity durations into broader categories</li>
 </ul>
 </section>
-<section id="data-validatino" class="level3">
-<h3 class="anchored" data-anchor-id="data-validatino">Data Validatino</h3>
+<section id="data-validation" class="level3">
+<h3 class="anchored" data-anchor-id="data-validation">Data Validation</h3>
 <ul>
 <li>Unique respondent identifiers</li>
 <li>Nonnegative activity durations and positive survey weights</li>
@@ -381,9 +381,10 @@ if (typeof window.define === "function") {
 <section id="survey-weighting-and-analytical-measures" class="level3">
 <h3 class="anchored" data-anchor-id="survey-weighting-and-analytical-measures">Survey Weighting and Analytical Measures</h3>
 <ul>
-<li>Used <code>TUFNWGTP</code> to produce survey-weighted estimtates</li>
+<li>Used <code>TUFNWGTP</code> to produce survey-weighted estimates</li>
 <li>Define (w_i) as respondent weight and (t_i) as activity duration
 <ul>
+<li><p><span class="math inline">\(I(t_i &gt; 0)\)</span> equals 1 if the respondent participated in the activity on their diary day, and 0 otherwise.</p></li>
 <li><p>Mean daily duration:</p>
 <p><span class="math display">\[
   M = \frac{\sum_i w_i t_i}{\sum_i w_i}
@@ -424,7 +425,7 @@ if (typeof window.define === "function") {
 <li>Primary activites only, limiting capture of simultaneous activity</li>
 <li>Potential changes in activity classifications and population composition</li>
 <li>Limited state-level representativeness</li>
-<li>Descriptive analysisonly; no significance testing or causal inference</li>
+<li>Descriptive analysis only; no significance testing or causal inference</li>
 </ul>
 </section>
 </section>
@@ -459,7 +460,7 @@ if (typeof window.define === "function") {
 <h2 class="anchored" data-anchor-id="ai-use-and-acknowledgments">AI Use and Acknowledgments</h2>
 <p>I used ChatGPT 6.2 throughout the project, making sure to stay within what is allowed for the course. I uploaded a copy of the assignment to ChatGPT, and instructed it not to allow deviations from the AI Use Policy. Besides explicit use of ChatGPT, Gemini inherently was involved whenever a code question was googled. No AI wrote any text used in the narrative. While I do have the Grammarly extension, I have disabled all AI features.</p>
 <p>Examples of use: - Interpreting dataset documentation - Converting the activity lexicon from PDF to CSV (followed by manual verification) - R debugging, and to the best of my ability all fixes were cited with a comment - Dataset and step verification: <code>stopifnot()</code> statements came from ChatGPT to make sure nothing broke along the way. - Visualization fixing: identifying which setting affects something I wanted to change explained in plain speech - Plotly and Quarto formatting issues - Final proofread of entire narrative</p>
-<p>The AI assisted JavaScript Bonus was entirely AI generated with human direction, as per project guidlines.</p>
+<p>The AI-assisted JavaScript Bonus was entirely AI generated with human direction, as per project guidelines.</p>
 
 
 </section>

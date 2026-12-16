@@ -37,7 +37,7 @@ This project was developed as the final visual narrative for Georgetown Universi
 The *American Time Use Survey* (ATUS) is conducted by the U.S. Bureau of Labor Statistics, collecting annual daily diary and demographic information from Americans aged 15 and older. Each single-day activity diary accounts for all 1,440 minutes in the day. The data spans from 2003 through 2025, with the exception of 2020 due to pandemic-related gaps in data collection. All data can be found on the [ATUS Website](https://www.bls.gov/tus/)
 
 **Files**:
- - Activity Summary File (atussum_0325.dat): Primary analytical dataset, containing total daily minutes spent on each activity by each respondent, along with survey weights and selected respondent characteristics.
+- Activity Summary File (atussum_0325.dat): Primary analytical dataset, containing total daily minutes spent on each activity by each respondent, along with survey weights and selected respondent characteristics.
 - Respondent File (atusresp_0325.dat): Additional respondent characteristics, allowing for more detailed demographic and household comparisons.
 - Activity File (atusact_0325.dat): Individual activity episodes rather than daily totals, including timing, duration, and classification. Allows for analysis of when activities occur throughout the day, which unfortunately was cut from this final product for time and space.
 - ATUS-CPS File (atuscps_0325.dat): Contains information from the Current Population Survey, used specifically for state-level geographic identifiers.
