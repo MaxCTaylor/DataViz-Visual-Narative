@@ -7,7 +7,7 @@ page-layout: article
 ::: {.grid .project-stats}
 
 ::: {.g-col-12 .g-col-md-4}
-[250, 172]{.stat-value}
+[250,172]{.stat-value}
 
 Survey respondents
 :::
@@ -29,20 +29,33 @@ Detailed activity categories
 ## The Project
 
 <!-- Class description, project motivation, objectives, scope -->
+This project was developed as the final visual narrative for Georgetown University's MATH-1595: Data Visualization & Graphics. I chose time allocation as a means to understand human behavior and societal change on such a large scale as the American population. Time is a particularly interesting dimension of analysis, as it is inherently universal and finite, yet everyone uses it differently. The goal of the project was to investigate historical changes in American time use, going beyond population-level averages.
 
 ## The Data
 
 <!-- ATUS overview -->
+The *American Time Use Survey* (ATUS) is conducted by the U.S. Bureau of Labor Statistics, collecting annual daily diary and demographic information from Americans aged 15 and older. Each single-day activity diary accounts for all 1,440 minutes in the day. The data spans from 2003 through 2025, with the exception of 2020 due to pandemic-related gaps in data collection. All data can be found on the [ATUS Website](https://www.bls.gov/tus/)
+
+**Files**:
+ - Activity Summary File (atussum_0325.dat): Primary analytical dataset, containint total daily minutes spent on each activity by each respondent, along with survey weights and selected respondent characteristics.
+- Respondent File (atusresp_0325.dat): Supplementary additional respondent characteristics, allowing for more detailed demographic and household comparisons.
+- Activity File (atusact_0325.dat): Individual activity episodes rather than daily totals, including timing, duration, and classification. Allows for analysis of when activities occur throughout the day, which unfortunatly was cut from this final product for time and space.
+- ATUS-CPS File (atuscps_0325.dat): Contains information from the Current Population Survey, used specifically for state-level geographic identifiers.
+- Supplementary documents for survey methodology, survey weights, variable meanings, etc. : ATUS User's guide; ATUS Activity Coding Lexicon, 2003-2025; U.S. Census Bureau State FIPS Codes
 
 ## Analytical Approach
 
 <!-- Overview of analytical framework -->
+The raw data was processed and analyzed across 4 dimensions: Historicaly across 22 survey years, Hierarchicaly across three levels of activity specificity, Decompositionaly distinguishing changes in participation from changes in conditional duration, and Demographically investigating patterns across population subgroups.
+
+All analyses were conducted in R, primarily in Jupyter notebooks, using ggplot2, Plotly, and Quarto.
 
 For detailed methodology and reproducibility, see the [Technical Appendix](appendix.qmd)
 
 ## About the Author
 
 **Maxwell Taylor**
+I am a Junior in the College of Arts and Sciences at Georgetown University, majoring in Psychology and Japanese with a minor in Statistics. My interest in quantitative research and human behavior has lead me to working as a Research Assistant in the [CARES Lab](https://careslab.facultysite.georgetown.edu/), and I will be conducting my own study and thesis my senior year. Through this course and this project, I have developed concrete skills that will be essential for my thesis, my education, and my career going forward.
 
 Georgetown University | Data Visualization | Fall 2026
 

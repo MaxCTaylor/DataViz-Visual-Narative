@@ -118,7 +118,7 @@ Demographic differences become even more interesting when we consider how demogr
 {{< embed Analysis/analysis_demographics.ipynb#fig-sex-child-trends >}}
 The above graph shows the Tier 3 categories [Work, main job]{.activity-label}, [Playing games]{.activity-label}, and [Food and drink preparation]{.activity-label}, for respondents aged 25–54 split by both respondent sex and the presence of respondents’ own household children. At the surface level, it is immediately apparent that men spend more time than women on average doing main-job work. However, the magnitude of this difference varies with whether or not those respondents have a child they care for. The difference between men's and women’s time spent working with a child decreased from 154 minutes in 2003 to 97.1 minutes per day. This gap shrinks even further to only ~33.5 minutes in 2025 in households without children. If we look at [Playing games]{.activity-label}, we see that women spend a similar amount of time playing games regardless of own household children. However, while men play a similar amount of time when they have a child, without a child there is a gap, especially in the years after 2021. We can also see that women spend, on average, more time cooking than men, especially if they are cooking for children as well.
 
-### Educational Attainment {.unnnumbered}
+### Educational Attainment {.unnumbered}
 
 The following graph compares historical activity trends across five levels of education for respondents ages 25–64. The legend can be used to toggle educational groups, and hovering over an observation provides more information. 
 {{< embed Analysis/analysis_demographics.ipynb#fig-education-trends >}}
@@ -131,6 +131,29 @@ Geographic location offers yet another dimension through which we can examine di
 As the *ATUS* is not designed for reliable state-level estimation, and sample sizes vary substantially between states, this map serves as an exploratory geographic snapshot rather than a representative or historical comparison.
 
 <!-- Conclusion -->
+
+## Conclusion
+
+In investigating historical changes in American time allocation, three main findings emerged. 
+
+**What has changed?** First, Americans’ allocation of time *has* changed substantially, even within seemingly stable activity categories. Leisure, for example, showed overall relative stability in duration, but concealed changes in how that time was spent. In the bigger picture, time allocation has undergone both gradual changes and shifts potentially coinciding with major societal events.
+
+**How have these changes occurred?** Changes in population-level mean duration reflect different combinations of participation and conditional duration, as seen in sleep, main-job work, and playing games, which illustrate three contrasting patterns. This distinction stands to provide a more informative account of behavioral changes than mean duration alone. 
+
+**Whose time has changed?** Historical changes are not uniform across the American population, differing in both magnitude and direction across demographic characteristics and household circumstances. Take, for example, television viewing, and its completely opposite trend among the younger and older age groups. 
+
+Together, these three dimensions of analysis for the American Time Use Survey demonstrate how aggregate measures can conceal important underlying patterns, and the benefits of hierarchical categorization and demographic specificity in revealing deeper-level trends.
+
+### Limitations {.unnumbered}
+
+In interpreting these findings, however, it is important to recognize limitations in the dataset and analysis. Each respondent provides a single-day diary, meaning we cannot track changes in individual behavior over time. Similarly, historical differences may partially reflect changes in who constitutes the population or demographic group. Due to the nature of how activities are measured, simultaneous or secondary activities might not be captured, limiting our understanding of certain behaviors, particularly technology use. Most importantly, neither causation was established nor was statistical significance assessed, and all analyses are descriptive.
+
+### Significance {.unnumbered}
+
+At the outset of this analysis, I claimed that by examining how people allocate their limited time differently, we can learn more about their lives and society at large. Through these analyses, we have demonstrated a few ways in which time-use data can provide these insights. We looked at changing leisure activities and what they might tell us about changing lifestyles and technology use. Differences in working time and household circumstances carried implications about social roles and responsibilities. Our investigation of age-related differences demonstrated that societal changes are not necessarily experienced uniformly. 
+
+By piecing together the entire 1,440 minutes available to Americans each day, in tandem with how this allocation of time can represent a constantly evolving society, we can form an understanding that extends beyond the surface-level, numerically average American and explores details meaningful to everyday life.
+
 
 [About the project](about.qmd) |
 [Technical appendix](appendix.qmd)
