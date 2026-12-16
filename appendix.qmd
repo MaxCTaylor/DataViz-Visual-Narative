@@ -99,14 +99,32 @@ $$
 \underbrace{\Delta D\frac{P_{2003}+P_{2025}}{2}}_{\text{Duration contribution}}
 $$ {#eq-decomposition}
 
+- \(\Delta M\), \(\Delta P\), and \(\Delta D\) are changes between 2003 and 2025
+- Decomposition symmetrically distributes the interaction between participation and duration across both contributions, which sum exactly to the observed change in mean duration
+- this is a **mathematical decomposition**, not a causal explanation. 
+
 ## Analysis Notebooks
 
-- [Data Exploration](Analysis/explore_atus.ipynb)
-- [Broad Activity Analysis](Analysis/analysis_atus.ipynb)
-- [Detailed Activity Analysis](Analysis/analysis_detailed.ipynb)
-- [Demographic Analysis](Analysis/analysis_demographics.ipynb)
-- [Sankey Analysis](Analysis/analysis_sankey.ipynb)
+- [Data Exploration](Analysis/explore_atus.ipynb) | Data integration, exploration, cleaning, validation
+- [Broad Activity Analysis](Analysis/analysis_atus.ipynb) | Hierarchical aggregation, historical trends, participation, duration
+- [Detailed Activity Analysis](Analysis/analysis_detailed.ipynb) | Detailed activity trends and historical change decomposition
+- [Demographic Analysis](Analysis/analysis_demographics.ipynb) | Demographic comparison and geographic analysis
+- [Sankey Analysis](Analysis/analysis_sankey.ipynb) | Hierarchical flow visualization and exploration
 
 ## Reproducibility
 
 ## AI Use and Acknowledgments
+
+I used ChatGPT 6.2 throughout the project, making sure to stay within what is allowed for the course. I uploaded a copy of the assignment to ChatGPT, and instructed it not to allow deviations from the AI Use Policy. Besides explicit use of ChatGPT, Gemini inherently was involved whenever a code question was googled. No AI wrote any text used in the narrative. While I do have the Grammarly extension, I have disabled all AI features.
+
+Examples of use:
+- Interpreting dataset documentation
+- Converting the activity lexicon from PDF to CSV (followed by manual verification)
+- R debugging, and to the best of my ability all fixes were cited with a comment
+- Dataset and step verification: `stopifnot()` statements came from ChatGPT to make sure nothing broke along the way.
+- Visualization fixing: identifying which setting affects something I wanted to change explained in plain speech
+- Plotly and Quarto formatting issues
+- Final proofread of entire narrative
+
+The AI assisted JavaScript Bonus was entirely AI generated with human direction, as per project guidlines.
+
