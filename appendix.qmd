@@ -5,7 +5,90 @@ toc: true
 
 ## Data and Sources
 
-## Data Preperation and Methodology
+### Primary Data
+| File | Description | Application |
+|---|---|---|
+| `atussum_0325.dat` | Respondent-level daily activity durations | Primary time-use analysis |
+| `atusresp_0325.dat` | Supplementary respondent and household characteristics | Demographic analysis |
+| `atusact_0325.dat` | Individual activity episodes, including start and end times | Temporal analysis |
+| `atuscps_0325.dat` | Supplementary Current Population Survey data | Geographic analysis |
+
+### Supporting Documentation
+| Resource | Application |
+|---|---|
+| ATUS User's Guide | Survey methodology, sampling, and weighting |
+| ATUS Data Dictionaries | Interpretation of variables and coded values |
+| [ATUS Activity Coding Lexicon](https://www.bls.gov/tus/lexicons/lexiconnoex0325.pdf) | Hierarchical activity classification and descriptive labels |
+| [Census Bureau State FIPS Codes](https://www.census.gov/library/reference/code-lists/ansi/ansi-codes-for-states.html) | Mapping geographic identifiers to state names and abbreviations |
+
+Source: [BLS American Time Use Survey — 2003–2025 Data Files](https://www.bls.gov/tus/data/datafiles-0325.html)
+
+activity_lexicon.csv is an AI-extracted, manually checked derivation of the offical BLS coding lexicon to allow for easier use in analysis.
+
+## Data Preparation and Methodology
+
+### Data Integration
+- Merged Activity Summary and Respondent files on `TUCASEID` with a one-to-one join
+- Initial dataset: 258,954 respondents, 571 variables
+- Separatetly joined ATUS-CPS data to obtain geographic identifiers
+
+### Sample Selection
+- Excluded 2020 due to interrupted data collection
+- Retained 2025 (which has less data due to the government shutdown) using BLS-adjusted survey weights
+- Final dataset: 250,172 respondents across 22 survey years
+
+### Activity Classification
+- Reconstructed hierarchical classifications using activity codes.
+- 18 Tier 1, 107 Tier 2, and 431 Tier 3 categories
+- Converted official coding lexicon from PDF to CSV with AI assistance and manual verificatoin
+- Aggregated detailed activity durations into broader catgories
+
+### Data Validatino
+- Unique respondent identifiers
+- Nonnegative activity durations and positive survey weights
+- Exactly 1,440 minutes per respondent across each activity tier
+- Verified mathematical consistency between analytical measures
+
+### Survey Weighting and Analytical Measures
+- Used `TUFNWGTP` to produce survey-weighted estimtates 
+- Define \(w_i\) as respondent weight and \(t_i\) as activity duration
+    - Mean daily duration:
+
+        $$
+        M = \frac{\sum_i w_i t_i}{\sum_i w_i}
+        $$
+
+    - Participation rate:
+
+        $$
+        P = \frac{\sum_i w_i I(t_i > 0)}{\sum_i w_i}
+        $$
+
+    - Conditional duration:
+
+        $$
+        D = \frac{\sum_{i:t_i>0} w_i t_i}{\sum_{i:t_i>0} w_i}
+        $$
+
+*Formulas adapted from the [American Time Use Survey User's Guide](https://www.bls.gov/tus/atususersguide.pdf), Section 7.4.*
+
+- Participation refers specifically to the diary day
+- Conditional duration is undefined when participation is zero
+
+### Demographic and Geographic Analysis
+- Age: all respondents
+- Employment and diary day: grouped by employment status and weekday/weekend
+- Age restrictions improve comparability across demographic groups
+    - Sex x own household children: Ages 25-54
+    - Educational attainment: Ages 25-64
+- Geography: pooled 2015-2024, excluding 2020
+
+### Limitations
+- Repeated cross-sectional, not longitudinal data
+- Primary activites only, limiting capture of simultaneous activity
+- Potential changes in activity classifications and population composition
+- Limited state-level representativeness
+- Descriptive analysisonly; no significance testing or causal inference
 
 ## Historical change decomposition {#decomposition}
 
@@ -24,6 +107,6 @@ $$ {#eq-decomposition}
 - [Demographic Analysis](Analysis/analysis_demographics.ipynb)
 - [Sankey Analysis](Analysis/analysis_sankey.ipynb)
 
-## Reproducability
+## Reproducibility
 
 ## AI Use and Acknowledgments

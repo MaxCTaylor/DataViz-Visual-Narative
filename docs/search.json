@@ -507,5 +507,60 @@
     "title": "How America Spends Its Time",
     "section": "4 Conclusion",
     "text": "4 Conclusion\nIn investigating historical changes in American time allocation, three main findings emerged.\nWhat has changed? First, Americans’ allocation of time has changed substantially, even within seemingly stable activity categories. Leisure, for example, showed overall relative stability in duration, but concealed changes in how that time was spent. In the bigger picture, time allocation has undergone both gradual changes and shifts potentially coinciding with major societal events.\nHow have these changes occurred? Changes in population-level mean duration reflect different combinations of participation and conditional duration, as seen in sleep, main-job work, and playing games, which illustrate three contrasting patterns. This distinction stands to provide a more informative account of behavioral changes than mean duration alone.\nWhose time has changed? Historical changes are not uniform across the American population, differing in both magnitude and direction across demographic characteristics and household circumstances. Take, for example, television viewing, and its completely opposite trend among the youngest and oldest age groups.\nTogether, these three dimensions of analysis for the American Time Use Survey demonstrate how aggregate measures can conceal important underlying patterns, and the benefits of hierarchical categorization and demographic specificity in revealing deeper-level trends.\n\nLimitations\nIn interpreting these findings, however, it is important to recognize limitations in the dataset and analysis. Each respondent provides a single-day diary, meaning we cannot track changes in individual behavior over time. Similarly, historical differences may partially reflect changes in who constitutes the population or demographic group. Due to the nature of how activities are measured, simultaneous or secondary activities might not be captured, limiting our understanding of certain behaviors, particularly technology use. Most importantly, neither causation was established nor was statistical significance assessed, and all analyses are descriptive.\n\n\n4.1 Significance\nAt the outset of this analysis, I claimed that by examining how people allocate their limited time differently, we can learn more about their lives and society at large. Through these analyses, we have demonstrated a few ways in which time-use data can provide these insights. We looked at changing leisure activities and what they might tell us about changing lifestyles and technology use. Differences in working time and household circumstances carried implications about social roles and responsibilities. Our investigation of age-related differences demonstrated that societal changes are not necessarily experienced uniformly.\nBy piecing together the entire 1,440 minutes available to Americans each day, in tandem with how this allocation of time can represent a constantly evolving society, we can form an understanding that extends beyond the surface-level, numerically average American and explores details meaningful to everyday life.\nAbout the project | Technical appendix"
+  },
+  {
+    "objectID": "appendix.html",
+    "href": "appendix.html",
+    "title": "Technical Appendix",
+    "section": "",
+    "text": "File\nDescription\nApplication\n\n\n\n\natussum_0325.dat\nRespondent-level daily activity durations\nPrimary time-use analysis\n\n\natusresp_0325.dat\nSupplementary respondent and household characteristics\nDemographic analysis\n\n\natusact_0325.dat\nIndividual activity episodes, including start and end times\nTemporal analysis\n\n\natuscps_0325.dat\nSupplementary Current Population Survey data\nGeographic analysis\n\n\n\n\n\n\n\n\n\nResource\nApplication\n\n\n\n\nATUS User’s Guide\nSurvey methodology, sampling, and weighting\n\n\nATUS Data Dictionaries\nInterpretation of variables and coded values\n\n\nATUS Activity Coding Lexicon\nHierarchical activity classification and descriptive labels\n\n\nCensus Bureau State FIPS Codes\nMapping geographic identifiers to state names and abbreviations\n\n\n\nSource: BLS American Time Use Survey — 2003–2025 Data Files\nactivity_lexicon.csv is an AI-extracted, manually checked derivation of the offical BLS coding lexicon to allow for easier use in analysis.",
+    "crumbs": [
+      "Appendix",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "appendix.html#data-and-sources",
+    "href": "appendix.html#data-and-sources",
+    "title": "Technical Appendix",
+    "section": "",
+    "text": "File\nDescription\nApplication\n\n\n\n\natussum_0325.dat\nRespondent-level daily activity durations\nPrimary time-use analysis\n\n\natusresp_0325.dat\nSupplementary respondent and household characteristics\nDemographic analysis\n\n\natusact_0325.dat\nIndividual activity episodes, including start and end times\nTemporal analysis\n\n\natuscps_0325.dat\nSupplementary Current Population Survey data\nGeographic analysis\n\n\n\n\n\n\n\n\n\nResource\nApplication\n\n\n\n\nATUS User’s Guide\nSurvey methodology, sampling, and weighting\n\n\nATUS Data Dictionaries\nInterpretation of variables and coded values\n\n\nATUS Activity Coding Lexicon\nHierarchical activity classification and descriptive labels\n\n\nCensus Bureau State FIPS Codes\nMapping geographic identifiers to state names and abbreviations\n\n\n\nSource: BLS American Time Use Survey — 2003–2025 Data Files\nactivity_lexicon.csv is an AI-extracted, manually checked derivation of the offical BLS coding lexicon to allow for easier use in analysis.",
+    "crumbs": [
+      "Appendix",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "appendix.html#data-preparation-and-methodology",
+    "href": "appendix.html#data-preparation-and-methodology",
+    "title": "Technical Appendix",
+    "section": "Data Preparation and Methodology",
+    "text": "Data Preparation and Methodology\n\nData Integration\n\nMerged Activity Summary and Respondent files on TUCASEID with a one-to-one join\nInitial dataset: 258,954 respondents, 571 variables\nSeparatetly joined ATUS-CPS data to obtain geographic identifiers\n\n\n\nSample Selection\n\nExcluded 2020 due to interrupted data collection\nRetained 2025 (which has less data due to the government shutdown) using BLS-adjusted survey weights\nFinal dataset: 250,172 respondents across 22 survey years\n\n\n\nActivity Classification\n\nReconstructed hierarchical classifications using activity codes.\n18 Tier 1, 107 Tier 2, and 431 Tier 3 categories\nConverted official coding lexicon from PDF to CSV with AI assistance and manual verificatoin\nAggregated detailed activity durations into broader catgories\n\n\n\nData Validatino\n\nUnique respondent identifiers\nNonnegative activity durations and positive survey weights\nExactly 1,440 minutes per respondent across each activity tier\nVerified mathematical consistency between analytical measures\n\n\n\nSurvey Weighting and Analytical Measures\n\nUsed TUFNWGTP to produce survey-weighted estimtates\nDefine (w_i) as respondent weight and (t_i) as activity duration\n\nMean daily duration:\n\\[\n  M = \\frac{\\sum_i w_i t_i}{\\sum_i w_i}\n  \\]\nParticipation rate:\n\\[\n  P = \\frac{\\sum_i w_i I(t_i &gt; 0)}{\\sum_i w_i}\n  \\]\nConditional duration:\n\\[\n  D = \\frac{\\sum_{i:t_i&gt;0} w_i t_i}{\\sum_{i:t_i&gt;0} w_i}\n  \\]\n\n\nFormulas adapted from the American Time Use Survey User’s Guide, Section 7.4.\n\nParticipation refers specifically to the diary day\nConditional duration is undefined when participation is zero\n\n\n\nDemographic and Geographic Analysis\n\nAge: all respondents\nEmployment and diary day: grouped by employment status and weekday/weekend\nAge restrictions improve comparability across demographic groups\n\nSex x own household children: Ages 25-54\nEducational attainment: Ages 25-64\n\nGeography: pooled 2015-2024, excluding 2020\n\n\n\nLimitations\n\nRepeated cross-sectional, not longitudinal data\nPrimary activites only, limiting capture of simultaneous activity\nPotential changes in activity classifications and population composition\nLimited state-level representativeness\nDescriptive analysisonly; no significance testing or causal inference",
+    "crumbs": [
+      "Appendix",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "appendix.html#decomposition",
+    "href": "appendix.html#decomposition",
+    "title": "Technical Appendix",
+    "section": "Historical change decomposition",
+    "text": "Historical change decomposition\n\\[\n\\Delta M =\n\\underbrace{\\Delta P\\frac{D_{2003}+D_{2025}}{2}}_{\\text{Participation contribution}}\n+\n\\underbrace{\\Delta D\\frac{P_{2003}+P_{2025}}{2}}_{\\text{Duration contribution}}\n\\tag{1}\\]",
+    "crumbs": [
+      "Appendix",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "appendix.html#reproducibility",
+    "href": "appendix.html#reproducibility",
+    "title": "Technical Appendix",
+    "section": "Reproducibility",
+    "text": "Reproducibility",
+    "crumbs": [
+      "Appendix",
+      "Overview"
+    ]
   }
 ]
